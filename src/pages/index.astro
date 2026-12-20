@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
 import { upcoming } from '../lib/catalysts';
+import { SHOW_CALENDARS } from '../lib/features';
 const posts = (await getCollection('articles', (p) => !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const next = upcoming('pdufa').slice(0, 5);
@@ -12,7 +13,7 @@ const next = upcoming('pdufa').slice(0, 5);
     <h1>Nové lieky a schválenia, zrozumiteľne</h1>
     <p>Čo je nové v liečbe rakoviny a iných ochorení, čo schválila FDA a EMA a čo nás čaká.</p>
   </section>
-  <div class="layout">
+  <div class={SHOW_CALENDARS ? "layout" : ""}>
     <section>
       <h2 style="margin-top:.5rem">Najnovšie články</h2>
       {posts.length === 0 && <p class="note">Prvé články pribudnú čoskoro.</p>}
@@ -24,13 +25,13 @@ const next = upcoming('pdufa').slice(0, 5);
         </a>
       ))}
     </section>
-    <aside class="side">
+    {SHOW_CALENDARS && <aside class="side">
       <h2>Blížiace sa rozhodnutia FDA</h2>
       {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
       {next.map((c) => (
         <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
       ))}
       <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></p>
-    </aside>
+    </aside>}
   </div>
 </Base>
