@@ -5,13 +5,13 @@ date: 2026-12-20
 category: Onkológia
 draft: false
 ---
-Americký úrad FDA 15. decembra 2026 schválil krvný test **Galleri** od firmy GRAIL. Je to prvý test svojho druhu, ktorý z jedného odberu krvi hľadá stopy viacerých druhov rakoviny naraz a ktorý FDA schválila. Schválenie platí pre USA, v Európe test touto cestou schválený nie je.
+Americký úrad FDA 15. decembra 2026 schválil krvný test **Galleri** od firmy GRAIL. Je to prvý test svojho druhu, ktorý z jedného odberu krvi hľadá stopy viacerých druhov rakoviny naraz a ktorý FDA schválila. Schválenie platí pre USA, v Európskej únii zatiaľ schválený nie je.
 
 ## Čo test robí
 
 Rakovinové bunky uvoľňujú do krvi malé množstvá vlastnej DNA. Galleri takúto voľne plávajúcu DNA číta pomocou sekvenovania a hľadá v nej charakteristické chemické značky (metylačné vzorce), ktoré sa pri nádoroch objavujú. Ak nájde signál, test sa pokúsi odhadnúť aj to, **z ktorého orgánu alebo tkaniva pochádza**, aby lekár vedel, kde hľadať ďalej.
 
-Test je určený dospelým od 50 rokov, ktorí nemajú podozrenie na rakovinu. Predpisuje ho lekár a vzorka sa posiela do laboratória.
+Test je určený dospelým od 50 rokov, ktorí nemajú podozrenie na rakovinu. Predpisuje ho lekár a vzorka sa posiela do laboratória. Firma GRAIL po schválení znížila cenu pre samoplatcov v USA na **799 dolárov** (predtým 949).
 
 ## Čo ukázali štúdie
 
@@ -45,11 +45,12 @@ Test teda **nenahrádza** mamografiu, kolonoskopiu ani ďalšie bežné skrínin
 
 - **Či test znižuje úmrtnosť na rakovinu.** Štúdie, ktoré FDA cituje, merali presnosť testu, nie to, či sa vďaka nemu ľudia dožívajú dlhšie. Toto je hlavná otázka pri každom skríningu.
 - **Koľko rakovín bolo nájdených v ktorom štádiu** a koľko z nich by sa zistilo aj inak. Čísla podľa druhov rakoviny tlačová správa neuvádza.
-- **Dostupnosť v Európe, na Slovensku a v Česku.** Schválenie FDA sa na EÚ nevzťahuje a v zdrojoch, z ktorých som čerpal, o európskom schválení nič nie je.
-- **Cena a to, či ho bude uhrádzať poisťovňa**, FDA neuvádza.
+- **Kedy a či sa test dostane do Európy.** V EÚ zatiaľ schválený nie je, takže na Slovensku ani v Česku nie je dostupný.
+- **Či ho bude uhrádzať poisťovňa.** Cena 799 dolárov je suma, ktorú platí pacient sám.
 
 ## Zdroje
 
 - [FDA: First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older) (15. 12. 2026)
+- [MedTech Dive: Grail's multi-cancer blood test lands FDA approval](https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/) (cena 799 dolárov, oznámenie firmy)
 
 *Článok nie je lekárskym poradenstvom. O vyšetreniach sa poraďte so svojím lekárom.*
