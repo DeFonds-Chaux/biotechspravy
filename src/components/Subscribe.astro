@@ -1,51 +1,38 @@
 ---
 import { u } from '../lib/url';
 import ml from '../data/mailerlite.json';
-const action = `https://assets.mailerlite.com/jsonp/${ml.account}/forms/${ml.form}/subscribe`;
-const { compact = false } = Astro.props;
 ---
-<form class={`subscribe${compact ? ' compact' : ''}`} action={action} method="post" data-action={action} novalidate>
+<div class="subscribe" data-account={ml.account} data-form={ml.formCode}>
   <h3>Nové články na e-mail</h3>
   <p class="note">Prehľad najnovších správ o liekoch, raz týždenne. Odhlásiť sa môžete kedykoľvek.</p>
-  <input type="email" name="fields[email]" placeholder="Váš e-mail" aria-label="Váš e-mail" required autocomplete="email" />
-  <input type="hidden" name="ml-submit" value="1" />
-  <input type="hidden" name="anticsrf" value="true" />
-  <label class="consent"><input type="checkbox" required /> <span>Súhlasím so spracovaním e-mailu na zasielanie správ. <a href={u('/ochrana-udajov/')}>Ochrana údajov</a></span></label>
-  <button type="submit">Odoberať</button>
-  <p class="msg" role="status" aria-live="polite" hidden></p>
-</form>
+  <button type="button" class="sub-open">Prihlásiť sa na odber</button>
+  <div class="sub-slot"></div>
+  <p class="note sub-small">Po kliknutí sa načíta formulár od služby MailerLite. <a href={u('/ochrana-udajov/')}>Ochrana údajov</a></p>
+</div>
 <script is:inline>
   if (!window.__subInit) {
     window.__subInit = true;
-    document.addEventListener('submit', function (e) {
-      var f = e.target.closest ? e.target.closest('form.subscribe') : null;
-      if (!f) return;
-      e.preventDefault();
-      var msg = f.querySelector('.msg'), btn = f.querySelector('button'), email = f.querySelector('input[type=email]'), box = f.querySelector('input[type=checkbox]');
-      function show(t, bad) { msg.hidden = false; msg.textContent = t; msg.className = 'msg ' + (bad ? 'bad' : 'ok'); }
-      if (!email.value || email.value.indexOf('@') < 1) { show('Zadajte platný e-mail.', true); return; }
-      if (!box.checked) { show('Pre prihlásenie je potrebný súhlas.', true); return; }
-      btn.disabled = true;
-      fetch(f.getAttribute('data-action'), { method: 'POST', body: new FormData(f) })
-        .then(function (r) { return r.json(); })
-        .then(function (d) {
-          if (d && d.success) { f.reset(); show('Skoro hotovo! Potvrďte prihlásenie v e-maile, ktorý sme vám poslali.', false); }
-          else { show('Prihlásenie sa nepodarilo. Skúste to prosím neskôr.', true); }
-        })
-        .catch(function () { show('Prihlásenie sa nepodarilo. Skúste to prosím neskôr.', true); })
-        .then(function () { btn.disabled = false; });
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('.sub-open') : null;
+      if (!b) return;
+      var box = b.closest('.subscribe');
+      var slot = box.querySelector('.sub-slot');
+      var d = document.createElement('div');
+      d.className = 'ml-embedded';
+      d.setAttribute('data-form', box.getAttribute('data-form'));
+      slot.appendChild(d);
+      b.hidden = true;
+      if (!window.ml) {
+        (function (w, d, e, u, f, l, n) { w[f] = w[f] || function () { (w[f].q = w[f].q || []).push(arguments); }, l = d.createElement(e), l.async = 1, l.src = u, n = d.getElementsByTagName(e)[0], n.parentNode.insertBefore(l, n); })(window, document, 'script', 'https://assets.mailerlite.com/js/universal.js', 'ml');
+        window.ml('account', box.getAttribute('data-account'));
+      }
     });
   }
 </script>
 <style is:global>
-  .subscribe { margin:0; }
   .subscribe h3 { margin:.1rem 0 .3rem; font-size:1.1rem; color:var(--text); }
-  .subscribe input[type=email] { width:100%; padding:.65rem .8rem; font:inherit; color:var(--text); background:var(--bg); border:1px solid var(--line); border-radius:10px; margin:.4rem 0; }
-  .subscribe input[type=email]:focus { outline:2px solid var(--accent); outline-offset:1px; }
-  .subscribe .consent { display:flex; gap:.5rem; align-items:flex-start; font-size:.82rem; color:var(--muted); margin:.3rem 0 .6rem; line-height:1.4; }
-  .subscribe .consent input { margin-top:.2rem; }
-  .subscribe button { width:100%; padding:.65rem 1rem; font:inherit; font-weight:700; color:#fff; background:var(--accent); border:0; border-radius:10px; cursor:pointer; }
-  .subscribe button:hover { filter:brightness(1.08); } .subscribe button:disabled { opacity:.6; cursor:default; }
-  .subscribe .msg { margin:.6rem 0 0; font-size:.9rem; } .subscribe .msg.ok { color:var(--accent); } .subscribe .msg.bad { color:#c0392b; }
+  .subscribe .sub-open { width:100%; padding:.65rem 1rem; margin:.5rem 0; font:inherit; font-weight:700; color:#fff; background:var(--accent); border:0; border-radius:10px; cursor:pointer; }
+  .subscribe .sub-open:hover { filter:brightness(1.08); }
+  .subscribe .sub-small { font-size:.78rem; margin:.4rem 0 0; }
   .subscribe-wrap { margin:2.5rem 0 0; background:var(--card-tint); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:1rem 1.25rem; max-width:480px; }
 </style>
