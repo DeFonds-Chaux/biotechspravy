@@ -24,15 +24,18 @@ jobs:
         id: restore
         uses: actions/cache/restore@v4
         with:
-          path: src/data/catalysts.json
+          path: |
+            src/data/catalysts.json
+            src/data/translations_auto.json
           key: catalysts-nikdy-nezhodne-${{ github.run_id }}
           restore-keys: catalysts-
       - name: Aktualizácia katalyzátorov (BioPharmCatalyst)
         if: github.event_name != 'push' || steps.restore.outputs.cache-matched-key == ''
         env:
           BPC_API_KEY: ${{ secrets.BPC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          pip install requests
+          pip install requests google-genai
           python scripts/update_catalysts.py
       - name: Kontrola dát (nie sú ukážkové)
         id: fresh
@@ -41,7 +44,9 @@ jobs:
         if: steps.fresh.outputs.ok == '1'
         uses: actions/cache/save@v4
         with:
-          path: src/data/catalysts.json
+          path: |
+            src/data/catalysts.json
+            src/data/translations_auto.json
           key: catalysts-${{ github.run_id }}
       - uses: withastro/action@v3
   deploy:

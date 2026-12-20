@@ -12,7 +12,7 @@ const { items, showStage = true } = Astro.props;
             <td>{fmt(c.date)}</td>
             <td>{c.company} (<b>{c.ticker}</b>)</td>
             <td>{c.drug}</td>
-            <td>{c.indication}</td>
+            <td title={c.indication_en && c.indication_en !== c.indication ? c.indication_en : undefined}>{c.indication}</td>
             {showStage && <td>{c.stage || '—'}</td>}
             <td>{c.type}</td>
           </tr>

@@ -16,7 +16,11 @@ from pathlib import Path
 import requests
 
 WINDOW_DAYS = 30
-OUT = Path(__file__).resolve().parent.parent / "src" / "data" / "catalysts.json"
+DATA = Path(__file__).resolve().parent.parent / "src" / "data"
+OUT = DATA / "catalysts.json"
+MANUAL = DATA / "translations_manual.json"  # ručné opravy, majú prednosť (v repozitári)
+AUTO = DATA / "translations_auto.json"      # preklady z Gemini, uchovávajú sa medzi nasadeniami
+GEMINI_MODEL = "gemini-3.5-flash"
 ENDPOINTS = [
     "https://api.biopharmcatalyst.com/api/user/v1/fda-calendar",
     "https://api.biopharmcatalyst.com/api/user/v1/pdufa-calendar",
@@ -147,6 +151,63 @@ def fetch(url, key, attempts=3):
     raise RuntimeError(f"HTTP {r.status_code}")
 
 
+def load_json(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def gemini_translate(texts):
+    """Preloží zoznam indikácií do slovenčiny. Vráti {pôvodný: preklad}."""
+    from google import genai
+    from google.genai import types
+
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    prompt = (
+        "Preložte nasledujúce názvy chorôb a indikácií liekov z angličtiny do slovenčiny pre "
+        "webovú stránku pre bežných čitateľov. Používajte správnu slovenskú lekársku terminológiu. "
+        "Skratky (napr. NSCLC, HCC, MPN) a vlastné mená nechajte. Nič nepridávajte ani nevymýšľajte, "
+        "ak si nie ste istí, preložte doslovne.\n"
+        'Vráťte VÝHRADNE JSON objekt, kde kľúč je pôvodný text presne ako v zadaní a hodnota je '
+        "slovenský preklad.\n\n" + json.dumps(texts, ensure_ascii=False, indent=1)
+    )
+    for attempt in range(3):
+        try:
+            resp = client.models.generate_content(
+                model=GEMINI_MODEL, contents=prompt,
+                config=types.GenerateContentConfig(response_mime_type="application/json"),
+            )
+            data = json.loads(resp.text)
+            return {k: v.strip() for k, v in data.items() if k in texts and isinstance(v, str) and v.strip()}
+        except Exception as e:
+            print(f"Preklad: pokus {attempt + 1} zlyhal ({type(e).__name__}).")
+            time.sleep(10 * (attempt + 1))
+    return {}
+
+
+def apply_translations(records, translator=gemini_translate):
+    """Doplní 'indication' v slovenčine; pôvodný text ostáva v 'indication_en'.
+    Ručné preklady > uložené automatické > nové z Gemini > pôvodný text."""
+    manual, auto = load_json(MANUAL), load_json(AUTO)
+    missing = sorted({r["indication"] for r in records
+                      if r["indication"] and r["indication"] not in manual and r["indication"] not in auto})
+    if missing and (os.environ.get("GEMINI_API_KEY") or translator is not gemini_translate):
+        new = {}
+        for i in range(0, len(missing), 40):
+            new.update(translator(missing[i:i + 40]))
+        for en, sk in new.items():
+            print(f"Preklad: {en}  ->  {sk}")
+        auto.update(new)
+        if new:
+            AUTO.write_text(json.dumps(auto, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for r in records:
+        en = r["indication"]
+        r["indication_en"] = en
+        r["indication"] = manual.get(en) or auto.get(en) or en
+    return records
+
+
 def main():
     key = os.environ.get("BPC_API_KEY")
     if not key:
@@ -160,6 +221,10 @@ def main():
             print(f"Chyba pri {url.rsplit('/', 1)[-1]}: {type(e).__name__} {e} - ponechávam existujúce dáta.")
             return 0
     result = build(events, datetime.date.today())
+    try:
+        result = apply_translations(result)
+    except Exception as e:  # preklad nesmie pokaziť nasadenie
+        print(f"Preklad preskočený: {type(e).__name__}")
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Zapísaných {len(result)} záznamov na najbližších {WINDOW_DAYS} dní (PDUFA: {sum(r['category'] == 'pdufa' for r in result)}).")
     return 0
