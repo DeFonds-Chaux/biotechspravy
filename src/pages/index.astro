@@ -43,6 +43,14 @@ const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(
           </a>
         ))}
       </div>}
+      {SHOW_PDUFA && <div class="side">
+        <h2>Kalendár PDUFA</h2>
+        {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
+        {next.map((c) => (
+          <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
+        ))}
+        <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a>{SHOW_FDA_CALENDAR && <> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></>}</p>
+      </div>}
       {outlook && <div class="side">
         <h2>Týždenný výhľad</h2>
         <a class="top" href={u(`/clanky/${outlook.id}/`)}>
@@ -50,15 +58,7 @@ const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(
           <strong>{outlook.data.title}</strong>
         </a>
       </div>}
-      <div class="side"><Subscribe /></div>
-      {SHOW_PDUFA && <div class="side">
-        <h2>Blížiace sa rozhodnutia FDA</h2>
-        {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
-        {next.map((c) => (
-          <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
-        ))}
-        <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a>{SHOW_FDA_CALENDAR && <> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></>}</p>
-      </div>}
     </aside>
+    <div class="side sub-side"><Subscribe /></div>
   </div>
 </Base>
