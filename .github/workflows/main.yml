@@ -17,6 +17,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Aktualizácia katalyzátorov (BioPharmCatalyst)
+        env:
+          BPC_API_KEY: ${{ secrets.BPC_API_KEY }}
+        run: |
+          pip install requests
+          python scripts/update_catalysts.py
       - uses: withastro/action@v3
   deploy:
     needs: build
