@@ -5,16 +5,18 @@ import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
 import { upcoming } from '../lib/catalysts';
 import { SHOW_CALENDARS } from '../lib/features';
+import featuredIds from '../data/najcitanejsie.json';
 const posts = (await getCollection('articles', (p) => !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const next = upcoming('pdufa').slice(0, 5);
+const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(Boolean);
 ---
 <Base title="Biotech správy">
   <section class="hero">
     <h1>Nové lieky a schválenia, zrozumiteľne</h1>
     <p>Novinky o medicínskych pokrokoch pre každého. Nové lieky, schválenia a výsledky štúdií, vysvetlené jasne a bez konšpirácií.</p>
   </section>
-  <div class={SHOW_CALENDARS ? "layout" : ""}>
+  <div class="layout">
     <section>
       <Search />
       <div id="article-list">
@@ -29,13 +31,24 @@ const next = upcoming('pdufa').slice(0, 5);
       ))}
       </div>
     </section>
-    {SHOW_CALENDARS && <aside class="side">
-      <h2>Blížiace sa rozhodnutia FDA</h2>
-      {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
-      {next.map((c) => (
-        <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
-      ))}
-      <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></p>
-    </aside>}
+    <aside>
+      {featured.length > 0 && <div class="side">
+        <h2>{featured.length === 1 ? 'Najčítanejší článok' : 'Najčítanejšie články'}</h2>
+        {featured.map((p) => (
+          <a class="top" href={u(`/clanky/${p.id}/`)}>
+            <span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
+            <strong>{p.data.title}</strong>
+          </a>
+        ))}
+      </div>}
+      {SHOW_CALENDARS && <div class="side">
+        <h2>Blížiace sa rozhodnutia FDA</h2>
+        {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
+        {next.map((c) => (
+          <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
+        ))}
+        <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></p>
+      </div>}
+    </aside>
   </div>
 </Base>

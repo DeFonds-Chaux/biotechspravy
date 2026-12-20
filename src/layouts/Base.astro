@@ -73,14 +73,17 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   main a { color:var(--accent); }
   h1 { line-height:1.2; color:var(--text); } h2 { margin-top:2rem; color:var(--text); }
   .layout { display:grid; grid-template-columns: 1fr 300px; gap:2rem; align-items:start; }
-  @media (max-width: 800px) { .layout { grid-template-columns: 1fr; } nav a { margin-left:.9rem; } }
+  @media (max-width: 800px) { .layout { grid-template-columns: 1fr; } .layout > aside { order:-1; } nav a { margin-left:.9rem; } }
   .card { display:block; background:var(--card-tint); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:1rem 1.25rem; margin:1rem 0; text-decoration:none; color:var(--text); }
   .card:hover { border-color:var(--accent); } .card:hover h3 { color:var(--accent); }
   .card h3 { margin:.2rem 0; color:var(--text); } .card p { margin:.3rem 0 0; color:var(--muted); font-size:.95rem; }
   .meta { color:var(--muted); font-size:.85rem; }
   .hero { padding:1rem 0 .25rem; } .hero p { color:var(--muted); }
   .side { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--gold); border-radius:12px; padding:1rem 1.25rem; }
+  .side { margin:1rem 0; } .layout > aside .side:first-child { margin-top:.5rem; }
   .side h2 { margin:.2rem 0 .6rem; font-size:1.1rem; }
+  .top { display:block; text-decoration:none; color:var(--text); } .top strong { display:block; line-height:1.35; margin-top:.15rem; } .top:hover strong { color:var(--accent); }
+  .top + .top { margin-top:.9rem; padding-top:.9rem; border-top:1px solid var(--line); }
   .cat { padding:.55rem 0; border-top:1px solid var(--line); font-size:.92rem; } .cat:first-of-type { border-top:0; }
   .cat b { color:var(--navy); }
   .note { color:var(--muted); font-size:.85rem; }
