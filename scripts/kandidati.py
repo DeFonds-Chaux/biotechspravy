@@ -194,6 +194,30 @@ def score(item, weight):
     return pts, why
 
 
+
+STOP = set("with from that this have will announces announced receives receive after their about first only more into"
+           " than over plus also been being were those them they says said inc corp ltd plc".split())
+
+
+def words(t):
+    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 3 and w not in STOP}
+
+
+def cluster(rows):
+    """rows sú zoradené od najlepšieho; podobné titulky (rovnaký príbeh) sa zlúčia."""
+    kept = []
+    for row in rows:
+        w = words(row[1]["title"])
+        for k in kept:
+            kw = k["w"]
+            if w and kw and len(w & kw) / len(w | kw) >= 0.45:
+                k["extra"] += 1
+                break
+        else:
+            kept.append({"row": row, "w": w, "extra": 0})
+    return [(k["row"], k["extra"]) for k in kept]
+
+
 def build(days, only_new=False):
     since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
     status, pool = [], []
@@ -236,10 +260,20 @@ def build(days, only_new=False):
             continue
         ranked.append((pts, it, name, kind, why, key))
     ranked.sort(key=lambda r: (-r[0], -(r[1]["date"].timestamp() if r[1]["date"] else 0)))
-    ranked = ranked[:MAX_OUT]
-    for r in ranked:
-        seen_state[r[5]] = dt.date.today().isoformat()
+    groups = cluster(ranked)
+    watch = [g for g in groups if g[0][3].startswith("sledovaná")]
+    per, wsel = {}, []
+    for g in watch:
+        t = g[0][3]
+        if per.get(t, 0) < 3:
+            per[t] = per.get(t, 0) + 1
+            wsel.append(g)
+    rest = [g for g in groups if g not in wsel][: MAX_OUT]
+    chosen = wsel + rest
+    for g in chosen:
+        seen_state[g[0][5]] = dt.date.today().isoformat()
     save_seen(seen_state)
+    ranked = [(g[0][0], g[0][1], g[0][2], g[0][3], g[0][4] + ([f"+{g[1]} ďalších zdrojov"] if g[1] else []), g[0][5]) for g in chosen]
     return [r[:5] for r in ranked], status, len(pool)
 
 
