@@ -1,18 +1,12 @@
 # Redakčné pravidlá – Biotech správy
 
-Interný dokument. Verejná verzia je na stránke Metodika. Všetko tu je návrh na úpravu.
+Interný pracovný dokument (repozitár je verejný, takže je viditeľný). Všetko tu je návrh na úpravu.
 
 ## 1. Poslanie
 Zrozumiteľne a bez konšpirácií informovať širokú verejnosť (SK, CZ) o prelomových liekoch a trendoch v medicíne. Investori sú vedľajšia skupina (približne 1 %).
 
-## 2. Čo je "prelom" (kritériá výberu)
-Správa sa zaradí, ak spĺňa **aspoň jedno**:
-1. Regulátor (FDA, EMA, Európska komisia) schválil nový liek alebo novú indikáciu tam, kde je málo možností (onkológia, vzácne choroby), alebo ide o prvý liek svojho druhu.
-2. Štúdia fázy 3 (alebo registračná) splnila primárny cieľ s klinicky zmysluplným prínosom (prežívanie, kontrola choroby, kvalita života).
-3. Nový princíp liečby po prvý raz preukázal prínos u ľudí (napríklad individualizované mRNA vakcíny).
-4. Rozhodnutie, ktoré mení dostupnosť liečby pre pacientov v EÚ, na Slovensku alebo v Česku.
-
-**Nezaradíme:** prijatie abstraktu na konferenciu, financovanie a pohyby akcií, predklinické výsledky (bunky, myši), štúdie fázy 1 na malej vzorke bez porovnania, "pozitívne výsledky" bez konkrétnych čísel, čisto marketingové správy. Výnimky rozhoduje autor.
+## 2. Výber tém
+Autor píše o čomkoľvek, čo ho zaujme, bez obmedzenia tém. Zaznamenávame aj skoré výsledky (napríklad pozitívne výsledky vo fáze 1). Jediné pravidlo je správne zarámovanie: pri skorých alebo malých štúdiách vždy uviesť fázu, počet pacientov a že ide o prvé údaje.
 
 ## 3. Úrovne zdrojov
 | Úroveň | Zdroj | Pravidlo |
@@ -50,12 +44,12 @@ Povinné časti oboch: **Čo zatiaľ nevieme** (limity, nejasnosti) a **Zdroje**
 Chyby opravujeme otvorene: pod článkom sa uvedie, čo sa zmenilo a kedy.
 
 ## 8. Použitie AI
-Koncepty môže pripraviť AI (Gemini alebo Claude). Zverejňuje ich autor po kontrole. Odporúčanie: uviesť to otvorene v Metodike (čitatelia aj Google si to cenia).
+Koncepty môže pripraviť AI (Gemini alebo Claude). Zverejňuje ich autor po kontrole. Či a kde to uviesť verejne, rozhoduje autor.
 
 ## 9. Automatizácia a náklady (plán)
-Cieľ: približne 2 až 4 články týždenne, AI sa používa len tam, kde sa oplatí.
+Cieľ: približne 2 až 4 články týždenne (podľa toho, čo stojí za napísanie), AI sa používa len tam, kde sa oplatí.
 
-1. **Zber kandidátov bez AI (zadarmo).** Skript raz denne prejde len vybrané zdroje (nové schválenia FDA, CHMP a Európska komisia, podania SEC 8-K, RSS tlačových správ). Filtruje podľa pravidiel: slová ako "Phase 3", "met primary endpoint", "approval", "overall survival"; vyraďuje "abstract accepted", financovanie a podobne.
+1. **Zber kandidátov bez AI (zadarmo).** Skript raz denne prejde len vybrané zdroje (nové schválenia FDA, CHMP a Európska komisia, podania SEC 8-K, RSS tlačových správ). Filtruje len zjavný šum (napríklad finančné správy a oznamy o investorských prezentáciách) a radí podľa dôležitosti: schválenia, výsledky štúdií, rozhodnutia regulátora.
 2. **Týždenný zoznam.** Do súboru alebo na Telegram príde zoznam maximálne 10 až 15 kandidátov: len názov, firma, zdroj a odkaz. Bez AI.
 3. **Ty vyberieš 2 až 4.** Až vtedy sa spustí AI na návrh konceptu z primárneho zdroja.
 4. **Koncept ide do repozitára** ako `draft: true`. Ty skontroluješ a zverejníš.
