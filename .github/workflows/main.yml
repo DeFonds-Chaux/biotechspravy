@@ -20,7 +20,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      # POZASTAVENÉ: dáta z BioPharmCatalyst sa na web nezapisujú, kým BPC neodpovie na licenciu.
+      # Návrat: git checkout bpc-kalendar-v1 -- .github/workflows/main.yml
       - name: Obnovenie posledných platných dát katalyzátorov
+        if: false
         id: restore
         uses: actions/cache/restore@v4
         with:
@@ -30,7 +33,7 @@ jobs:
           key: catalysts-nikdy-nezhodne-${{ github.run_id }}
           restore-keys: catalysts-
       - name: Aktualizácia katalyzátorov (BioPharmCatalyst)
-        if: github.event_name != 'push' || steps.restore.outputs.cache-matched-key == ''
+        if: false
         env:
           BPC_API_KEY: ${{ secrets.BPC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
