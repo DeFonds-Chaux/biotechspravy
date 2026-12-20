@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Search from '../components/Search.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
 import { upcoming } from '../lib/catalysts';
@@ -11,10 +12,12 @@ const next = upcoming('pdufa').slice(0, 5);
 <Base title="Biotech správy">
   <section class="hero">
     <h1>Nové lieky a schválenia, zrozumiteľne</h1>
-    <p>Čo je nové v liečbe rakoviny a iných ochorení, čo schválila FDA a EMA a čo nás čaká.</p>
+    <p>Novinky o medicínskych pokrokoch pre každého. Nové lieky, schválenia a výsledky štúdií, vysvetlené jasne a bez konšpirácií.</p>
   </section>
   <div class={SHOW_CALENDARS ? "layout" : ""}>
     <section>
+      <Search />
+      <div id="article-list">
       <h2 style="margin-top:.5rem">Najnovšie články</h2>
       {posts.length === 0 && <p class="note">Prvé články pribudnú čoskoro.</p>}
       {posts.map((p) => (
@@ -24,6 +27,7 @@ const next = upcoming('pdufa').slice(0, 5);
           <p>{p.data.description}</p>
         </a>
       ))}
+      </div>
     </section>
     {SHOW_CALENDARS && <aside class="side">
       <h2>Blížiace sa rozhodnutia FDA</h2>

@@ -1,0 +1,60 @@
+---
+import { u } from '../lib/url';
+---
+<form class="search" role="search" onsubmit="return false">
+  <input id="q" type="search" placeholder="Hľadať v článkoch, napríklad pankreas" aria-label="Hľadať v článkoch" autocomplete="off" />
+</form>
+<div id="results" hidden></div>
+<script is:inline define:vars={{ indexUrl: u('/search.json'), base: u('/clanky/') }}>
+  (function () {
+    var q = document.getElementById('q');
+    var box = document.getElementById('results');
+    var data = null, loading = null;
+    function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+    function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function load() {
+      if (data) return Promise.resolve(data);
+      if (!loading) loading = fetch(indexUrl).then(function (r) { return r.json(); }).then(function (d) {
+        d.forEach(function (a) { a.n = norm(a.title + ' ' + a.description + ' ' + a.category); a.nt = norm(a.text); });
+        data = d; return d;
+      });
+      return loading;
+    }
+    function snippet(a, tokens) {
+      var low = a.nt, pos = -1;
+      for (var i = 0; i < tokens.length; i++) { var p = low.indexOf(tokens[i]); if (p >= 0 && (pos < 0 || p < pos)) pos = p; }
+      if (pos < 0) return '';
+      var from = Math.max(0, pos - 60), to = Math.min(a.text.length, pos + 120);
+      return (from > 0 ? '… ' : '') + a.text.slice(from, to) + (to < a.text.length ? ' …' : '');
+    }
+    function run() {
+      var list = document.getElementById('article-list');
+      var term = norm(q.value).trim();
+      if (!term) { box.hidden = true; box.innerHTML = ''; if (list) list.hidden = false; return; }
+      load().then(function (d) {
+        if (norm(q.value).trim() !== term) return;
+        var tokens = term.split(/\s+/);
+        var hits = d.map(function (a) {
+          var ok = tokens.every(function (t) { return a.n.indexOf(t) >= 0 || a.nt.indexOf(t) >= 0; });
+          if (!ok) return null;
+          var score = tokens.reduce(function (s, t) { return s + (a.n.indexOf(t) >= 0 ? 3 : 0) + (a.nt.indexOf(t) >= 0 ? 1 : 0); }, 0);
+          return { a: a, score: score };
+        }).filter(Boolean).sort(function (x, y) { return y.score - x.score || (x.a.date < y.a.date ? 1 : -1); });
+        if (list) list.hidden = true;
+        box.hidden = false;
+        if (!hits.length) { box.innerHTML = '<p class="note">Pre „' + esc(q.value.trim()) + '" sa nenašlo nič. Skúste iné slovo.</p>'; return; }
+        box.innerHTML = '<p class="note">Nájdené články: ' + hits.length + '</p>' + hits.map(function (h) {
+          var a = h.a, sn = snippet(a, tokens);
+          return '<a class="card" href="' + base + a.id + '/"><span class="meta">' + esc(a.category) + ' · ' + new Date(a.date).toLocaleDateString('sk-SK') + '</span><h3>' + esc(a.title) + '</h3><p>' + esc(sn || a.description) + '</p></a>';
+        }).join('');
+      });
+    }
+    q.addEventListener('input', run);
+  })();
+</script>
+<style is:global>
+  .search { margin:1.25rem 0 .5rem; }
+  .search input { width:100%; padding:.8rem 1rem; font:inherit; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  .search input:focus { outline:2px solid var(--accent); outline-offset:1px; }
+  [hidden] { display:none !important; }
+</style>
