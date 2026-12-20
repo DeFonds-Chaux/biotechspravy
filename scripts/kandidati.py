@@ -29,12 +29,10 @@ RSS_SOURCES = [
      ["https://www.prnewswire.com/rss/health-latest-news/fda-approval-list.rss"], 0),
     ("PR Newswire – klinické štúdie", "firma",
      ["https://www.prnewswire.com/rss/health-latest-news/clinical-trials-medical-discoveries-list.rss"], 0),
-    ("GlobeNewswire – klinické štúdie", "firma",
-     ["https://www.globenewswire.com/RssFeed/subjectcode/14-Clinical%20Study/feedTitle/GlobeNewswire%20-%20Clinical%20Study",
-      "https://www.globenewswire.com/RssFeed/subjectcode/14-Clinical%20Study%20Results/feedTitle/GlobeNewswire%20-%20Clinical%20Study%20Results"], 0),
-    ("GlobeNewswire – schválenia", "firma",
-     ["https://www.globenewswire.com/RssFeed/subjectcode/18-Regulatory%20Approvals/feedTitle/GlobeNewswire%20-%20Regulatory%20Approvals",
-      "https://www.globenewswire.com/RssFeed/subjectcode/16-Regulatory%20Approvals/feedTitle/GlobeNewswire%20-%20Regulatory%20Approvals"], 0),
+    ("PR Newswire – biotechnológie", "firma",
+     ["https://www.prnewswire.com/rss/health-latest-news/biotechnology-list.rss"], 0),
+    ("PR Newswire – farmácia", "firma",
+     ["https://www.prnewswire.com/rss/health-latest-news/medical-pharmaceuticals-list.rss"], 0),
 ]
 PUBMED_JOURNALS = ['"N Engl J Med"', '"Lancet"', '"Lancet Oncol"', '"JAMA"', '"J Clin Oncol"',
                    '"Nat Med"', '"Ann Oncol"', '"JAMA Oncol"', '"Cell"', '"Nature"']
@@ -46,13 +44,17 @@ NOISE = re.compile(
     r"board of directors|annual (general )?meeting|investor (conference|presentation|day)|"
     r"to present at|webcast|conference call|stock repurchase|nasdaq (listing|compliance|minimum)|"
     r"reverse (stock )?split|inducement grant|stock option|warrant|shareholder|to participate in|"
-    r"fireside chat|class action|investor alert|law firm|pomerantz|rosen|bragar|faruqi",
+    r"fireside chat|class action|investor alert|law firm|pomerantz|rosen|bragar|faruqi|"
+    r"business hours|expressions? of interest|completes integration|congratulates|"
+    r"acquisition of|to acquire|merger|completes (the )?(sale|purchase)|guidances?\b|"
+    r"call for (nominations|applications|experts)|vacanc|webinar|workshop",
     re.I)
 
 # (vzor, body, dôvod)
 RULES = [
     (r"fda approv|approves|receives (fda )?approval|marketing authori[sz]ation|"
      r"european commission (approv|grant)|chmp|positive opinion", 5, "schválenie / rozhodnutie regulátora"),
+    (r"\bapproved (in|by|for)\b|\bapproval\b|\bclearance\b", 3, "schválenie"),
     (r"met (its |the )?primary endpoint|primary endpoint (was )?met|statistically significant", 3, "splnený primárny cieľ"),
     (r"phase\s*(3|iii)\b", 3, "fáza 3"),
     (r"overall survival|progression[- ]free survival|complete response|remission", 2, "klinický prínos"),
@@ -121,7 +123,7 @@ def fetch_rss(urls):
 
 def fetch_pubmed(days):
     term = "(" + " OR ".join(f"{j}[ta]" for j in PUBMED_JOURNALS) + ") AND " \
-           '("clinical trial, phase iii"[pt] OR "clinical trial, phase ii"[pt] OR "randomized controlled trial"[pt])'
+           '("clinical trial"[pt] OR "randomized controlled trial"[pt])'
     try:
         base = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
         ids = requests.get(base + "esearch.fcgi", headers=UA, timeout=30, params={
