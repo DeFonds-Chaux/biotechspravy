@@ -21,12 +21,14 @@ jobs:
         with:
           python-version: '3.12'
       - name: Obnovenie posledných platných dát katalyzátorov
+        id: restore
         uses: actions/cache/restore@v4
         with:
           path: src/data/catalysts.json
           key: catalysts-nikdy-nezhodne-${{ github.run_id }}
           restore-keys: catalysts-
       - name: Aktualizácia katalyzátorov (BioPharmCatalyst)
+        if: github.event_name != 'push' || steps.restore.outputs.cache-matched-key == ''
         env:
           BPC_API_KEY: ${{ secrets.BPC_API_KEY }}
         run: |

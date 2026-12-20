@@ -138,9 +138,11 @@ def fetch(url, key, attempts=3):
             if isinstance(data, dict):
                 data = data.get("data") or data.get("results") or []
             return data if isinstance(data, list) else []
+        body = " ".join(r.text.split())[:150]
+        print(f"HTTP {r.status_code}: {body}")
         if i < attempts - 1:
             wait = 15 * (i + 1)
-            print(f"HTTP {r.status_code}, skúšam znova o {wait}s...")
+            print(f"skúšam znova o {wait}s...")
             time.sleep(wait)
     raise RuntimeError(f"HTTP {r.status_code}")
 
