@@ -5,6 +5,15 @@ on:
       days:
         description: Za koľko dní späť hľadať
         default: '7'
+      extra_tickers:
+        description: Dočasné tickery navyše (napr. RVMD,MRNA)
+        default: ''
+      only_new:
+        description: Ukázať len nové (nie to, čo už bolo)
+        type: boolean
+        default: false
+  schedule:
+    - cron: '30 5 * * 1-5'
 permissions:
   contents: read
 jobs:
@@ -16,4 +25,25 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests
-      - run: python scripts/kandidati.py --days "${{ github.event.inputs.days || 7 }}"
+      - name: Obnovenie zoznamu už videných správ
+        uses: actions/cache/restore@v4
+        with:
+          path: .digest_seen.json
+          key: digest-seen-nikdy-${{ github.run_id }}
+          restore-keys: digest-seen-
+      - name: Zoznam kandidátov
+        env:
+          WATCHLIST: ${{ secrets.WATCHLIST }}
+          EXTRA_TICKERS: ${{ github.event.inputs.extra_tickers }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ONLY_NEW=""
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.only_new }}" = "true" ]; then ONLY_NEW="--only-new"; fi
+          python scripts/kandidati.py --days "${{ github.event.inputs.days || 2 }}" $ONLY_NEW
+      - name: Uloženie zoznamu videných správ
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .digest_seen.json
+          key: digest-seen-${{ github.run_id }}

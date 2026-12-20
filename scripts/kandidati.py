@@ -8,12 +8,15 @@ import argparse
 import datetime as dt
 import email.utils
 import html
+import json
 import os
 import re
 import sys
+import urllib.parse
 import xml.etree.ElementTree as ET
 
 import requests
+from pathlib import Path
 
 UA = {"User-Agent": "BiotechSpravy-digest (+https://github.com/DeFonds-Chaux/biotechspravy)"}
 MAX_OUT = 15
@@ -47,13 +50,16 @@ NOISE = re.compile(
     r"fireside chat|class action|investor alert|law firm|pomerantz|rosen|bragar|faruqi|"
     r"business hours|expressions? of interest|completes integration|congratulates|"
     r"acquisition of|to acquire|merger|completes (the )?(sale|purchase)|guidances?\b|"
-    r"call for (nominations|applications|experts)|vacanc|webinar|workshop",
+    r"call for (nominations|applications|experts)|vacanc|webinar|workshop|"
+    r"price target|short interest|institutional|stake in|shares (sold|bought|acquired)|"
+    r"position in|holdings|analyst|upgrade|downgrade|510\(k\)|\bcorrection\b|nominated",
     re.I)
 
 # (vzor, body, dôvod)
 RULES = [
     (r"fda approv|approves|receives (fda )?approval|marketing authori[sz]ation|"
      r"european commission (approv|grant)|chmp|positive opinion", 5, "schválenie / rozhodnutie regulátora"),
+    (r"commercial availability|now available|launch(es|ed)?\b|reimbursement|marketing authori", 3, "dostupnosť / uvedenie na trh"),
     (r"\bapproved (in|by|for)\b|\bapproval\b|\bclearance\b", 3, "schválenie"),
     (r"met (its |the )?primary endpoint|primary endpoint (was )?met|statistically significant", 3, "splnený primárny cieľ"),
     (r"phase\s*(3|iii)\b", 3, "fáza 3"),
@@ -64,6 +70,35 @@ RULES = [
     (r"cancer|oncolog|tumou?r|carcinoma|leukemia|lymphoma|myeloma|melanoma", 1, "onkológia"),
     (r"abstract|poster|selected for|accepted for", -3, "len konferenčný abstrakt"),
 ]
+
+
+
+GENERIC_QUERIES = [
+    '"FDA approves" OR "FDA approval" (cancer OR drug OR therapy OR treatment)',
+    '"primary endpoint" (met OR positive) "phase 3"',
+    '"CHMP" "positive opinion"',
+    '"European Commission" approval (drug OR cancer OR therapy)',
+    'breakthrough cancer drug trial results',
+]
+
+
+def gnews_url(query, days):
+    q = urllib.parse.quote(f"{query} when:{days}d")
+    return f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
+
+
+def fetch_gnews(query, days):
+    items, st = fetch_rss([gnews_url(query, days)])
+    for it in items:
+        m = re.match(r"^(.*) - ([^-]{2,40})$", it["title"])
+        if m:
+            it["title"], it["summary"] = m.group(1).strip(), f"{m.group(2).strip()} {it['summary']}"
+    return items, st
+
+
+def watchlist():
+    raw = os.environ.get("WATCHLIST", "") + "," + os.environ.get("EXTRA_TICKERS", "")
+    return sorted({t.strip().upper() for t in re.split(r"[,\s]+", raw) if t.strip()})
 
 
 def clean(text):
@@ -159,31 +194,103 @@ def score(item, weight):
     return pts, why
 
 
-def build(days):
+def build(days, only_new=False):
     since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
     status, pool = [], []
     for name, kind, urls, weight in RSS_SOURCES:
         items, st = fetch_rss(urls)
         status.append((name, st))
-        pool += [(i, name, kind, weight) for i in items]
+        pool += [(i, name, kind, weight, None) for i in items]
     items, st = fetch_pubmed(days)
     status.append(("PubMed – top časopisy", st))
-    pool += [(i, "PubMed – top časopisy", "štúdia", 4) for i in items]
+    pool += [(i, "PubMed – top časopisy", "štúdia", 4, None) for i in items]
 
+    for q in GENERIC_QUERIES:
+        items, st = fetch_gnews(q, days)
+        status.append((f"Správy – {q[:38]}…", st))
+        pool += [(i, "Správy (Google News)", "správa", 0, None) for i in items]
+    wl = watchlist()
+    wl_ok = 0
+    for t in wl:
+        items, st = fetch_gnews(f'{t} (FDA OR approval OR trial OR results OR data OR launch OR approved)', days)
+        wl_ok += st.startswith("OK")
+        pool += [(i, "Správy (Google News)", f"sledovaná firma {t}", 3, t) for i in items]
+    if wl:
+        status.append((f"Sledované firmy ({len(wl)})", f"OK pre {wl_ok}"))
+
+    seen_state = load_seen()
     seen, ranked = set(), []
-    for it, name, kind, weight in pool:
+    for it, name, kind, weight, ticker in pool:
         if it["date"] and it["date"] < since:
             continue
-        key = re.sub(r"\W+", "", it["title"].lower())[:80]
+        key = re.sub(r"\W+", "", it["title"].lower())[:60]
         if key in seen:
             continue
         seen.add(key)
         pts, why = score(it, weight)
         if pts is None or pts <= 0:
             continue
-        ranked.append((pts, it, name, kind, why))
+        if ticker:
+            why = [f"sledovaná firma {ticker}"] + why
+        if only_new and key in seen_state:
+            continue
+        ranked.append((pts, it, name, kind, why, key))
     ranked.sort(key=lambda r: (-r[0], -(r[1]["date"].timestamp() if r[1]["date"] else 0)))
-    return ranked[:MAX_OUT], status, len(pool)
+    ranked = ranked[:MAX_OUT]
+    for r in ranked:
+        seen_state[r[5]] = dt.date.today().isoformat()
+    save_seen(seen_state)
+    return [r[:5] for r in ranked], status, len(pool)
+
+
+SEEN_FILE = Path(os.environ.get("SEEN_FILE", ".digest_seen.json"))
+
+
+def load_seen():
+    try:
+        d = json.loads(SEEN_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    cutoff = (dt.date.today() - dt.timedelta(days=60)).isoformat()
+    return {k: v for k, v in d.items() if v >= cutoff}
+
+
+def save_seen(d):
+    try:
+        SEEN_FILE.write_text(json.dumps(d), encoding="utf-8")
+    except Exception:
+        pass
+
+
+def telegram(ranked, days):
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not (token and chat):
+        print("Telegram: tajomstvá nie sú nastavené, preskakujem.")
+        return
+    today = dt.date.today().strftime("%d. %m. %Y")
+    if not ranked:
+        msgs = [f"📋 <b>Kandidáti na články – {today}</b>\nNič nové."]
+    else:
+        msgs, cur = [], f"📋 <b>Kandidáti na články – {today}</b>\n\n"
+        for i, (pts, it, name, kind, why) in enumerate(ranked, 1):
+            d = it["date"].strftime("%d.%m.") if it["date"] else "?"
+            block = (f"<b>{i}. {html.escape(it['title'])}</b>\n"
+                     f"{d} · {html.escape(name)} · {pts:g}\n"
+                     f"{html.escape(', '.join(why) or '—')}\n"
+                     f"{html.escape(it['link'])}\n\n")
+            if len(cur) + len(block) > 3800:
+                msgs.append(cur)
+                cur = ""
+            cur += block
+        msgs.append(cur)
+    for m in msgs:
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=20,
+                              json={"chat_id": chat, "text": m, "parse_mode": "HTML",
+                                    "disable_web_page_preview": True})
+            print(f"Telegram: HTTP {r.status_code}")
+        except Exception as e:
+            print(f"Telegram: chyba {type(e).__name__}")
 
 
 def render(ranked, status, total, days):
@@ -205,14 +312,16 @@ def render(ranked, status, total, days):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--only-new", action="store_true", help="ukáž len to, čo ešte nebolo")
     args = ap.parse_args()
-    ranked, status, total = build(args.days)
+    ranked, status, total = build(args.days, args.only_new)
     md = render(ranked, status, total, args.days)
     print(md)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as f:
             f.write(md + "\n")
+    telegram(ranked, args.days)
     return 0
 
 
