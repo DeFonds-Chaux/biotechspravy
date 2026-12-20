@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('articles', (p) => !p.data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 6);
+---
+<Base title="Biotech správy">
+  <section class="hero">
+    <h1>Nové lieky a schválenia, zrozumiteľne</h1>
+    <p>Čo je nové v liečbe rakoviny a iných ochorení, čo schválila FDA a EMA a čo nás čaká. Písané pre bežných ľudí, s dátumami a firmami pre tých, ktorých zaujíma aj investičná stránka.</p>
+  </section>
+  <h2>Najnovšie články</h2>
+  {posts.map((p) => (
+    <a class="card" href={`/clanky/${p.id}/`}>
+      <span class="meta">{p.data.category} · {p.data.date.toLocaleDateString('sk-SK')}</span>
+      <h3>{p.data.title}</h3>
+      <p>{p.data.description}</p>
+    </a>
+  ))}
+  <div class="box">
+    <strong>Týždenný prehľad na email</strong>
+    <p class="meta">Formulár na odber pridáme v ďalšom kroku.</p>
+  </div>
+</Base>
