@@ -1,0 +1,4 @@
+[
+  { "category": "pdufa", "date": "2027-01-20", "ticker": "XXXX", "company": "Ukážková firma A", "drug": "Ukážkový liek 1", "indication": "Ukážková indikácia", "stage": "", "type": "PDUFA", "sample": true },
+  { "category": "fda", "date": "2027-01-25", "ticker": "YYYY", "company": "Ukážková firma B", "drug": "Ukážkový liek 2", "indication": "Ukážková indikácia", "stage": "Fáza 3", "type": "Hlavné výsledky štúdie", "sample": true }
+]
