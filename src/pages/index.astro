@@ -10,6 +10,7 @@ import featuredIds from '../data/najcitanejsie.json';
 const posts = (await getCollection('articles', (p) => !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const next = upcoming('pdufa').slice(0, 5);
+const outlook = posts.find((p) => p.data.category === 'Týždenný výhľad');
 const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(Boolean);
 ---
 <Base title="Biotech správy">
@@ -41,6 +42,13 @@ const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(
             <strong>{p.data.title}</strong>
           </a>
         ))}
+      </div>}
+      {outlook && <div class="side">
+        <h2>Čo nás čaká v týždni</h2>
+        <a class="top" href={u(`/clanky/${outlook.id}/`)}>
+          <span class="meta">{fmt(outlook.data.date)}</span>
+          <strong>{outlook.data.title}</strong>
+        </a>
       </div>}
       <div class="side"><Subscribe /></div>
       {SHOW_CALENDARS && <div class="side">
