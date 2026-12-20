@@ -42,7 +42,8 @@ PUBMED_JOURNALS = ['"N Engl J Med"', '"Lancet"', '"Lancet Oncol"', '"JAMA"', '"J
 
 # Šum, ktorý nikoho nezaujíma (vyradí sa úplne)
 NOISE = re.compile(
-    r"public offering|private placement|registered direct|financing|raises \$|prices \$|"
+    r"undervalued|overvalued|fair value|reiterates|price target|buy rating|"
+    r"(stock|shares) (jumps|falls|surges|drops|rises)|public offering|private placement|registered direct|financing|raises \$|prices \$|"
     r"financial results|earnings|quarter|fiscal year|dividend|appoints|appointment|"
     r"board of directors|annual (general )?meeting|investor (conference|presentation|day)|"
     r"to present at|webcast|conference call|stock repurchase|nasdaq (listing|compliance|minimum)|"
