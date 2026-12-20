@@ -79,8 +79,9 @@ def build(events, today, window=WINDOW_DAYS):
 
 
 def fetch(url, key):
-    r = requests.get(url, params={"key": key}, timeout=30)
-    r.raise_for_status()
+    r = requests.get(url, params={"key": key.strip()}, timeout=30)
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code}")
     data = r.json()
     if isinstance(data, dict):
         data = data.get("data") or data.get("results") or []
@@ -97,7 +98,7 @@ def main():
         try:
             events.extend(fetch(url, key))
         except Exception as e:  # kľúč sa nikdy nevypisuje
-            print(f"Chyba pri {url.rsplit('/', 1)[-1]}: {type(e).__name__} - ponechávam existujúce dáta.")
+            print(f"Chyba pri {url.rsplit('/', 1)[-1]}: {type(e).__name__} {e} - ponechávam existujúce dáta.")
             return 0
     result = build(events, datetime.date.today())
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
