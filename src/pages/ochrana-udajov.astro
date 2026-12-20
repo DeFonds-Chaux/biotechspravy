@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import kontakt from '../data/kontakt.json';
+const ma = kontakt.prevadzkovatel && kontakt.email;
+---
+<Base title="Ochrana osobných údajov" description="Ako spracúvame e-mail pri odbere správ.">
+  <article>
+    <h1>Ochrana osobných údajov</h1>
+    <p>Táto stránka vysvetľuje, ako spracúvame osobné údaje pri odbere e-mailových správ z webu biotechspravy.sk.</p>
+    <h2>Prevádzkovateľ</h2>
+    {ma
+      ? <p>{kontakt.prevadzkovatel}, kontakt: <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a></p>
+      : <p><strong>Doplniť pred spustením:</strong> meno prevádzkovateľa a kontaktný e-mail (súbor <code>src/data/kontakt.json</code>).</p>}
+    <h2>Aké údaje a prečo</h2>
+    <p>Ak sa prihlásite na odber, spracúvame vašu <strong>e-mailovú adresu</strong> a údaje o prihlásení (čas a IP adresa), aby sme vám mohli posielať prehľad nových článkov a vedeli preukázať váš súhlas. Iné údaje nezbierame.</p>
+    <h2>Právny základ a doba uchovávania</h2>
+    <p>Základom je váš súhlas (čl. 6 ods. 1 písm. a) nariadenia GDPR). Údaje uchovávame, kým odber neukončíte. Súhlas môžete kedykoľvek odvolať odkazom na odhlásenie v každom e-maile alebo napísaním na kontakt vyššie.</p>
+    <h2>Komu údaje sprístupňujeme</h2>
+    <p>E-maily rozosiela poskytovateľ služby <strong>MailerLite</strong>, ktorý údaje spracúva v našom mene. Ďalej ich nikomu nepredávame ani neposkytujeme na reklamné účely.</p>
+    <h2>Vaše práva</h2>
+    <p>Máte právo na prístup k údajom, ich opravu a vymazanie, obmedzenie spracúvania, prenosnosť a právo podať sťažnosť na Úrade na ochranu osobných údajov Slovenskej republiky.</p>
+    <h2>Webová stránka</h2>
+    <p>Stránka v súčasnosti nepoužíva sledovacie ani reklamné cookies. V prehliadači sa ukladá len vaša voľba svetlého alebo tmavého režimu. Ak pridáme meranie návštevnosti, tieto zásady aktualizujeme.</p>
+  </article>
+</Base>

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
+import Subscribe from '../components/Subscribe.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
 import { upcoming } from '../lib/catalysts';
@@ -41,6 +42,7 @@ const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(
           </a>
         ))}
       </div>}
+      <div class="side"><Subscribe /></div>
       {SHOW_CALENDARS && <div class="side">
         <h2>Blížiace sa rozhodnutia FDA</h2>
         {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
