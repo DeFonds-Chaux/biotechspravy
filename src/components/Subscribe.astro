@@ -5,6 +5,7 @@ import ml from '../data/mailerlite.json';
 <div class="subscribe" data-account={ml.account} data-form={ml.formCode}>
   <h3>Nové články na e-mail</h3>
   <p class="note">Prehľad najnovších správ o liekoch, raz týždenne. Odhlásiť sa môžete kedykoľvek.</p>
+  <p class="note sub-consent">Kliknutím na tlačidlo a prihlásením na odber súhlasíte so zasielaním prehľadu nových článkov na váš e-mail.</p>
   <button type="button" class="sub-open">Prihlásiť sa na odber</button>
   <div class="sub-slot"></div>
   <p class="note sub-small">Po kliknutí sa načíta formulár od služby MailerLite. <a href={u('/ochrana-udajov/')}>Ochrana údajov</a></p>
@@ -33,6 +34,7 @@ import ml from '../data/mailerlite.json';
   .subscribe h3 { margin:.1rem 0 .3rem; font-size:1.1rem; color:var(--text); }
   .subscribe .sub-open { width:100%; padding:.65rem 1rem; margin:.5rem 0; font:inherit; font-weight:700; color:#fff; background:var(--accent); border:0; border-radius:10px; cursor:pointer; }
   .subscribe .sub-open:hover { filter:brightness(1.08); }
+  .subscribe .sub-consent { font-size:.82rem; margin:.4rem 0 0; }
   .subscribe .sub-small { font-size:.78rem; margin:.4rem 0 0; }
   .subscribe-wrap { margin:2.5rem 0 0; background:var(--card-tint); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:1rem 1.25rem; max-width:480px; }
 </style>

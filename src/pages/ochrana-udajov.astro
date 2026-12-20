@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import analytika from '../data/analytika.json';
 import kontakt from '../data/kontakt.json';
 const ma = kontakt.prevadzkovatel && kontakt.email;
 ---
@@ -21,6 +22,7 @@ const ma = kontakt.prevadzkovatel && kontakt.email;
     <h2>Vaše práva</h2>
     <p>Máte právo na prístup k údajom, ich opravu a vymazanie, obmedzenie spracúvania, prenosnosť a právo podať sťažnosť na Úrade na ochranu osobných údajov Slovenskej republiky.</p>
     <h2>Webová stránka</h2>
-    <p>Stránka v súčasnosti nepoužíva sledovacie ani reklamné cookies. V prehliadači sa ukladá len vaša voľba svetlého alebo tmavého režimu. Ak pridáme meranie návštevnosti, tieto zásady aktualizujeme.</p>
+    <p>Stránka nepoužíva sledovacie ani reklamné cookies. V prehliadači sa ukladá len vaša voľba svetlého alebo tmavého režimu. Ak pridáme meranie návštevnosti, tieto zásady aktualizujeme.</p>
+    {analytika.goatcounter && <p>Návštevnosť merame nástrojom <strong>GoatCounter</strong>, ktorý nepoužíva cookies, neukladá nič do vášho zariadenia a nevytvára profily návštevníkov. Zaznamenáva len anonymné počty zobrazení stránok, odkiaľ návštevník prišiel a typ zariadenia. Štatistiky vidí len prevádzkovateľ stránky.</p>}
   </article>
 </Base>

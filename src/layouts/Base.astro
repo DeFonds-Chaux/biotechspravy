@@ -3,6 +3,7 @@ import { u, launched } from '../lib/url';
 import { SHOW_CALENDARS } from '../lib/features';
 const { title, noindex = false, description = 'Zrozumiteľné správy o nových liekoch a schváleniach FDA a EMA, hlavne v onkológii.' } = Astro.props;
 const fullTitle = title === 'Biotech správy' ? title : `${title} | Biotech správy`;
+import analytika from '../data/analytika.json';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>
@@ -24,6 +25,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
       })();
     </script>
+    {launched && analytika.goatcounter && <script is:inline data-goatcounter={`https://${analytika.goatcounter}.goatcounter.com/count`} async src="//gc.zgo.at/count.js"></script>}
   </head>
   <body>
     <header>
