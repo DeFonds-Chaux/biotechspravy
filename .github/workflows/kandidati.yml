@@ -1,0 +1,19 @@
+name: Kandidáti na články
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Za koľko dní späť hľadať
+        default: '7'
+permissions:
+  contents: read
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python scripts/kandidati.py --days "${{ github.event.inputs.days || 7 }}"
