@@ -1,3 +1,5 @@
-// Kalendáre (PDUFA a FDA) sú pozastavené, kým nie je vyriešená licencia na dáta.
-// Návrat: prepnúť na true (a vrátiť dáta podľa poznámky v .github/workflows/main.yml).
-export const SHOW_CALENDARS = false;
+// Kalendár PDUFA beží z ručného zoznamu s odkazmi na primárne zdroje (src/data/pdufa_manual.json).
+// FDA kalendár (ostatné udalosti) potrebuje dáta z BPC a ostáva skrytý, kým nie je vyriešená licencia.
+export const SHOW_PDUFA = true;
+export const SHOW_FDA_CALENDAR = false;
+export const SHOW_CALENDARS = SHOW_PDUFA || SHOW_FDA_CALENDAR;

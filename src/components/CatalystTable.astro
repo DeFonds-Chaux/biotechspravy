@@ -5,7 +5,7 @@ const { items, showStage = true } = Astro.props;
 {items.length === 0 ? <p class="note">V najbližších 30 dňoch nie sú žiadne termíny.</p> : (
   <div class="tw">
     <table>
-      <thead><tr><th>Dátum</th><th>Firma</th><th>Liek</th><th>Indikácia</th>{showStage && <th>Fáza</th>}<th>Typ</th></tr></thead>
+      <thead><tr><th>Dátum</th><th>Firma</th><th>Liek</th><th>Indikácia</th>{showStage && <th>Fáza</th>}<th>Typ</th><th>Zdroj</th></tr></thead>
       <tbody>
         {items.map((c) => (
           <tr>
@@ -15,6 +15,7 @@ const { items, showStage = true } = Astro.props;
             <td title={c.indication_en && c.indication_en !== c.indication ? c.indication_en : undefined}>{c.indication}</td>
             {showStage && <td>{c.stage || '—'}</td>}
             <td>{c.type}</td>
+            <td>{c.source ? <a href={c.source} rel="noopener nofollow" target="_blank">{c.source_label || 'Zdroj'}</a> : '—'}</td>
           </tr>
         ))}
       </tbody>

@@ -3,13 +3,13 @@ import Base from '../layouts/Base.astro';
 import CatalystTable from '../components/CatalystTable.astro';
 import { upcoming } from '../lib/catalysts';
 import { u } from '../lib/url';
-import { SHOW_CALENDARS } from '../lib/features';
+import { SHOW_PDUFA, SHOW_FDA_CALENDAR } from '../lib/features';
 const items = upcoming('pdufa');
 const hasSample = items.some((c) => c.sample);
 ---
-<Base noindex={!SHOW_CALENDARS} title="Kalendár PDUFA" description="Termíny rozhodnutí FDA (PDUFA) o schválení liekov v najbližších 30 dňoch.">
+<Base noindex={!SHOW_PDUFA} title="Kalendár PDUFA" description="Termíny rozhodnutí FDA (PDUFA) o schválení liekov v najbližších 30 dňoch.">
   <h1>Kalendár PDUFA</h1>
-  <p>Termíny, do ktorých má FDA rozhodnúť o schválení lieku, na najbližších 30 dní. Dátumy sa môžu posunúť, preto vždy overte aktuálny stav. Ostatné udalosti nájdete v <a href={u('/fda-kalendar/')}>FDA kalendári</a>.</p>
+  <p>Termíny, do ktorých má FDA rozhodnúť o schválení lieku, na najbližších 30 dní. Dátumy sa môžu posunúť, preto vždy overte aktuálny stav. Zoznam zostavujeme z tlačových správ firiem, pri každom termíne je odkaz na zdroj, a nie je úplný.{SHOW_FDA_CALENDAR && <> Ostatné udalosti nájdete v <a href={u('/fda-kalendar/')}>FDA kalendári</a>.</>}</p>
   {hasSample && <p class="note"><b>Ukážkové dáta.</b></p>}
   <CatalystTable items={items} showStage={false} />
   <p class="note">Nejde o investičné poradenstvo.</p>

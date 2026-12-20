@@ -5,7 +5,7 @@ import Subscribe from '../components/Subscribe.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
 import { upcoming } from '../lib/catalysts';
-import { SHOW_CALENDARS } from '../lib/features';
+import { SHOW_PDUFA, SHOW_FDA_CALENDAR } from '../lib/features';
 import featuredIds from '../data/najcitanejsie.json';
 const posts = (await getCollection('articles', (p) => !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
@@ -51,13 +51,13 @@ const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(
         </a>
       </div>}
       <div class="side"><Subscribe /></div>
-      {SHOW_CALENDARS && <div class="side">
+      {SHOW_PDUFA && <div class="side">
         <h2>Blížiace sa rozhodnutia FDA</h2>
         {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
         {next.map((c) => (
           <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
         ))}
-        <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></p>
+        <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a>{SHOW_FDA_CALENDAR && <> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></>}</p>
       </div>}
     </aside>
   </div>

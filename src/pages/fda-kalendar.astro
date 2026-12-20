@@ -3,11 +3,11 @@ import Base from '../layouts/Base.astro';
 import CatalystTable from '../components/CatalystTable.astro';
 import { upcoming } from '../lib/catalysts';
 import { u } from '../lib/url';
-import { SHOW_CALENDARS } from '../lib/features';
+import { SHOW_FDA_CALENDAR } from '../lib/features';
 const items = upcoming('fda');
 const hasSample = items.some((c) => c.sample);
 ---
-<Base noindex={!SHOW_CALENDARS} title="FDA kalendár" description="Ďalšie udalosti v biotechnológiách na najbližších 30 dní: konferencie, podania, výsledky štúdií a poradné panely FDA.">
+<Base noindex={!SHOW_FDA_CALENDAR} title="FDA kalendár" description="Ďalšie udalosti v biotechnológiách na najbližších 30 dní: konferencie, podania, výsledky štúdií a poradné panely FDA.">
   <h1>FDA kalendár</h1>
   <p>Ostatné dôležité udalosti na najbližších 30 dní: výsledky štúdií, podania žiadostí, konferencie a poradné panely FDA. Termíny rozhodnutí o schválení sú v <a href={u('/kalendar-pdufa/')}>kalendári PDUFA</a>.</p>
   {hasSample && <p class="note"><b>Ukážkové dáta.</b></p>}

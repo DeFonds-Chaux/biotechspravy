@@ -21,7 +21,8 @@ jobs:
         with:
           python-version: '3.12'
       # POZASTAVENÉ: dáta z BioPharmCatalyst sa na web nezapisujú, kým BPC neodpovie na licenciu.
-      # Návrat: git checkout 7aa19f8 -- .github/workflows/main.yml  (posledná verzia s dátami z BPC)
+      # Zapnutie: zmazať dva riadky `if: false` nižšie (pri krokoch s BPC) a pridať secret BPC_API_KEY.
+      # Ručný kalendár (src/data/pdufa_manual.json) sa s dátami z BPC spája automaticky.
       - name: Obnovenie posledných platných dát katalyzátorov
         if: false
         id: restore
