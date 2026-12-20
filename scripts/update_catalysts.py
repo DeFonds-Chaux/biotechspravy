@@ -93,11 +93,6 @@ def main():
     if not key:
         print("BPC_API_KEY nie je nastavený - ponechávam existujúce dáta.")
         return 0
-    k = key.strip()
-    odd = sorted({c for c in k if not c.isalnum() and c not in "-_"})
-    print(f"Diagnostika kľúča: dĺžka {len(k)}, nepatričné znaky: {len(odd)}, "
-          f"úvodzovky: {'áno' if any(c in k for c in chr(34)+chr(39)) else 'nie'}, "
-          f"pôvodná dĺžka bez orezania: {len(key)}")
     events = []
     for url in ENDPOINTS:
         try:
