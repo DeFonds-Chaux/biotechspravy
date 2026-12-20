@@ -2,17 +2,21 @@
 import Base from '../layouts/Base.astro';
 import analytika from '../data/analytika.json';
 import kontakt from '../data/kontakt.json';
+import { SHOW_SUBSCRIBE } from '../lib/features';
 const ma = kontakt.prevadzkovatel && kontakt.email;
 ---
-<Base title="Ochrana osobných údajov" description="Ako spracúvame e-mail pri odbere správ.">
+<Base title="Ochrana osobných údajov" description={SHOW_SUBSCRIBE ? 'Ako spracúvame e-mail pri odbere správ.' : 'Web biotechspravy.sk nezbiera osobné údaje návštevníkov.'}>
   <article>
     <h1>Ochrana osobných údajov</h1>
-    <p>Táto stránka vysvetľuje, ako spracúvame osobné údaje pri odbere e-mailových správ z webu biotechspravy.sk.</p>
+    {SHOW_SUBSCRIBE
+      ? <p>Táto stránka vysvetľuje, ako spracúvame osobné údaje pri odbere e-mailových správ z webu biotechspravy.sk.</p>
+      : <p>Web biotechspravy.sk nezbiera osobné údaje návštevníkov. Neponúka registráciu, komentáre ani odber správ.</p>}
     <h2>Prevádzkovateľ</h2>
     {ma
       ? <><p>{kontakt.prevadzkovatel}, kontakt: <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a></p>
          <p>Úplné identifikačné údaje prevádzkovateľa poskytneme na požiadanie na e-mailovej adrese <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a>.</p></>
       : <p><strong>Doplniť pred spustením:</strong> meno prevádzkovateľa a kontaktný e-mail (súbor <code>src/data/kontakt.json</code>).</p>}
+    {SHOW_SUBSCRIBE ? <>
     <h2>Aké údaje a prečo</h2>
     <p>Ak sa prihlásite na odber, spracúvame vašu <strong>e-mailovú adresu</strong> a údaje o prihlásení (čas a IP adresa), aby sme vám mohli posielať prehľad nových článkov a vedeli preukázať váš súhlas. Iné údaje nezbierame.</p>
     <h2>Právny základ a doba uchovávania</h2>
@@ -22,6 +26,10 @@ const ma = kontakt.prevadzkovatel && kontakt.email;
     <p>Formulár na odber sa načíta od MailerLite až po kliknutí na „Prihlásiť sa na odber". Vtedy sa poskytovateľovi prenesie vaša IP adresa a bežné údaje prehliadača. Kým na tlačidlo neklikniete, z tejto stránky sa na MailerLite nič neodosiela.</p>
     <h2>Vaše práva</h2>
     <p>Máte právo na prístup k údajom, ich opravu a vymazanie, obmedzenie spracúvania, prenosnosť a právo podať sťažnosť na Úrade na ochranu osobných údajov Slovenskej republiky.</p>
+    </> : <>
+    <h2>Pošta</h2>
+    <p>Ak nám napíšete na e-mail, použijeme vašu adresu a správu len na odpoveď. Neposkytujeme ich nikomu ďalšiemu.</p>
+    </>}
     <h2>Webová stránka</h2>
     <p>Stránka nepoužíva sledovacie ani reklamné cookies. V prehliadači sa ukladá len vaša voľba svetlého alebo tmavého režimu.</p>
     {analytika.goatcounter && <p>Návštevnosť meriame nástrojom <strong>GoatCounter</strong>, ktorý nepoužíva cookies, neukladá nič do vášho zariadenia a nevytvára profily návštevníkov. Zaznamenáva len anonymné počty zobrazení stránok, odkiaľ návštevník prišiel a typ zariadenia. Štatistiky vidí len prevádzkovateľ stránky.</p>}

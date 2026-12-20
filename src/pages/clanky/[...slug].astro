@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { fmt } from '../../lib/url';
 import Subscribe from '../../components/Subscribe.astro';
+import { SHOW_SUBSCRIBE } from '../../lib/features';
 export async function getStaticPaths() {
   const posts = await getCollection('articles', (p) => !p.data.draft);
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
@@ -15,6 +16,6 @@ const { Content } = await render(post);
     <span class="meta">{post.data.category} · {fmt(post.data.date)}</span>
     <h1>{post.data.title}</h1>
     <Content />
-    <div class="subscribe-wrap"><Subscribe /></div>
+    {SHOW_SUBSCRIBE && <div class="subscribe-wrap"><Subscribe /></div>}
   </article>
 </Base>

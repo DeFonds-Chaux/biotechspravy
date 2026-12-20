@@ -5,7 +5,7 @@ import Subscribe from '../components/Subscribe.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
 import { upcoming } from '../lib/catalysts';
-import { SHOW_PDUFA, SHOW_FDA_CALENDAR } from '../lib/features';
+import { SHOW_PDUFA, SHOW_FDA_CALENDAR, SHOW_SUBSCRIBE } from '../lib/features';
 import featuredIds from '../data/najcitanejsie.json';
 const posts = (await getCollection('articles', (p) => !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
@@ -59,6 +59,6 @@ const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(
         <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a>{SHOW_FDA_CALENDAR && <> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></>}</p>
       </div>}
     </aside>
-    <div class="side sub-side"><Subscribe /></div>
+    {SHOW_SUBSCRIBE && <div class="side sub-side"><Subscribe /></div>}
   </div>
 </Base>
