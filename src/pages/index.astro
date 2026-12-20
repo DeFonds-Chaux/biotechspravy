@@ -44,7 +44,7 @@ const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(
         ))}
       </div>}
       {outlook && <div class="side">
-        <h2>Čo nás čaká v týždni</h2>
+        <h2>Týždenný výhľad</h2>
         <a class="top" href={u(`/clanky/${outlook.id}/`)}>
           <span class="meta">{fmt(outlook.data.date)}</span>
           <strong>{outlook.data.title}</strong>
