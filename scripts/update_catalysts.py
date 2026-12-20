@@ -44,6 +44,47 @@ def parse_exact_date(text):
     return None
 
 
+TYPE_SK = {
+    "Topline Data": "Hlavné výsledky štúdie",
+    "Interim Data": "Predbežné výsledky",
+    "Initial Data": "Úvodné výsledky",
+    "Full Results": "Úplné výsledky",
+    "Submission": "Podanie žiadosti",
+    "Regulatory Decision": "Rozhodnutie regulátora",
+    "End of Phase Meeting": "Stretnutie na konci fázy",
+    "Conference Presentation": "Prezentácia na konferencii",
+    "AdCom": "Poradný panel FDA",
+    "PDUFA": "PDUFA",
+}
+STAGE_SK = {
+    "NDA Filing": "Podanie NDA",
+    "sNDA Filing": "Podanie sNDA",
+    "BLA Filing": "Podanie BLA",
+    "ANDA Filing": "Podanie ANDA",
+    "PDUFA": "PDUFA",
+    "PDUFA priority review": "PDUFA (prioritné posúdenie)",
+    "BsUFA": "BsUFA",
+    "Approved": "Schválené",
+    "CRL": "Zamietnutie (CRL)",
+    "Preclinical": "Predklinická fáza",
+    "IND-Enabling": "Príprava na klinické skúšky",
+    "Biosimilar": "Biosimilár",
+}
+
+
+def type_sk(label):
+    return TYPE_SK.get(label, label or "Iná udalosť")
+
+
+def stage_sk(label):
+    label = (label or "").strip()
+    if label in STAGE_SK:
+        return STAGE_SK[label]
+    if label.startswith("Phase "):
+        return "Fáza " + label[len("Phase "):]
+    return label
+
+
 def is_pdufa(ev):
     return bool(ev.get("pdufa_date")) or "pdufa" in str(ev.get("next_catalyst", "")).lower()
 
@@ -54,7 +95,7 @@ def event_type(ev):
     if is_pdufa(ev):
         return "PDUFA"
     label = str(ev.get("next_catalyst") or "").strip()
-    return label[:40] or "FDA"
+    return label[:40]
 
 
 def build(events, today, window=WINDOW_DAYS):
@@ -80,8 +121,8 @@ def build(events, today, window=WINDOW_DAYS):
             "company": str(ev.get("company_name", "")).strip(),
             "drug": drug,
             "indication": str(ev.get("indication", "")).strip(),
-            "stage": str(ev.get("stage", "") or "").strip(),
-            "type": event_type(ev),
+            "stage": stage_sk(ev.get("stage")),
+            "type": type_sk(event_type(ev)),
         })
     out.sort(key=lambda e: (e["date"], e["ticker"]))
     return out

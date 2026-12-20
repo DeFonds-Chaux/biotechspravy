@@ -10,6 +10,6 @@ const hasSample = items.some((c) => c.sample);
   <h1>Kalendár PDUFA</h1>
   <p>Termíny, do ktorých má FDA rozhodnúť o schválení lieku, na najbližších 30 dní. Dátumy sa môžu posunúť, preto vždy overte aktuálny stav. Ostatné udalosti nájdete v <a href={u('/fda-kalendar/')}>FDA kalendári</a>.</p>
   {hasSample && <p class="note"><b>Ukážkové dáta.</b></p>}
-  <CatalystTable items={items} />
+  <CatalystTable items={items} showStage={false} />
   <p class="note">Nejde o investičné poradenstvo.</p>
 </Base>

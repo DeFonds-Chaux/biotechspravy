@@ -1,11 +1,11 @@
 ---
 import { fmt } from '../lib/url';
-const { items } = Astro.props;
+const { items, showStage = true } = Astro.props;
 ---
 {items.length === 0 ? <p class="note">V najbližších 30 dňoch nie sú žiadne termíny.</p> : (
   <div class="tw">
     <table>
-      <thead><tr><th>Dátum</th><th>Firma</th><th>Liek</th><th>Indikácia</th><th>Fáza</th><th>Typ</th></tr></thead>
+      <thead><tr><th>Dátum</th><th>Firma</th><th>Liek</th><th>Indikácia</th>{showStage && <th>Fáza</th>}<th>Typ</th></tr></thead>
       <tbody>
         {items.map((c) => (
           <tr>
@@ -13,7 +13,7 @@ const { items } = Astro.props;
             <td>{c.company} (<b>{c.ticker}</b>)</td>
             <td>{c.drug}</td>
             <td>{c.indication}</td>
-            <td>{c.stage || '—'}</td>
+            {showStage && <td>{c.stage || '—'}</td>}
             <td>{c.type}</td>
           </tr>
         ))}
