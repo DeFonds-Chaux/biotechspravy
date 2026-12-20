@@ -1,0 +1,44 @@
+---
+title: "FDA schválila Glemway: prvý liek na chudnutie, ktorý spája GLP-1 s amylínom"
+description: "Novo Nordisk dostal v USA schválenie pre Glemway (CagriSema), týždennú injekciu na obezitu. Koľko ľudia v štúdiách schudli a čo zatiaľ nevieme."
+date: 2026-12-17
+category: Obezita
+draft: false
+---
+Americký úrad FDA schválil liek **Glemway** od firmy Novo Nordisk. Je to týždenná injekcia, ktorá spája dve látky: **semaglutid** (účinná látka z liekov Ozempic a Wegovy) a **cagrilintid**. Ide o prvý schválený liek na chudnutie, ktorý kombinuje látku typu GLP-1 s látkou podobnou hormónu amylín. Vo vývoji sa liek volal CagriSema.
+
+## Ako funguje
+
+Obe látky pôsobia na rôzne dráhy, ktoré riadia chuť do jedla a pocit sýtosti. Semaglutid napodobňuje hormón GLP-1. Cagrilintid napodobňuje amylín, hormón, ktorý sa uvoľňuje po jedle a tiež spomaľuje chuť do jedla. Liek sa podáva raz týždenne injekciou pod kožu.
+
+Schválený je pre **dospelých** spolu s nižším príjmom kalórií a viac pohybom, a to v dvoch skupinách: u ľudí s obezitou a u ľudí s nadváhou, ktorí majú aspoň jedno ochorenie súvisiace s hmotnosťou.
+
+## Čo ukázali štúdie
+
+V hlavnej štúdii **REDEFINE 1** dostávalo 3 417 dospelých bez cukrovky 2. typu liek alebo placebo 68 týždňov. Pri najvyššej dávke (2,4 mg semaglutidu a 2,4 mg cagrilintidu):
+
+| | CagriSema | placebo |
+|---|---|---|
+| Priemerný úbytok hmotnosti | 22,7 % | 2,3 % |
+| Schudli aspoň 20 % hmotnosti | 60,2 % | 1,7 % |
+| Schudli aspoň 30 % hmotnosti | 23,1 % | 0,4 % |
+
+Firma uvádza aj lepšiu telesnú funkciu: ľudia na lieku si na škále kvality života súvisiacej s fyzickou funkciou polepšili o 26,9 bodu, na placebe o 14,1. Glemway je podľa Novo prvý liek na chudnutie, ktorý má zlepšenie fyzickej funkcie priamo v označení.
+
+V ďalšej štúdii, **REDEFINE 9**, dosiahli nižšie dávky podobný úbytok (20,7 % a 21,0 %) a placebo 2,0 %.
+
+## Čo zatiaľ nevieme
+
+- **Účinok na srdce.** Označenie lieku preberá údaje o srdcových prínosoch semaglutidu zo štúdie SELECT, ale firma píše, že účinnosť samotného Glemway na zníženie srdcovo-cievnych príhod nie je preukázaná.
+- **Porovnanie s inými liekmi.** Štúdie ukazujú čísla oproti placebu. Údaje z nich nemožno jednoducho porovnávať s číslami iných liekov z iných štúdií.
+- **Cena a úhrada.** Novo cenu v oznámení neuvádza.
+- **Vedľajšie účinky.** Firma uvádza, že bezpečnostný profil zodpovedá triede GLP-1. Podrobnosti sú v odbornej informácii o lieku.
+- **Európa.** Schválenie sa týka USA.
+
+Predaj sa má začať **začiatkom januára 2027** cez lekárne, telemedicínske služby a platformu Novocare.
+
+## Zdroje
+
+- [Novo Nordisk: FDA approves Novo's Glemway (CagriSema)](https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html)
+
+*Článok nie je lekárskym poradenstvom. O liečbe obezity sa poraďte so svojím lekárom.*

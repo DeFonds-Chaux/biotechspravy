@@ -1,7 +1,7 @@
 ---
 title: "FDA schválila prvý krvný test, ktorý hľadá viac druhov rakoviny naraz"
 description: "Test Galleri od firmy GRAIL je prvý test na viacero druhov rakoviny, ktorý v USA získal schválenie FDA. Čo vie, čo nevie a prečo nenahrádza bežný skríning."
-date: 2026-12-20
+date: 2026-12-15
 category: Onkológia
 draft: false
 ---
