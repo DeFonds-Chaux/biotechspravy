@@ -10,7 +10,8 @@ const ma = kontakt.prevadzkovatel && kontakt.email;
     <p>Táto stránka vysvetľuje, ako spracúvame osobné údaje pri odbere e-mailových správ z webu biotechspravy.sk.</p>
     <h2>Prevádzkovateľ</h2>
     {ma
-      ? <p>{kontakt.prevadzkovatel}, kontakt: <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a></p>
+      ? <><p>{kontakt.prevadzkovatel}, kontakt: <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a></p>
+         <p>Úplné identifikačné údaje prevádzkovateľa poskytneme na požiadanie na e-mailovej adrese <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a>.</p></>
       : <p><strong>Doplniť pred spustením:</strong> meno prevádzkovateľa a kontaktný e-mail (súbor <code>src/data/kontakt.json</code>).</p>}
     <h2>Aké údaje a prečo</h2>
     <p>Ak sa prihlásite na odber, spracúvame vašu <strong>e-mailovú adresu</strong> a údaje o prihlásení (čas a IP adresa), aby sme vám mohli posielať prehľad nových článkov a vedeli preukázať váš súhlas. Iné údaje nezbierame.</p>
