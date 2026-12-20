@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 // Prepni na true až keď web pustíš pod doménou biotechspravy.sk
-const LAUNCH = false;
+const LAUNCH = true;
 
 export default defineConfig(
   LAUNCH
