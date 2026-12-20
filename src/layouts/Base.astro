@@ -18,6 +18,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <link rel="icon" type="image/png" href={u('/favicon.png')} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content={new URL(u('/logo.png'), Astro.site)} />
+    <meta name="twitter:card" content="summary" />
     <script is:inline>
       (function () {
         var t = 'light';
