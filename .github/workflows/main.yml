@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       # POZASTAVENÉ: dáta z BioPharmCatalyst sa na web nezapisujú, kým BPC neodpovie na licenciu.
-      # Návrat: git checkout bpc-kalendar-v1 -- .github/workflows/main.yml
+      # Návrat: git checkout 7aa19f8 -- .github/workflows/main.yml  (posledná verzia s dátami z BPC)
       - name: Obnovenie posledných platných dát katalyzátorov
         if: false
         id: restore
