@@ -1,4 +1,5 @@
 ---
+import { u, launched } from '../lib/url';
 const { title, description = 'Zrozumiteľné správy o nových liekoch a schváleniach FDA a EMA, hlavne v onkológii.' } = Astro.props;
 const fullTitle = title === 'Biotech správy' ? title : `${title} | Biotech správy`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -10,16 +11,19 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {!launched && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/png" href={u('/favicon.png')} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
   </head>
   <body>
     <header>
-      <a class="brand" href="/">Biotech správy</a>
+      <a class="brand" href={u('/')}><img src={u('/emblem.png')} alt="" height="40" /> Biotech správy</a>
       <nav>
-        <a href="/clanky/">Články</a>
-        <a href="/o-projekte/">O projekte</a>
+        <a href={u('/clanky/')}>Články</a>
+        <a href={u('/kalendar-pdufa/')}>Kalendár PDUFA</a>
+        <a href={u('/o-projekte/')}>O projekte</a>
       </nav>
     </header>
     <main><slot /></main>
@@ -30,24 +34,31 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   </body>
 </html>
 <style is:global>
-  :root { --bg:#fff; --text:#1b2430; --muted:#5b6675; --accent:#0a7d6e; --card:#f3f6f8; --line:#e1e6ea; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#10161d; --text:#e6ebf0; --muted:#9aa7b4; --accent:#3ddbb8; --card:#18212b; --line:#26323f; }
-  }
+  :root { --bg:#fff; --text:#16293a; --muted:#5d6f7e; --accent:#0f7b86; --navy:#0d4a6b; --gold:#e8a33d; --card:#f4f8fa; --line:#dfe8ed; }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  header, main, footer { max-width: 760px; margin: 0 auto; padding: 1rem 1.25rem; }
-  header { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); }
-  .brand { font-weight:700; font-size:1.2rem; color:var(--accent); text-decoration:none; }
-  nav a { margin-left:1.25rem; color:var(--text); text-decoration:none; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  header, main, footer { max-width: 1000px; margin: 0 auto; padding: 1rem 1.25rem; }
+  header { display:flex; flex-wrap:wrap; gap:.5rem; justify-content:space-between; align-items:center; border-bottom:2px solid var(--line); }
+  .brand { display:flex; align-items:center; gap:.6rem; font-weight:800; font-size:1.25rem; color:var(--navy); text-decoration:none; }
+  nav a { margin-left:1.25rem; color:var(--text); text-decoration:none; font-weight:600; }
   nav a:hover, main a:hover { color:var(--accent); }
   main a { color:var(--accent); }
-  h1 { line-height:1.2; } h2 { margin-top:2rem; }
+  h1 { line-height:1.2; color:var(--navy); } h2 { margin-top:2rem; color:var(--navy); }
+  .layout { display:grid; grid-template-columns: 1fr 300px; gap:2rem; align-items:start; }
+  @media (max-width: 800px) { .layout { grid-template-columns: 1fr; } nav a { margin-left:.9rem; } }
   .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1rem 1.25rem; margin:1rem 0; text-decoration:none; color:var(--text); }
-  .card h3 { margin:.2rem 0; } .card p { margin:.3rem 0 0; color:var(--muted); font-size:.95rem; }
+  .card:hover { border-color:var(--accent); }
+  .card h3 { margin:.2rem 0; color:var(--navy); } .card p { margin:.3rem 0 0; color:var(--muted); font-size:.95rem; }
   .meta { color:var(--muted); font-size:.85rem; }
-  .hero { padding:1.5rem 0 .5rem; } .hero p { color:var(--muted); }
+  .hero { padding:1rem 0 .25rem; } .hero p { color:var(--muted); }
+  .side { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--gold); border-radius:12px; padding:1rem 1.25rem; }
+  .side h2 { margin:.2rem 0 .6rem; font-size:1.1rem; }
+  .cat { padding:.55rem 0; border-top:1px solid var(--line); font-size:.92rem; } .cat:first-of-type { border-top:0; }
+  .cat b { color:var(--navy); }
+  .note { color:var(--muted); font-size:.85rem; }
   .box { border:1px dashed var(--line); border-radius:12px; padding:1rem 1.25rem; margin:2rem 0; }
   footer { color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); margin-top:3rem; }
-  img { max-width:100%; height:auto; } table { border-collapse:collapse; width:100%; } td,th { border:1px solid var(--line); padding:.4rem .6rem; }
+  img { max-width:100%; height:auto; }
+  .tw { overflow-x:auto; } table { border-collapse:collapse; width:100%; font-size:.95rem; }
+  th { text-align:left; background:var(--card); color:var(--navy); } td,th { border-bottom:1px solid var(--line); padding:.55rem .6rem; }
 </style>

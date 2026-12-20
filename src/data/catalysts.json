@@ -1,0 +1,5 @@
+[
+  { "date": "2027-01-20", "ticker": "XXXX", "company": "Ukážková firma A", "drug": "Ukážkový liek 1", "indication": "Ukážková indikácia", "type": "PDUFA", "sample": true },
+  { "date": "2027-02-11", "ticker": "YYYY", "company": "Ukážková firma B", "drug": "Ukážkový liek 2", "indication": "Ukážková indikácia", "type": "PDUFA", "sample": true },
+  { "date": "2027-03-05", "ticker": "ZZZZ", "company": "Ukážková firma C", "drug": "Ukážkový liek 3", "indication": "Ukážková indikácia", "type": "PDUFA", "sample": true }
+]

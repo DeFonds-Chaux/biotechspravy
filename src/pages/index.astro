@@ -1,25 +1,36 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import { u, fmt } from '../lib/url';
+import { upcoming } from '../lib/catalysts';
 const posts = (await getCollection('articles', (p) => !p.data.draft))
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
-  .slice(0, 6);
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const next = upcoming().slice(0, 5);
 ---
 <Base title="Biotech správy">
   <section class="hero">
     <h1>Nové lieky a schválenia, zrozumiteľne</h1>
-    <p>Čo je nové v liečbe rakoviny a iných ochorení, čo schválila FDA a EMA a čo nás čaká. Písané pre bežných ľudí, s dátumami a firmami pre tých, ktorých zaujíma aj investičná stránka.</p>
+    <p>Čo je nové v liečbe rakoviny a iných ochorení, čo schválila FDA a EMA a čo nás čaká.</p>
   </section>
-  <h2>Najnovšie články</h2>
-  {posts.map((p) => (
-    <a class="card" href={`/clanky/${p.id}/`}>
-      <span class="meta">{p.data.category} · {p.data.date.toLocaleDateString('sk-SK')}</span>
-      <h3>{p.data.title}</h3>
-      <p>{p.data.description}</p>
-    </a>
-  ))}
-  <div class="box">
-    <strong>Týždenný prehľad na email</strong>
-    <p class="meta">Formulár na odber pridáme v ďalšom kroku.</p>
+  <div class="layout">
+    <section>
+      <h2 style="margin-top:.5rem">Najnovšie články</h2>
+      {posts.length === 0 && <p class="note">Prvé články pribudnú čoskoro.</p>}
+      {posts.map((p) => (
+        <a class="card" href={u(`/clanky/${p.id}/`)}>
+          <span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
+          <h3>{p.data.title}</h3>
+          <p>{p.data.description}</p>
+        </a>
+      ))}
+    </section>
+    <aside class="side">
+      <h2>Blížiace sa katalyzátory</h2>
+      {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
+      {next.map((c) => (
+        <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
+      ))}
+      <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a></p>
+    </aside>
   </div>
 </Base>
