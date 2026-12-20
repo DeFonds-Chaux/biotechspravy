@@ -1,0 +1,35 @@
+# Nastavenie redakčného rozhrania Pages CMS (app.pagescms.org)
+content:
+  - name: articles
+    label: Články
+    type: collection
+    path: src/content/articles
+    filename: "{primary}.md"
+    view:
+      fields: [title, date, category, draft]
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Nadpis
+        type: string
+      - name: description
+        label: Krátky popis (Google, náhľady)
+        type: text
+      - name: date
+        label: Dátum
+        type: date
+      - name: category
+        label: Kategória
+        type: string
+      - name: draft
+        label: Koncept (skrytý na webe)
+        type: boolean
+        default: false
+      - name: body
+        label: Text článku (Markdown)
+        type: code
+        options:
+          format: markdown
