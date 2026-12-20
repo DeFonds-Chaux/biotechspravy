@@ -2,7 +2,7 @@
 import { u } from '../lib/url';
 ---
 <form class="search" role="search" onsubmit="return false">
-  <input id="q" type="search" placeholder="Hľadať v článkoch, napríklad pankreas" aria-label="Hľadať v článkoch" autocomplete="off" />
+  <input id="q" type="search" placeholder="Hľadať, napr. pankreas" aria-label="Hľadať v článkoch" autocomplete="off" />
 </form>
 <div id="results" hidden></div>
 <script is:inline define:vars={{ indexUrl: u('/search.json'), base: u('/clanky/') }}>

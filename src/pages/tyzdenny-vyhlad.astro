@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { u, fmt } from '../lib/url';
+const posts = (await getCollection('articles', (p) => !p.data.draft && p.data.category === 'Týždenný výhľad'))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Base title="Týždenný výhľad" description="Každý týždeň prehľad rozhodnutí FDA a ďalších udalostí, ktoré nás čakajú v biotechnológiách.">
+  <h1>Týždenný výhľad</h1>
+  <p>Každý týždeň prehľad rozhodnutí FDA a ďalších udalostí, ktoré nás čakajú.</p>
+  {posts.length === 0 && <p class="note">Prvý výhľad pribudne čoskoro.</p>}
+  {posts.map((p) => (
+    <a class="card" href={u(`/clanky/${p.id}/`)}>
+      <span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
+      <h3>{p.data.title}</h3>
+      <p>{p.data.description}</p>
+    </a>
+  ))}
+</Base>

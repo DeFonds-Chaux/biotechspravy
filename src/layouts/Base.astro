@@ -30,18 +30,30 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <body>
     <header>
       <a class="brand" href={u('/')}><img src={u('/emblem.png')} alt="" /> Biotech správy</a>
-      <nav>
+      <nav id="menu" aria-label="Hlavné menu">
         <a href={u('/clanky/')}>Články</a>
         {SHOW_PDUFA && <a href={u('/kalendar-pdufa/')}>Kalendár PDUFA</a>}
         {SHOW_FDA_CALENDAR && <a href={u('/fda-kalendar/')}>FDA kalendár</a>}
+        <a href={u('/tyzdenny-vyhlad/')}>Týždenný výhľad</a>
         <a href={u('/o-projekte/')}>O projekte</a>
+      </nav>
+      <div class="hdr-tools">
         <button id="theme-toggle" type="button" aria-label="Prepnúť svetlý a tmavý režim" title="Svetlý / tmavý režim">
           <span class="ico-moon" aria-hidden="true">🌙</span><span class="ico-sun" aria-hidden="true">☀️</span>
         </button>
-      </nav>
+        <button id="burger" type="button" aria-label="Otvoriť menu" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </header>
     <main><slot /></main>
     <script is:inline>
+      var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+      burger.addEventListener('click', function () {
+        var open = menu.classList.toggle('open');
+        burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        burger.setAttribute('aria-label', open ? 'Zavrieť menu' : 'Otvoriť menu');
+      });
       document.getElementById('theme-toggle').addEventListener('click', function () {
         var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', next);
@@ -59,7 +71,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   :root[data-theme="dark"] { --bg:#0f1b26; --text:#e3ecf2; --muted:#9db0bf; --accent:#3cc3cf; --navy:#8fd3e6; --gold:#e8a33d; --card:#16283a; --card-tint:#13222f; --line:#26394b; color-scheme: dark; }
   :root[data-theme="light"] { color-scheme: light; }
   :root[data-theme="dark"] .brand img, :root[data-theme="dark"] main > img { background:#fff; border-radius:8px; padding:3px; }
-  #theme-toggle { margin-left:1.25rem; background:var(--card); border:1px solid var(--line); border-radius:999px; width:2.2rem; height:2.2rem; cursor:pointer; font-size:1rem; line-height:1; padding:0; vertical-align:middle; }
+  #theme-toggle { margin-left:0; background:var(--card); border:1px solid var(--line); border-radius:999px; width:2.2rem; height:2.2rem; cursor:pointer; font-size:1rem; line-height:1; padding:0; vertical-align:middle; }
   #theme-toggle:hover { border-color:var(--accent); }
   #theme-toggle .ico-sun { display:none; }
   :root[data-theme="dark"] #theme-toggle .ico-moon { display:none; }
@@ -70,13 +82,25 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   header { display:flex; flex-wrap:wrap; gap:.5rem; justify-content:space-between; align-items:center; border-bottom:2px solid var(--line); }
   .brand img { height:34px; width:auto; }
   .brand { display:flex; align-items:center; gap:.6rem; font-weight:800; font-size:1.25rem; color:var(--navy); text-decoration:none; }
+  nav { display:flex; align-items:center; margin-left:auto; }
   nav a { margin-left:1.25rem; color:var(--text); text-decoration:none; font-weight:600; }
+  .hdr-tools { display:flex; align-items:center; gap:.5rem; margin-left:1.25rem; }
+  #burger { display:none; background:var(--card); border:1px solid var(--line); border-radius:10px; width:2.6rem; height:2.6rem; cursor:pointer; padding:0; flex-direction:column; justify-content:center; align-items:center; gap:5px; }
+  #burger span { display:block; width:20px; height:2px; background:var(--navy); border-radius:2px; }
   nav a:hover, main a:hover { color:var(--accent); }
   main a { color:var(--accent); }
   h1 { line-height:1.2; color:var(--text); } h2 { margin-top:2rem; color:var(--text); }
   .layout { display:grid; grid-template-columns: 1fr 300px; grid-template-rows:auto 1fr; gap:0 2rem; align-items:start; }
   .layout > section { grid-column:1; grid-row:1 / span 2; } .layout > aside { grid-column:2; grid-row:1; } .layout > .sub-side { grid-column:2; grid-row:2; margin-top:0; }
-  @media (max-width: 800px) { .layout { grid-template-columns: 1fr; grid-template-rows:auto; } .layout > section, .layout > aside, .layout > .sub-side { grid-column:1; grid-row:auto; } .layout > aside { order:-1; } .layout > .sub-side { order:1; margin-top:1.5rem; } nav a { margin-left:.9rem; } }
+  @media (max-width: 800px) {
+    .layout { grid-template-columns: 1fr; grid-template-rows:auto; } .layout > section, .layout > aside, .layout > .sub-side { grid-column:1; grid-row:auto; } .layout > .sub-side { order:1; margin-top:1.5rem; }
+    header { flex-wrap:wrap; }
+    .brand { order:1; } .hdr-tools { order:2; margin-left:auto; } nav { order:3; flex-basis:100%; display:none; flex-direction:column; align-items:stretch; margin-left:0; margin-top:.5rem; border-top:1px solid var(--line); }
+    nav.open { display:flex; }
+    nav a { margin-left:0; padding:.85rem .25rem; font-size:1.1rem; border-bottom:1px solid var(--line); }
+    #burger { display:flex; }
+    .hero h1 { font-size:1.6rem; margin:.25rem 0 .5rem; } .hero p { display:none; }
+  }
   .card { display:block; background:var(--card-tint); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:1rem 1.25rem; margin:1rem 0; text-decoration:none; color:var(--text); }
   .card:hover { border-color:var(--accent); } .card:hover h3 { color:var(--accent); }
   .card h3 { margin:.2rem 0; color:var(--text); } .card p { margin:.3rem 0 0; color:var(--muted); font-size:.95rem; }
