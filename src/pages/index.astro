@@ -5,7 +5,7 @@ import { u, fmt } from '../lib/url';
 import { upcoming } from '../lib/catalysts';
 const posts = (await getCollection('articles', (p) => !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const next = upcoming().slice(0, 5);
+const next = upcoming('pdufa').slice(0, 5);
 ---
 <Base title="Biotech správy">
   <section class="hero">
@@ -25,12 +25,12 @@ const next = upcoming().slice(0, 5);
       ))}
     </section>
     <aside class="side">
-      <h2>Blížiace sa katalyzátory</h2>
+      <h2>Blížiace sa rozhodnutia FDA</h2>
       {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
       {next.map((c) => (
         <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
       ))}
-      <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a></p>
+      <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></p>
     </aside>
   </div>
 </Base>

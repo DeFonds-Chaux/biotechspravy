@@ -1,23 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
+import CatalystTable from '../components/CatalystTable.astro';
 import { upcoming } from '../lib/catalysts';
-import { fmt } from '../lib/url';
-const items = upcoming();
+import { u } from '../lib/url';
+const items = upcoming('pdufa');
 const hasSample = items.some((c) => c.sample);
 ---
-<Base title="Kalendár PDUFA" description="Nadchádzajúce termíny rozhodnutí FDA (PDUFA) a ďalšie dôležité katalyzátory v biotechnológiách.">
+<Base title="Kalendár PDUFA" description="Termíny rozhodnutí FDA (PDUFA) o schválení liekov v najbližších 30 dňoch.">
   <h1>Kalendár PDUFA</h1>
-  <p>Termíny, do ktorých má FDA rozhodnúť o schválení lieku. Dátumy sa môžu posunúť, preto vždy overte aktuálny stav.</p>
-  {hasSample && <p class="note"><b>Ukážkové dáta.</b> Reálne termíny pribudnú po napojení na zdroj dát.</p>}
-  <div class="tw">
-    <table>
-      <thead><tr><th>Dátum</th><th>Firma</th><th>Liek</th><th>Indikácia</th><th>Typ</th></tr></thead>
-      <tbody>
-        {items.map((c) => (
-          <tr><td>{fmt(c.date)}</td><td>{c.company} (<b>{c.ticker}</b>)</td><td>{c.drug}</td><td>{c.indication}</td><td>{c.type}</td></tr>
-        ))}
-      </tbody>
-    </table>
-  </div>
+  <p>Termíny, do ktorých má FDA rozhodnúť o schválení lieku, na najbližších 30 dní. Dátumy sa môžu posunúť, preto vždy overte aktuálny stav. Ostatné udalosti nájdete v <a href={u('/fda-kalendar/')}>FDA kalendári</a>.</p>
+  {hasSample && <p class="note"><b>Ukážkové dáta.</b></p>}
+  <CatalystTable items={items} />
   <p class="note">Nejde o investičné poradenstvo.</p>
 </Base>
