@@ -20,12 +20,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Obnovenie posledných platných dát katalyzátorov
+        uses: actions/cache/restore@v4
+        with:
+          path: src/data/catalysts.json
+          key: catalysts-nikdy-nezhodne-${{ github.run_id }}
+          restore-keys: catalysts-
       - name: Aktualizácia katalyzátorov (BioPharmCatalyst)
         env:
           BPC_API_KEY: ${{ secrets.BPC_API_KEY }}
         run: |
           pip install requests
           python scripts/update_catalysts.py
+      - name: Kontrola dát (nie sú ukážkové)
+        id: fresh
+        run: grep -q '"sample"' src/data/catalysts.json || echo "ok=1" >> "$GITHUB_OUTPUT"
+      - name: Uloženie platných dát katalyzátorov
+        if: steps.fresh.outputs.ok == '1'
+        uses: actions/cache/save@v4
+        with:
+          path: src/data/catalysts.json
+          key: catalysts-${{ github.run_id }}
       - uses: withastro/action@v3
   deploy:
     needs: build

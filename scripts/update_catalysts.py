@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -128,14 +129,20 @@ def build(events, today, window=WINDOW_DAYS):
     return out
 
 
-def fetch(url, key):
-    r = requests.get(url, params={"key": key.strip()}, timeout=30)
-    if r.status_code != 200:
-        raise RuntimeError(f"HTTP {r.status_code}")
-    data = r.json()
-    if isinstance(data, dict):
-        data = data.get("data") or data.get("results") or []
-    return data if isinstance(data, list) else []
+def fetch(url, key, attempts=3):
+    """API občas vráti dočasnú chybu, preto sa pokus zopakuje s čakaním."""
+    for i in range(attempts):
+        r = requests.get(url, params={"key": key.strip()}, timeout=30)
+        if r.status_code == 200:
+            data = r.json()
+            if isinstance(data, dict):
+                data = data.get("data") or data.get("results") or []
+            return data if isinstance(data, list) else []
+        if i < attempts - 1:
+            wait = 15 * (i + 1)
+            print(f"HTTP {r.status_code}, skúšam znova o {wait}s...")
+            time.sleep(wait)
+    raise RuntimeError(f"HTTP {r.status_code}")
 
 
 def main():
