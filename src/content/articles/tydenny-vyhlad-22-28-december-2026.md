@@ -3,6 +3,7 @@ title: "Čo nás čaká 22. až 28. decembra: tri rozhodnutia FDA pri vysokom tl
 seoTitle: "Čo nás čaká 22. až 28. decembra: rozhodnutia FDA"
 description: "Týždenný výhľad: lorundrostat na tvrdohlavý vysoký tlak, CAR-T liečba anito-cel pri mnohopočetnom myelóme a rýchlo pôsobiaci meloxikam. Čo ukázali štúdie a čo môže rozhodnutie znamenať."
 date: 2026-12-20
+updated: 2026-12-21
 category: Týždenný výhľad
 draft: false
 ---
@@ -11,6 +12,8 @@ Pred Vianocami čakajú americký úrad FDA tri rozhodnutia o nových liekoch. I
 Dátumy nižšie sú takzvané **PDUFA termíny**, teda cieľové dni, dokedy má FDA o žiadosti rozhodnúť. FDA môže rozhodnúť aj skôr, a niekedy sa termín predĺži. Rozhodnutie môže byť schválenie, alebo „complete response letter", teda list, v ktorom úrad žiada doplnenie údajov.
 
 ## 22. decembra: lorundrostat (Mineralys) pri vysokom tlaku
+
+**Aktualizácia 21. decembra:** FDA liek schválila ešte pred termínom pod názvom Lohypto. Podrobnosti, výsledky štúdií a riziká sú v samostatnom článku: [FDA schválila Lohypto: tabletu na vysoký tlak, ktorý sa nedarí zvládnuť inými liekmi](/clanky/lohypto-lorundrostat-fda-vysoky-tlak/). Text pod touto vetou je pôvodný výhľad.
 
 **O čo ide.** Lorundrostat je tableta na dospelých s hypertenziou, ktorú nedokážu pod kontrolu dostať bežné lieky. Firma Mineralys Therapeutics (MLYS) dostala od FDA prijatie žiadosti v marci 2026 a cieľový termín rozhodnutia je **22. decembra 2026**.
 
@@ -22,7 +25,7 @@ Dátumy nižšie sú takzvané **PDUFA termíny**, teda cieľové dni, dokedy m�
 
 **Čo sa nepodarilo.** V menšej štúdii fázy 2 Explore-OSA pri spánkovom apnoe, ktorá mala 48 účastníkov, liek nesplnil hlavný cieľ, teda zlepšenie počtu zástavy dychu počas spánku. Tlak ale znížil. Pre žiadosť o vysoký tlak to nie je rozhodujúce, ale ukazuje, že liek nefunguje pri každej súvisiacej diagnóze.
 
-**Čo znamená schválenie.** Išlo by o novú skupinu liekov proti vysokému tlaku. Pre ľudí s tlakom, ktorý sa nedarí zvládnuť, by to bola ďalšia možnosť. Na Slovensku by sa k nemu pacienti dostali najskôr po schválení Európskou agentúrou pre lieky (EMA).
+**Čo by znamenalo schválenie.** Išlo by o druhý liek z tejto skupiny. Prvý, Baxfendy od AstraZeneky, FDA schválila už v máji 2026. Pre ľudí s tlakom, ktorý sa nedarí zvládnuť, by to bola ďalšia možnosť. Na Slovensku by sa k nemu pacienti dostali najskôr po schválení Európskou agentúrou pre lieky (EMA).
 
 ## 23. decembra: anito-cel (Gilead a Kite, pôvodne Arcellx) pri mnohopočetnom myelóme
 
