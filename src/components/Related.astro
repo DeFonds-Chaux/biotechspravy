@@ -1,0 +1,30 @@
+---
+import { getCollection } from 'astro:content';
+import { u, fmt } from '../lib/url';
+const { currentId, category } = Astro.props;
+const all = (await getCollection('articles', (p) => !p.data.draft && p.id !== currentId))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const same = all.filter((p) => p.data.category === category);
+const rest = all.filter((p) => p.data.category !== category);
+const items = [...same, ...rest].slice(0, 3);
+---
+{items.length > 0 && (
+  <section class="related" aria-labelledby="related-h">
+    <h2 id="related-h">Súvisiace články</h2>
+    <ul>
+      {items.map((p) => (
+        <li>
+          <a href={u(`/clanky/${p.id}/`)}>{p.data.title}</a>
+          <span class="meta"> · {p.data.category} · {fmt(p.data.date)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+<style>
+  .related { margin-top:2.5rem; padding-top:1.25rem; border-top:1px solid var(--line); }
+  .related h2 { margin:0 0 .75rem; font-size:1.15rem; }
+  .related ul { list-style:none; margin:0; padding:0; }
+  .related li { margin:.6rem 0; }
+  .related a { font-weight:600; }
+</style>

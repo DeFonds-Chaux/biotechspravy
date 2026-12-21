@@ -1,5 +1,6 @@
 ---
 title: "Kindosys: FDA schválila prvú liečbu vzácnej poruchy energetického metabolizmu PDCD"
+seoTitle: "Kindosys: prvá liečba choroby PDCD schválená"
 description: "Americký úrad FDA schválil liek Kindosys pri deficite pyruvátdehydrogenázového komplexu. Pre koho je, čo ukázali údaje a prečo treba čísla čítať opatrne."
 date: 2026-12-14
 category: Vzácne choroby

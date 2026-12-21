@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { u } from '../lib/url';
 ---
-<Base title="Stránka sa nenašla" noindex={true}>
+<Base title="Stránka sa nenašla" description="Táto adresa neexistuje alebo sa presunula." noindex={true}>
   <h1>Stránka sa nenašla</h1>
   <p>Táto adresa neexistuje alebo sa presunula. Pozri si <a href={u('/clanky/')}>všetky články</a> alebo sa vráť na <a href={u('/')}>úvodnú stránku</a>.</p>
 </Base>

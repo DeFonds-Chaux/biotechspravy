@@ -1,5 +1,6 @@
 ---
 title: "Čo nás čaká 22. až 28. decembra: tri rozhodnutia FDA pri vysokom tlaku, myelóme a bolesti"
+seoTitle: "Čo nás čaká 22. až 28. decembra: rozhodnutia FDA"
 description: "Týždenný výhľad: lorundrostat na tvrdohlavý vysoký tlak, CAR-T liečba anito-cel pri mnohopočetnom myelóme a rýchlo pôsobiaci meloxikam. Čo ukázali štúdie a čo môže rozhodnutie znamenať."
 date: 2026-12-20
 category: Týždenný výhľad

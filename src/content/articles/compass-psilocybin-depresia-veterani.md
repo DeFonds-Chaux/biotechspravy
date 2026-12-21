@@ -1,5 +1,6 @@
 ---
 title: "Psilocybín na depresiu: firma Compass sľubuje dať liek veteránom zadarmo, ak ho FDA schváli"
+seoTitle: "Compass: psilocybín zadarmo pre veteránov"
 description: "Compass Pathways podala v USA žiadosť o schválenie psilocybínu COMP360 pri depresii, ktorá neodpovedá na liečbu. Čo sa stalo, čo je sľub pre veteránov a čo nevieme."
 date: 2026-12-17
 category: Psychiatria
