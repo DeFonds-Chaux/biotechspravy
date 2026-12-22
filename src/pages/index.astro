@@ -3,13 +3,13 @@ import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
 import Zostava from '../components/Zostava.astro';
 import Subscribe from '../components/Subscribe.astro';
-import { getCollection } from 'astro:content';
+import Strany from '../components/Strany.astro';
+import { NA_STRANU, clanky, pocetStran } from '../lib/strany';
 import { u, fmt } from '../lib/url';
 import { upcoming } from '../lib/catalysts';
 import { SHOW_PDUFA, SHOW_FDA_CALENDAR, SHOW_SUBSCRIBE } from '../lib/features';
 import featuredIds from '../data/najcitanejsie.json';
-const posts = (await getCollection('articles', (p) => !p.data.draft))
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const posts = await clanky();
 const next = upcoming('pdufa').slice(0, 5);
 const outlook = posts.find((p) => p.data.category === 'Týždenný výhľad');
 const featured = featuredIds.map((id) => posts.find((p) => p.id === id)).filter(Boolean);
@@ -34,14 +34,14 @@ const jsonld = {
       <div id="article-list">
       <h2 style="margin-top:.5rem">Najnovšie články</h2>
       {posts.length === 0 && <p class="note">Prvé články pribudnú čoskoro.</p>}
-      {posts.slice(0, 10).map((p) => (
+      {posts.slice(0, NA_STRANU).map((p) => (
         <a class="card" href={u(`/clanky/${p.id}/`)}>
           <span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
           <h3>{p.data.title}</h3>
           <p>{p.data.description}</p>
         </a>
       ))}
-      {posts.length > 10 && <p><a href={u('/clanky/')}>Všetky články →</a></p>}
+      <Strany strana={1} spolu={pocetStran(posts.length)} />
       </div>
     </section>
     <aside>

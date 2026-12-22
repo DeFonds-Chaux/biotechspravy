@@ -1,0 +1,27 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Search from '../../../components/Search.astro';
+import Strany from '../../../components/Strany.astro';
+import { NA_STRANU, clanky, pocetStran } from '../../../lib/strany';
+import { u, fmt } from '../../../lib/url';
+export async function getStaticPaths() {
+  const spolu = pocetStran((await clanky()).length);
+  return Array.from({ length: spolu - 1 }, (_, i) => ({ params: { strana: String(i + 2) }, props: { strana: i + 2, spolu } }));
+}
+const { strana, spolu } = Astro.props;
+const posts = (await clanky()).slice((strana - 1) * NA_STRANU, strana * NA_STRANU);
+---
+<Base tema="vsetky" title={`Články, strana ${strana}`} description={`Staršie články o nových liekoch, schváleniach a klinických štúdiách, strana ${strana} z ${spolu}.`}>
+  <h1>Články</h1>
+  <Search />
+  <div id="article-list">
+  {posts.map((p) => (
+    <a class="card" href={u(`/clanky/${p.id}/`)}>
+      <span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
+      <h3>{p.data.title}</h3>
+      <p>{p.data.description}</p>
+    </a>
+  ))}
+  <Strany strana={strana} spolu={spolu} />
+  </div>
+</Base>

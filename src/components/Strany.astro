@@ -1,0 +1,24 @@
+---
+import { u } from '../lib/url';
+const { strana, spolu } = Astro.props;
+const href = (n: number) => u(n === 1 ? '/clanky/' : `/clanky/strana/${n}/`);
+// Prvá, posledná a okolie aktuálnej strany, medzi nimi bodky
+const cisla = Array.from({ length: spolu }, (_, i) => i + 1).filter((n) => n === 1 || n === spolu || Math.abs(n - strana) <= 1);
+---
+{spolu > 1 && (
+  <div class="strany" role="navigation" aria-label="Strany s článkami">
+    {strana > 1 && <a href={href(strana - 1)} rel="prev" aria-label="Novšie články">←</a>}
+    {cisla.map((n, i) => (
+      <>
+        {i > 0 && n - cisla[i - 1] > 1 && <span class="b">…</span>}
+        {n === strana ? <span class="n" aria-current="page">{n}</span> : <a href={href(n)} aria-label={`Strana ${n}`}>{n}</a>}
+      </>
+    ))}
+    {strana < spolu && <a class="dalsie" href={href(strana + 1)} rel="next">Staršie články →</a>}
+  </div>
+)}
+<style>
+  .strany { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.5rem; margin:1.5rem 0; }
+  .strany a, .strany .n { min-width:2.75rem; height:2.75rem; padding:0 .8rem; display:inline-flex; align-items:center; justify-content:center; border:1px solid var(--line); border-radius:10px; font-weight:600; text-decoration:none; color:var(--accent); }
+  .strany a:hover { border-color:var(--accent); } .strany .n { background:var(--accent); border-color:var(--accent); color:var(--bg); } .b { color:var(--muted); }
+</style>
