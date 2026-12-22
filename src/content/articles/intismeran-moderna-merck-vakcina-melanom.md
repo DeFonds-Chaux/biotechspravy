@@ -65,7 +65,7 @@ Výsledok nadväzuje na menšiu štúdiu so 157 pacientmi. V nej bolo riziko ná
 - **Či pacienti žijú dlhšie.** Počet úmrtí bol zatiaľ priaznivejší v skupine s vakcínou, ale rozdiel mohol vzniknúť aj náhodou. Treba dlhšie sledovanie.
 - **Pre koho bude dostupná.** Približne 17 % záujemcov o štúdiu nemalo vhodnú vzorku nádoru, takže vakcínu by im nebolo z čoho pripraviť.
 - **Cena.** Firmy ju neuviedli. Výroba na mieru býva drahá.
-- **Európa.** Rozhodnutie FDA bude platiť len pre USA. Európska agentúra pre lieky (EMA) zaradila liek v roku 2023 do programu PRIME, ktorý podporuje vývoj sľubných liekov. Správu o prijatí žiadosti v EÚ sme nenašli.
+- **Európa.** Rozhodnutie FDA bude platiť len pre USA. Európska agentúra pre lieky (EMA) zaradila liek v roku 2023 do programu PRIME, ktorý podporuje vývoj sľubných liekov.
 - **Iné druhy rakoviny.** Vakcína sa skúša aj pri rakovine pľúc, močového mechúra a obličiek. Žiadosť sa však týka len melanómu.
 
 ## Zdroje
