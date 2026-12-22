@@ -10,7 +10,7 @@ const hasSample = items.some((c) => c.sample);
 ---
 <Base noindex={!SHOW_PDUFA} title="Kalendár PDUFA" description="Termíny rozhodnutí FDA (PDUFA) o schválení liekov v najbližších 30 dňoch.">
   <h1>Kalendár PDUFA</h1>
-  <p>Termíny, do ktorých má FDA rozhodnúť o schválení lieku, sledujeme najbližších 30 dní. Dátumy sa môžu zmeniť.{SHOW_FDA_CALENDAR && <> Ostatné udalosti nájdete v <a href={u('/fda-kalendar/')}>FDA kalendári</a>.</>}</p>
+  <p>Termíny, do ktorých má FDA rozhodnúť o schválení lieku, sledujeme najbližších 30 dní. Dátumy sa môžu zmeniť. Skratky vysvetľuje <a href={u('/slovnik/#pdufa')}>slovník</a>.{SHOW_FDA_CALENDAR && <> Ostatné udalosti nájdete v <a href={u('/fda-kalendar/')}>FDA kalendári</a>.</>}</p>
   {hasSample && <p class="note"><b>Ukážkové dáta.</b></p>}
   <CatalystTable items={items} showStage={false} />
   <Rozhodnutia />

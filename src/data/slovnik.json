@@ -1,0 +1,185 @@
+[
+ {
+  "skupina": "Štúdie",
+  "pojmy": [
+   {
+    "id": "predklinicky-vyskum",
+    "nazov": "Predklinický výskum",
+    "skratka": "",
+    "kratko": "Testy v laboratóriu a na zvieratách predtým, než liek dostane prvý človek.",
+    "viac": "Overuje sa hlavne to, či látka nie je zjavne škodlivá a či vôbec pôsobí. Sľubný výsledok na myšiach alebo v skúmavke ešte neznamená, že liek bude fungovať u ľudí.",
+    "vzor": "predklinick\\p{L}*"
+   },
+   {
+    "id": "faza-1",
+    "nazov": "Fáza 1",
+    "skratka": "",
+    "kratko": "Prvé skúšanie u ľudí. Zisťuje sa najmä bezpečnosť a vhodná dávka.",
+    "viac": "Zvyčajne sa zúčastní 20 až 100 ľudí, často zdravých dobrovoľníkov, pri rakovine pacientov. O tom, či liek naozaj pomáha, povie táto fáza len málo.",
+    "vzor": "f[áa]z\\p{L}* 1[ab]?"
+   },
+   {
+    "id": "faza-2",
+    "nazov": "Fáza 2",
+    "skratka": "",
+    "kratko": "Skúšanie na menšej skupine pacientov. Zisťuje sa, či liek pôsobí a v akej dávke.",
+    "viac": "Zúčastní sa najviac niekoľko sto ľudí. Dobrý výsledok je dôvod pokračovať, nie dôkaz. Veľa liekov, ktoré tu vyzerajú nádejne, vo fáze 3 neuspeje.",
+    "vzor": "f[áa]z\\p{L}* 2[ab]?"
+   },
+   {
+    "id": "faza-3",
+    "nazov": "Fáza 3",
+    "skratka": "",
+    "kratko": "Veľká štúdia, ktorá má potvrdiť, či liek pomáha a aké má riziká.",
+    "viac": "Zvyčajne sa zúčastní 300 až 3 000 pacientov a liek sa porovnáva s placebom alebo s bežnou liečbou. Na jej výsledkoch väčšinou stojí žiadosť o schválenie.",
+    "vzor": "f[áa]z\\p{L}* 3"
+   },
+   {
+    "id": "randomizovana-studia",
+    "nazov": "Randomizovaná štúdia",
+    "skratka": "RCT",
+    "kratko": "O tom, kto dostane liek a kto placebo alebo inú liečbu, rozhodne náhoda.",
+    "viac": "Vďaka náhode sú skupiny podobné, a preto rozdiel medzi nimi spôsobil s veľkou pravdepodobnosťou liek. Patrí k najspoľahlivejším typom štúdií.",
+    "vzor": "randomizovan\\p{L}*(?: štúdi\\p{L}+)?"
+   },
+   {
+    "id": "placebo",
+    "nazov": "Placebo",
+    "skratka": "",
+    "kratko": "Prípravok bez účinnej látky, ktorý vyzerá rovnako ako liek.",
+    "viac": "Ľuďom sa môže zlepšiť stav aj po placebe, napríklad pre očakávanie alebo prirodzený priebeh choroby. Skutočný účinok lieku preto ukáže až rozdiel oproti placebu.",
+    "vzor": "placeb\\p{L}*"
+   },
+   {
+    "id": "dvojito-zaslepena-studia",
+    "nazov": "Dvojito zaslepená štúdia",
+    "skratka": "",
+    "kratko": "Pacient ani lekár nevie, kto dostáva liek a kto placebo.",
+    "viac": "Bráni to tomu, aby výsledok ovplyvnilo očakávanie. Opakom je otvorená štúdia, v ktorej to vedia všetci.",
+    "vzor": "(?:dvojito )?zaslepen\\p{L}*(?: štúdi\\p{L}+)?"
+   },
+   {
+    "id": "primarny-ciel",
+    "nazov": "Hlavný (primárny) cieľ",
+    "skratka": "primárny endpoint",
+    "kratko": "Hlavná otázka, na ktorú má štúdia odpovedať. Určí sa vopred.",
+    "viac": "Môže to byť napríklad dĺžka prežívania alebo pokles tlaku. Keď sa píše, že štúdia „splnila hlavný cieľ“, výsledok vyšiel podľa vopred určených pravidiel. Ešte to nehovorí, aký veľký bol prínos.",
+    "vzor": "(?:hlavn|primárn)\\p{L}+ cieľ\\p{L}*"
+   }
+  ]
+ },
+ {
+  "skupina": "Výsledky",
+  "pojmy": [
+   {
+    "id": "statisticka-vyznamnost",
+    "nazov": "Štatistická významnosť",
+    "skratka": "p-hodnota",
+    "kratko": "Rozdiel je taký, že by len náhodou vznikol zriedka.",
+    "viac": "Bežná hranica je p menej ako 0,05. Významný v štatistike neznamená veľký ani dôležitý pre pacienta, aj malý rozdiel môže byť štatisticky významný.",
+    "vzor": "štatistick\\p{L}+ (?:veľmi )?významn\\p{L}*"
+   },
+   {
+    "id": "median",
+    "nazov": "Medián",
+    "skratka": "",
+    "kratko": "Stredná hodnota: polovica ľudí je pod ňou a polovica nad ňou.",
+    "viac": "Nie je to priemer. Medián prežívania 13 mesiacov znamená, že po 13 mesiacoch žila polovica pacientov. Pre jedného človeka to nie je predpoveď.",
+    "vzor": "medián\\p{L}*"
+   },
+   {
+    "id": "celkove-prezivanie",
+    "nazov": "Celkové prežívanie",
+    "skratka": "OS",
+    "kratko": "Čas od začiatku štúdie alebo liečby do úmrtia z akejkoľvek príčiny.",
+    "viac": "Pri rakovine je to najpresvedčivejší ukazovateľ, lebo priamo hovorí, či ľudia žijú dlhšie. Treba naň však dlho čakať.",
+    "vzor": "celkov\\p{L}+ prežívani\\p{L}+"
+   },
+   {
+    "id": "prezivanie-bez-zhorsenia",
+    "nazov": "Prežívanie bez zhoršenia choroby",
+    "skratka": "PFS",
+    "kratko": "Čas, počas ktorého sa choroba nezhorší a pacient žije.",
+    "viac": "Výsledok je známy skôr než pri celkovom prežívaní. Dlhší čas bez zhoršenia však nie vždy znamená aj dlhší život.",
+    "vzor": "prežívani\\p{L}+ bez zhoršenia(?: choroby)?"
+   },
+   {
+    "id": "miera-odpovede",
+    "nazov": "Miera odpovede",
+    "skratka": "ORR",
+    "kratko": "Podiel pacientov, ktorým sa nádor výrazne zmenšil alebo zmizol.",
+    "viac": "Ak je ORR 30 %, nádor sa dostatočne zmenšil trom z desiatich pacientov. Nehovorí to, ako dlho účinok trval.",
+    "vzor": "(?:mier\\p{L}+ odpoved\\p{L}+|odpove[ďd]\\p{L}* nádoru)"
+   },
+   {
+    "id": "pomer-rizik",
+    "nazov": "Pomer rizík",
+    "skratka": "HR",
+    "kratko": "Porovnáva riziko udalosti, napríklad úmrtia, medzi dvoma skupinami.",
+    "viac": "Hodnota 1 znamená žiadny rozdiel. Hodnota 0,40 znamená, že riziko v danom čase bolo na lieku asi o 60 % nižšie. Dôležité je aj rozpätie v zátvorke: ak zahŕňa 1, rozdiel nie je istý.",
+    "vzor": "pomer\\p{L}* rizík"
+   },
+   {
+    "id": "pomer-prinosu-a-rizika",
+    "nazov": "Pomer prínosu a rizika",
+    "skratka": "",
+    "kratko": "Či to, čo liek prináša, preváži jeho nežiaduce účinky.",
+    "viac": "Úrady podľa toho rozhodujú o schválení. Pri smrteľnej chorobe prijmú aj vážnejšie riziká než pri miernych ťažkostiach.",
+    "vzor": "pomer\\p{L}* prínosu a riz\\p{L}+"
+   }
+  ]
+ },
+ {
+  "skupina": "Schvaľovanie",
+  "pojmy": [
+   {
+    "id": "fda",
+    "nazov": "FDA",
+    "skratka": "Food and Drug Administration",
+    "kratko": "Americký úrad, ktorý rozhoduje o schválení liekov v USA.",
+    "viac": "Jeho rozhodnutie platí len pre USA. Na Slovensku a v Česku o nových liekoch rozhodujú európske úrady.",
+    "vzor": "FDA"
+   },
+   {
+    "id": "ema",
+    "nazov": "EMA",
+    "skratka": "Európska agentúra pre lieky",
+    "kratko": "Európsky úrad, ktorý posudzuje lieky pre celú EÚ.",
+    "viac": "Jej výbor CHMP vydá odporúčanie a konečné povolenie udeľuje Európska komisia. Cenu a úhradu si potom rieši každá krajina sama.",
+    "vzor": "EMA"
+   },
+   {
+    "id": "nda-bla",
+    "nazov": "NDA a BLA",
+    "skratka": "",
+    "kratko": "Žiadosti o schválenie nového lieku v USA.",
+    "viac": "NDA sa podáva pri bežných liekoch, napríklad tabletách. BLA pri biologických liekoch, ako sú protilátky, vakcíny a bunková liečba. Písmeno „s“ na začiatku (sNDA, sBLA) znamená doplnenie už schváleného lieku, napríklad na ďalšiu chorobu.",
+    "vzor": "s?(?:NDA|BLA)"
+   },
+   {
+    "id": "pdufa",
+    "nazov": "Termín PDUFA",
+    "skratka": "",
+    "kratko": "Deň, do ktorého chce FDA rozhodnúť o žiadosti.",
+    "viac": "Názov je podľa amerického zákona z roku 1992. Bežné posúdenie má trvať 10 mesiacov a prioritné 6, pri úplne nových liekoch sa k tomu pridávajú približne 2 mesiace. FDA môže rozhodnúť skôr a termín môže aj posunúť.",
+    "vzor": "PDUFA"
+   },
+   {
+    "id": "zrychlene-schvalenie",
+    "nazov": "Zrýchlené schválenie",
+    "skratka": "accelerated approval",
+    "kratko": "Schválenie podľa skorého ukazovateľa, ktorý prínos len naznačuje.",
+    "viac": "Môže to byť napríklad zmenšenie nádoru alebo hodnota v krvi. Firma musí prínos potvrdiť v ďalšej štúdii, inak môže FDA schválenie zrušiť.",
+    "vzor": "(?:zr|ur)ýchlen\\p{L}+ schválen\\p{L}+"
+   },
+   {
+    "id": "crl",
+    "nazov": "Zamietavý list",
+    "skratka": "CRL",
+    "kratko": "List, ktorým FDA oznámi, že liek v tejto podobe neschváli.",
+    "viac": "Uvádza v ňom dôvody, napríklad nedostatočnú štúdiu alebo problém vo výrobe. Firma môže nedostatky odstrániť a žiadosť podať znova.",
+    "vzor": "(?:CRL|zamietav\\p{L}+ list\\p{L}*)"
+   }
+  ]
+ }
+]

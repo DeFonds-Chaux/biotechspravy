@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
 import Skratka from '../../components/Skratka.astro';
+import Pojmy from '../../components/Pojmy.astro';
 import Related from '../../components/Related.astro';
 import { getCollection, render } from 'astro:content';
 import { u, fmt } from '../../lib/url';
@@ -43,4 +44,5 @@ const jsonld = {
     {SHOW_SUBSCRIBE && <div class="subscribe-wrap"><Subscribe /></div>}
     <Related currentId={post.id} category={d.category} />
   </article>
+  <Pojmy />
 </Base>

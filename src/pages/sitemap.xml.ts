@@ -5,7 +5,7 @@ import { SHOW_PDUFA, SHOW_FDA_CALENDAR } from '../lib/features';
 
 export async function GET({ site }: { site: URL }) {
   const posts = await getCollection('articles', (p) => !p.data.draft);
-  const pages = ['/', '/clanky/', '/tyzdenny-vyhlad/', '/o-projekte/', '/ochrana-udajov/']
+  const pages = ['/', '/clanky/', '/tyzdenny-vyhlad/', '/slovnik/', '/o-projekte/', '/ochrana-udajov/']
     .concat(SHOW_PDUFA ? ['/kalendar-pdufa/'] : [])
     .concat(SHOW_FDA_CALENDAR ? ['/fda-kalendar/'] : [])
     .concat(TEMY.filter((t) => posts.some((p) => p.data.category === t.name)).map((t) => `/temy/${t.slug}/`))

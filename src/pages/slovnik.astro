@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/slovnik.json';
+import { u } from '../lib/url';
+const url = new URL(u('/slovnik/'), Astro.site).href;
+const jsonld = { '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id': url, name: 'Slovník pojmov', inLanguage: 'sk',
+  hasDefinedTerm: data.flatMap((g) => g.pojmy).map((p) => ({ '@type': 'DefinedTerm', name: p.nazov, ...(p.skratka && { alternateName: p.skratka }), description: p.kratko, url: `${url}#${p.id}` })) };
+---
+<Base title="Slovník pojmov: klinické štúdie a schvaľovanie liekov" description="Čo znamená fáza 3, placebo, medián, PDUFA alebo EMA. Pojmy z klinických štúdií a schvaľovania liekov, vysvetlené jednoducho." jsonld={jsonld}>
+  <h1>Slovník pojmov</h1>
+  <p>Pojmy, ktoré sa najčastejšie objavujú pri nových liekoch a štúdiách.</p>
+  {data.map((g) => (
+    <section>
+      <h2>{g.skupina}</h2>
+      <dl>{g.pojmy.map((p) => (
+        <div id={p.id}><dt>{p.nazov}{p.skratka && <span> · {p.skratka}</span>}</dt><dd><b>{p.kratko}</b> {p.viac}</dd></div>
+      ))}</dl>
+    </section>
+  ))}
+</Base>
+<style>
+  dl { margin:0; } dl div { padding:.9rem 0; border-top:1px solid var(--line); scroll-margin-top:1rem; }
+  dl div:target { background:var(--card); box-shadow:0 0 0 .75rem var(--card); border-radius:4px; }
+  dt { font-weight:700; font-size:1.1rem; color:var(--navy); } dt span { font-weight:400; font-size:.9rem; color:var(--muted); }
+  dd { margin:.25rem 0 0; max-width:46rem; } dd b { font-weight:600; }
+</style>
