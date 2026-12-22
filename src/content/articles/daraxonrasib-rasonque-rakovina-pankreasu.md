@@ -2,7 +2,7 @@
 title: "Daraxonrasib (RASONQUE): prvý inhibítor RAS pri rakovine pankreasu je schválený aj v Európe"
 description: "Rozbor lieku, ktorý v štúdii takmer zdvojnásobil medián prežívania pri už liečenej rakovine pankreasu. Ako funguje, čo ukázala štúdia, aké má riziká a kedy ho môžu dostať pacienti v Európe."
 date: 2026-12-04
-category: Onkológia
+category: Rakovina
 draft: false
 ---
 Rakovina pankreasu patrí medzi najhoršie liečiteľné nádory. Po rokoch bez zásadnej zmeny prišiel liek, ktorý cielene blokuje proteín **RAS**, hlavný „vypínač" rastu tohto nádoru. Volá sa **daraxonrasib** (obchodný názov **RASONQUE**) a vyrába ho firma Revolution Medicines. V USA ho FDA schválila 26. augusta 2026, Európska komisia 16. novembra 2026 a 4. decembra sa liek začal predávať v **Nemecku a Rakúsku**.

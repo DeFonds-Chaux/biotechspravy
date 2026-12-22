@@ -3,7 +3,7 @@ title: "FDA schválila Glemway: prvý liek na chudnutie, ktorý spája GLP-1 s a
 seoTitle: "Glemway: nový liek na obezitu schválený FDA"
 description: "Novo Nordisk dostal v USA schválenie pre Glemway (CagriSema), týždennú injekciu na obezitu. Koľko ľudia v štúdiách schudli a čo zatiaľ nevieme."
 date: 2026-12-17
-category: Obezita
+category: Obezita a cukrovka
 draft: false
 ---
 Americký úrad FDA schválil liek **Glemway** od firmy Novo Nordisk. Je to týždenná injekcia, ktorá spája dve látky: **semaglutid** (účinná látka z liekov Ozempic a Wegovy) a **cagrilintid**. Ide o prvý schválený liek na chudnutie, ktorý kombinuje látku typu GLP-1 s látkou podobnou hormónu amylín. Vo vývoji sa liek volal CagriSema.

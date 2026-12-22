@@ -3,22 +3,36 @@ import { fmt } from '../lib/url';
 const { items, showStage = true } = Astro.props;
 ---
 {items.length === 0 ? <p class="note">V najbližších 30 dňoch nie sú žiadne termíny.</p> : (
-  <div class="tw">
+  <div class="tw kal">
     <table>
       <thead><tr><th>Dátum</th><th>Firma</th><th>Liek</th><th>Indikácia</th>{showStage && <th>Fáza</th>}<th>Typ</th><th>Zdroj</th></tr></thead>
       <tbody>
         {items.map((c) => (
           <tr>
-            <td>{fmt(c.date)}</td>
-            <td>{c.company} (<b>{c.ticker}</b>)</td>
-            <td>{c.drug}</td>
-            <td title={c.indication_en && c.indication_en !== c.indication ? c.indication_en : undefined}>{c.indication}</td>
-            {showStage && <td>{c.stage || '—'}</td>}
-            <td>{c.type}</td>
-            <td>{c.source ? <a href={c.source} rel="noopener nofollow" target="_blank">{c.source_label || 'Zdroj'}</a> : '—'}</td>
+            <td class="k-date">{fmt(c.date)}</td>
+            <td data-l="Firma">{c.company} (<b>{c.ticker}</b>)</td>
+            <td class="k-drug">{c.drug}</td>
+            <td data-l="Na čo" title={c.indication_en && c.indication_en !== c.indication ? c.indication_en : undefined}>{c.indication}</td>
+            {showStage && <td data-l="Fáza">{c.stage || '—'}</td>}
+            <td data-l="Typ">{c.type}</td>
+            <td data-l="Zdroj">{c.source ? <a href={c.source} rel="noopener nofollow" target="_blank">{c.source_label || 'Zdroj'}</a> : '—'}</td>
           </tr>
         ))}
       </tbody>
     </table>
   </div>
 )}
+<style>
+  /* na telefóne je každý termín samostatná karta */
+  @media (max-width: 800px) {
+    .kal { overflow:visible; }
+    .kal table, .kal tbody, .kal tr, .kal td { display:block; width:auto; }
+    .kal thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    .kal tr { display:flex; flex-direction:column; gap:.25rem; background:var(--card-tint); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:.9rem 1.1rem; margin:1rem 0; }
+    .kal td { border:0; padding:0; }
+    .kal td[data-l]::before { content:attr(data-l) ": "; color:var(--muted); }
+    .kal .k-date { font-weight:700; color:var(--navy); }
+    .kal .k-drug { font-weight:700; font-size:1.1rem; line-height:1.35; }
+    .kal .k-date { order:-2; } .kal .k-drug { order:-1; }
+  }
+</style>

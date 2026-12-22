@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
+import Temy from '../components/Temy.astro';
 import Subscribe from '../components/Subscribe.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
@@ -33,13 +34,16 @@ const jsonld = {
       <div id="article-list">
       <h2 style="margin-top:.5rem">Najnovšie články</h2>
       {posts.length === 0 && <p class="note">Prvé články pribudnú čoskoro.</p>}
-      {posts.map((p) => (
+      {posts.slice(0, 10).map((p) => (
         <a class="card" href={u(`/clanky/${p.id}/`)}>
           <span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
           <h3>{p.data.title}</h3>
           <p>{p.data.description}</p>
         </a>
       ))}
+      {posts.length > 10 && <p><a href={u('/clanky/')}>Všetky články →</a></p>}
+      <h2>Témy</h2>
+      <Temy />
       </div>
     </section>
     <aside>

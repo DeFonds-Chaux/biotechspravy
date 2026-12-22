@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { KATEGORIE } from './lib/temy';
 
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
@@ -9,7 +10,7 @@ const articles = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     seoTitle: z.string().optional(),
-    category: z.string().default('Onkológia'),
+    category: z.enum(KATEGORIE),
     draft: z.boolean().default(false),
   }),
 });

@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import Temy from '../../components/Temy.astro';
+import { getCollection } from 'astro:content';
+import { u, fmt } from '../../lib/url';
+import { TEMY } from '../../lib/temy';
+export async function getStaticPaths() {
+  const all = (await getCollection('articles', (p) => !p.data.draft)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  return TEMY.map((t) => ({ params: { tema: t.slug }, props: { t, posts: all.filter((p) => p.data.category === t.name) } }))
+    .filter((x) => x.props.posts.length > 0);
+}
+const { t, posts } = Astro.props;
+---
+<Base title={`${t.name}: nové lieky a štúdie`} description={t.intro}>
+  <h1>{t.name}</h1>
+  <p>{t.intro}</p>
+  <Temy active={t.name} />
+  {posts.map((p) => (
+    <a class="card" href={u(`/clanky/${p.id}/`)}>
+      <span class="meta">{fmt(p.data.date)}</span>
+      <h3>{p.data.title}</h3>
+      <p>{p.data.description}</p>
+    </a>
+  ))}
+</Base>

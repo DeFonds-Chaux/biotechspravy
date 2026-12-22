@@ -21,9 +21,17 @@ content:
       - name: date
         label: Dátum
         type: date
-      - name: category
-        label: Kategória
+      - name: updated
+        label: Aktualizované (nepovinné)
+        type: date
+      - name: seoTitle
+        label: Kratší titulok pre Google (nepovinné)
         type: string
+      - name: category
+        label: Téma
+        type: select
+        options:
+          values: ["Rakovina", "Srdce a cievy", "Obezita a cukrovka", "Mozog a psychika", "Imunita a infekcie", "Vzácne choroby", "Ostatné", "Týždenný výhľad"]
       - name: draft
         label: Koncept (skrytý na webe)
         type: boolean

@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { TEMY } from '../lib/temy';
 
 const clean = (md: string) =>
   md
@@ -16,6 +17,7 @@ export async function GET() {
     title: p.data.title,
     description: p.data.description,
     category: p.data.category,
+    kw: TEMY.find((t) => t.name === p.data.category)?.keywords ?? '',
     date: p.data.date.toISOString(),
     text: clean(p.body ?? ''),
   }));

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Search from '../../components/Search.astro';
+import Temy from '../../components/Temy.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../../lib/url';
 const posts = (await getCollection('articles', (p) => !p.data.draft))
@@ -10,6 +11,7 @@ const posts = (await getCollection('articles', (p) => !p.data.draft))
   <h1>Články</h1>
   <Search />
   <div id="article-list">
+  <Temy active="vsetky" />
   {posts.map((p) => (
     <a class="card" href={u(`/clanky/${p.id}/`)}>
       <span class="meta">{p.data.category} · {fmt(p.data.date)}</span>

@@ -5,6 +5,7 @@ import Related from '../../components/Related.astro';
 import { getCollection, render } from 'astro:content';
 import { u, fmt } from '../../lib/url';
 import Subscribe from '../../components/Subscribe.astro';
+import { temaUrl } from '../../lib/temy';
 import { SHOW_SUBSCRIBE } from '../../lib/features';
 export async function getStaticPaths() {
   const posts = await getCollection('articles', (p) => !p.data.draft);
@@ -34,7 +35,7 @@ const jsonld = {
 ---
 <Base title={d.seoTitle ?? d.title} description={d.description} jsonld={jsonld} image={image} ogType="article">
   <article>
-    <span class="meta">{d.category} · {fmt(d.date)}{d.updated && <> · Aktualizované {fmt(d.updated)}</>} · Redakcia Biotech správy</span>
+    <span class="meta"><a href={u(temaUrl(d.category))}>{d.category}</a> · {fmt(d.date)}{d.updated && <> · Aktualizované {fmt(d.updated)}</>} · Redakcia Biotech správy</span>
     <h1>{d.title}</h1>
     <Content />
     {SHOW_SUBSCRIBE && <div class="subscribe-wrap"><Subscribe /></div>}

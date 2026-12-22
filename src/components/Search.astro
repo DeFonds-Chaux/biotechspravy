@@ -15,7 +15,7 @@ import { u } from '../lib/url';
     function load() {
       if (data) return Promise.resolve(data);
       if (!loading) loading = fetch(indexUrl).then(function (r) { return r.json(); }).then(function (d) {
-        d.forEach(function (a) { a.n = norm(a.title + ' ' + a.description + ' ' + a.category); a.nt = norm(a.text); });
+        d.forEach(function (a) { a.n = norm(a.title + ' ' + a.description + ' ' + a.category + ' ' + a.kw); a.nt = norm(a.text); });
         data = d; return d;
       });
       return loading;
