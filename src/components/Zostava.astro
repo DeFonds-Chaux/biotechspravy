@@ -1,0 +1,12 @@
+---
+// „dnes“, „zajtra“, „o 5 dní“: počíta sa v prehliadači, aby to sedelo aj po polnoci
+const { date } = Astro.props;
+---
+<span class="zost" data-date={date}></span>
+<script>
+  const n = new Date(), today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+  document.querySelectorAll<HTMLElement>('.zost[data-date]').forEach((e) => {
+    const d = Math.round((Date.parse(e.dataset.date!) - today) / 86400000);
+    e.textContent = d < 0 ? 'čaká sa na výsledok' : d === 0 ? 'dnes' : d === 1 ? 'zajtra' : d < 5 ? `o ${d} dni` : `o ${d} dní`;
+  });
+</script>

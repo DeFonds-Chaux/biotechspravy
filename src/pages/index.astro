@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
+import Zostava from '../components/Zostava.astro';
 import Subscribe from '../components/Subscribe.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
@@ -64,7 +65,7 @@ const jsonld = {
         <h2>Kalendár PDUFA</h2>
         {next.length === 0 && <p class="note">Žiadne nadchádzajúce termíny.</p>}
         {next.map((c) => (
-          <div class="cat"><b>{fmt(c.date)}</b> · {c.type}<br />{c.company} (<b>{c.ticker}</b>)<br /><span class="meta">{c.drug}</span></div>
+          <div class="cat"><b>{fmt(c.date)}</b> <Zostava date={c.date} /><br />{c.company}<span class="tick" style="margin-left:.45rem">{c.ticker}</span><br /><span class="meta">{c.drug}</span></div>
         ))}
         <p style="margin-bottom:0"><a href={u('/kalendar-pdufa/')}>Celý kalendár PDUFA →</a>{SHOW_FDA_CALENDAR && <> · <a href={u('/fda-kalendar/')}>FDA kalendár →</a></>}</p>
       </div>}

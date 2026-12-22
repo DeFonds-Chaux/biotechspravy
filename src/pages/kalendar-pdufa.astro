@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import CatalystTable from '../components/CatalystTable.astro';
+import Rozhodnutia from '../components/Rozhodnutia.astro';
 import { upcoming } from '../lib/catalysts';
 import { u } from '../lib/url';
 import { SHOW_PDUFA, SHOW_FDA_CALENDAR } from '../lib/features';
@@ -12,5 +13,6 @@ const hasSample = items.some((c) => c.sample);
   <p>Termíny, do ktorých má FDA rozhodnúť o schválení lieku, sledujeme najbližších 30 dní. Dátumy sa môžu zmeniť.{SHOW_FDA_CALENDAR && <> Ostatné udalosti nájdete v <a href={u('/fda-kalendar/')}>FDA kalendári</a>.</>}</p>
   {hasSample && <p class="note"><b>Ukážkové dáta.</b></p>}
   <CatalystTable items={items} showStage={false} />
+  <Rozhodnutia />
   <p class="note">Nejde o investičné poradenstvo.</p>
 </Base>

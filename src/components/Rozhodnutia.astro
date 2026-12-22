@@ -1,0 +1,27 @@
+---
+import data from '../data/rozhodnutia.json';
+import { u, fmt } from '../lib/url';
+const items = [...data].sort((a, b) => b.date.localeCompare(a.date));
+---
+<h2>Nedávne rozhodnutia</h2>
+<p>Výber z posledných rozhodnutí FDA.</p>
+<div class="roz">
+  {items.map((r) => (
+    <div class="r">
+      <div class="r-h"><span class="meta">{fmt(r.date)}</span><span class:list={['stav', { schválené: 'ok', zamietnuté: 'no', odložené: 'od' }[r.result]]}>{r.result}</span></div>
+      <strong>{r.drug}</strong>
+      <div>{r.company}{r.ticker && <span class="tick">{r.ticker}</span>}</div>
+      <div class="r-i">{r.indication}{r.note && `, ${r.note}`}</div>
+      <div class="r-o">{r.article && <><a href={u(`/clanky/${r.article}/`)}>Náš článok</a> · </>}<a href={r.source} rel="noopener nofollow" target="_blank">{r.source_label}</a></div>
+    </div>
+  ))}
+</div>
+<style>
+  .roz { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:1rem 0; }
+  .r { border:1px solid var(--line); border-radius:12px; padding:.9rem 1.1rem; background:var(--card-tint); font-size:.95rem; line-height:1.5; }
+  .r strong { font-size:1.05rem; } .r .tick { margin-left:.45rem; } .r-i { color:var(--muted); } .r-o { margin-top:.3rem; }
+  .r-h { display:flex; justify-content:space-between; align-items:center; margin-bottom:.2rem; }
+  .stav { font-size:.82rem; font-weight:700; padding:.1rem .6rem; border-radius:999px; }
+  .ok { background:#d9f0e2; color:#14603a; } .no { background:#fbe0de; color:#8f231b; } .od { background:#fbecd0; color:#7a4a00; }
+  @media (max-width: 800px) { .roz { grid-template-columns:1fr; gap:.75rem; } }
+</style>
