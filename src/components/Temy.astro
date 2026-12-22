@@ -7,12 +7,29 @@ const posts = await getCollection('articles', (p) => !p.data.draft);
 const items = TEMY.map((t) => ({ ...t, n: posts.filter((p) => p.data.category === t.name).length })).filter((t) => t.n > 0);
 ---
 <nav class="temy" aria-label="Témy článkov">
-  <a href={u('/clanky/')} aria-current={active === 'vsetky' ? 'page' : undefined}>Všetky</a>
-  {items.map((t) => <a href={u(`/temy/${t.slug}/`)} aria-current={active === t.name ? 'page' : undefined}>{t.name}</a>)}
+  <div class="temy-in">
+    <a href={u('/clanky/')} aria-current={active === 'vsetky' ? 'page' : undefined}>Všetky články</a>
+    {items.map((t) => <a href={u(`/temy/${t.slug}/`)} aria-current={active === t.name ? 'page' : undefined}>{t.name}</a>)}
+  </div>
 </nav>
+<script is:inline>
+  // na telefóne posunie lištu k práve otvorenej téme
+  (function () {
+    var box = document.querySelector('.temy-in'), a = box.querySelector('[aria-current]');
+    if (a) box.scrollLeft = a.offsetLeft - (box.clientWidth - a.offsetWidth) / 2;
+  })();
+</script>
 <style>
-  nav.temy { display:flex; flex-direction:row; flex-wrap:wrap; gap:.5rem; margin:1rem 0; border:0; }
-  nav.temy a { margin:0; padding:.5rem .9rem; min-height:44px; display:inline-flex; align-items:center; font-size:.95rem; font-weight:600; line-height:1.2; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:999px; }
-  nav.temy a:hover { border-color:var(--accent); }
-  nav.temy a[aria-current] { background:var(--accent); border-color:var(--accent); color:var(--bg); }
+  nav.temy { display:block; max-width:1000px; margin:0 auto; padding:0 1.25rem; border:0; position:relative; }
+  .temy-in { display:flex; gap:1.4rem; overflow-x:auto; scrollbar-width:none; border-bottom:1px solid var(--line); position:relative; }
+  .temy-in::-webkit-scrollbar { display:none; }
+  nav.temy a { flex:none; margin:0; padding:0 0 1px; min-height:44px; display:inline-flex; align-items:center; font-size:.93rem; font-weight:500; color:var(--muted); text-decoration:none; border:0; border-bottom:3px solid transparent; white-space:nowrap; }
+  nav.temy a:hover { color:var(--accent); }
+  nav.temy a[aria-current] { color:var(--accent); font-weight:700; border-bottom-color:var(--accent); }
+  @media (max-width: 800px) {
+    nav.temy { padding:0; }
+    .temy-in { padding:0 2.5rem 0 1.25rem; }
+    /* zoslabený okraj naznačuje, že lišta pokračuje */
+    nav.temy::after { content:""; position:absolute; right:0; top:0; bottom:1px; width:2.5rem; background:linear-gradient(to right, transparent, var(--bg)); pointer-events:none; }
+  }
 </style>

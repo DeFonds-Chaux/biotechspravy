@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
-import Temy from '../components/Temy.astro';
 import Subscribe from '../components/Subscribe.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
@@ -42,8 +41,6 @@ const jsonld = {
         </a>
       ))}
       {posts.length > 10 && <p><a href={u('/clanky/')}>Všetky články →</a></p>}
-      <h2>Témy</h2>
-      <Temy />
       </div>
     </section>
     <aside>

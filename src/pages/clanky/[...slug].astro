@@ -33,7 +33,7 @@ const jsonld = {
   publisher: { '@type': 'Organization', name: 'Biotech správy', logo: { '@type': 'ImageObject', url: logo } },
 };
 ---
-<Base title={d.seoTitle ?? d.title} description={d.description} jsonld={jsonld} image={image} ogType="article">
+<Base title={d.seoTitle ?? d.title} description={d.description} jsonld={jsonld} image={image} ogType="article" tema={d.category}>
   <article>
     <span class="meta"><a href={u(temaUrl(d.category))}>{d.category}</a> · {fmt(d.date)}{d.updated && <> · Aktualizované {fmt(d.updated)}</>} · Redakcia Biotech správy</span>
     <h1>{d.title}</h1>

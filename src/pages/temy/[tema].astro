@@ -1,6 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Temy from '../../components/Temy.astro';
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../../lib/url';
 import { TEMY } from '../../lib/temy';
@@ -11,10 +10,9 @@ export async function getStaticPaths() {
 }
 const { t, posts } = Astro.props;
 ---
-<Base title={`${t.name}: nové lieky a štúdie`} description={t.intro}>
+<Base tema={t.name} title={`${t.name}: nové lieky a štúdie`} description={t.intro}>
   <h1>{t.name}</h1>
   <p>{t.intro}</p>
-  <Temy active={t.name} />
   {posts.map((p) => (
     <a class="card" href={u(`/clanky/${p.id}/`)}>
       <span class="meta">{fmt(p.data.date)}</span>
