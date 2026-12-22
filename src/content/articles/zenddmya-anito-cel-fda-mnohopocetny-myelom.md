@@ -82,7 +82,7 @@ Liek má v USA najprísnejší typ upozornenia, takzvané upozornenie v rámček
 - **Či liečba predlžuje život viac než iné možnosti.** Na to treba porovnávaciu štúdiu. Ak sa prínos nepotvrdí, FDA môže schválenie zrušiť.
 - **Koľko zaplatia pacienti.** Cenníková cena je 618 000 dolárov, uviedla to hovorkyňa Gileadu pre STAT. Skutočná úhrada závisí od poisťovne.
 - **Kedy presne bude dostupná.** Gilead píše len „čo najskôr“, približne v 200 špecializovaných centrách v USA.
-- **Európa.** Schválenie platí pre USA. Informáciu o žiadosti v EÚ sme nenašli. Carvykti a Abecma majú povolenie v EÚ, o ich dostupnosti a úhrade však rozhoduje každá krajina sama.
+- **Európa.** Schválenie platí pre USA. Carvykti a Abecma majú povolenie v EÚ, o ich dostupnosti a úhrade však rozhoduje každá krajina sama.
 
 ## Zdroje
 
