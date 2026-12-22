@@ -16,7 +16,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     {(!launched || noindex) && <meta name="robots" content="noindex, nofollow" />}
     {launched && !noindex && <meta name="robots" content="max-image-preview:large" />}
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/png" href={u('/favicon.png')} />
+    <link rel="icon" type="image/png" sizes="192x192" href={u('/favicon.png')} />
+    <link rel="apple-touch-icon" href={u('/apple-touch-icon.png')} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
