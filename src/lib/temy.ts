@@ -1,7 +1,7 @@
 // Pevný zoznam tém. Každý článok má práve jednu (pole category). Nová téma = nový riadok tu a v .pages.yml.
 export const VYHLAD = 'Týždenný výhľad';
 export const TEMY = [
-  { name: 'Rakovina', slug: 'rakovina', keywords: 'onkológia nádor', intro: 'Nové lieky, testy a výsledky štúdií pri nádorových ochoreniach vrátane rakoviny krvi.' },
+  { name: 'Rakovina', slug: 'rakovina', keywords: 'onkológia nádor', intro: 'Nové lieky, testy a výsledky štúdií pri nádorových ochoreniach.' },
   { name: 'Srdce a cievy', slug: 'srdce-a-cievy', keywords: 'kardiológia', intro: 'Novinky v liečbe vysokého tlaku, cholesterolu a chorôb srdca a ciev.' },
   { name: 'Obezita a cukrovka', slug: 'obezita-a-cukrovka', keywords: 'chudnutie diabetes', intro: 'Lieky na chudnutie a cukrovku, ich výsledky v štúdiách a riziká.' },
   { name: 'Mozog a psychika', slug: 'mozog-a-psychika', keywords: 'psychiatria neurológia', intro: 'Novinky v liečbe depresie, epilepsie, Alzheimerovej choroby, bolesti a ďalších ochorení mozgu a nervov.' },

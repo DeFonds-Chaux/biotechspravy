@@ -42,7 +42,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <header>
       <a class="brand" href={u('/')}><img src={u('/emblem.png')} alt="" /> Biotech správy</a>
       <nav id="menu" aria-label="Hlavné menu">
-        <a href={u('/clanky/')}>Články</a>
         {SHOW_PDUFA && <a href={u('/kalendar-pdufa/')}>Kalendár PDUFA</a>}
         {SHOW_FDA_CALENDAR && <a href={u('/fda-kalendar/')}>FDA kalendár</a>}
         <a href={u('/tyzdenny-vyhlad/')}>Týždenný výhľad</a>
