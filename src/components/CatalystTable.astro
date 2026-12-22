@@ -12,7 +12,7 @@ const { items, showStage = true } = Astro.props;
             <td class="k-date">{fmt(c.date)}</td>
             <td data-l="Firma">{c.company} (<b>{c.ticker}</b>)</td>
             <td class="k-drug">{c.drug}</td>
-            <td data-l="Na čo" title={c.indication_en && c.indication_en !== c.indication ? c.indication_en : undefined}>{c.indication}</td>
+            <td data-l="Indikácia" title={c.indication_en && c.indication_en !== c.indication ? c.indication_en : undefined}>{c.indication}</td>
             {showStage && <td data-l="Fáza">{c.stage || '—'}</td>}
             <td data-l="Typ">{c.type}</td>
             <td data-l="Zdroj">{c.source ? <a href={c.source} rel="noopener nofollow" target="_blank">{c.source_label || 'Zdroj'}</a> : '—'}</td>

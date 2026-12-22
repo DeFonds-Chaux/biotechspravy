@@ -109,6 +109,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     nav.open { display:flex; }
     nav a { margin-left:0; padding:.85rem .25rem; font-size:1.1rem; border-bottom:1px solid var(--line); }
     #burger { display:flex; }
+    article h1 { font-size:1.65rem; line-height:1.25; margin:.5rem 0 1rem; }
+    .card { padding:.8rem 1rem; margin:.75rem 0; } .card h3 { font-size:1.1rem; line-height:1.35; }
+    .card p { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; line-clamp:2; overflow:hidden; line-height:1.5; }
     .hero h1 { font-size:1.6rem; margin:.25rem 0 .5rem; } .hero p { display:none; }
   }
   .card { display:block; background:var(--card-tint); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:1rem 1.25rem; margin:1rem 0; text-decoration:none; color:var(--text); }
