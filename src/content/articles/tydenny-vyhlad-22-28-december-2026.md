@@ -3,7 +3,7 @@ title: "Čo nás čaká 22. až 28. decembra: tri rozhodnutia FDA pri vysokom tl
 seoTitle: "Čo nás čaká 22. až 28. decembra: rozhodnutia FDA"
 description: "Týždenný výhľad: lorundrostat na tvrdohlavý vysoký tlak, CAR-T liečba anito-cel pri mnohopočetnom myelóme a rýchlo pôsobiaci meloxikam. Čo ukázali štúdie a čo môže rozhodnutie znamenať."
 date: 2026-12-20
-updated: 2026-12-21
+updated: 2026-12-22
 category: Týždenný výhľad
 draft: false
 ---
@@ -28,6 +28,8 @@ Dátumy nižšie sú takzvané **PDUFA termíny**, teda cieľové dni, dokedy m�
 **Čo by znamenalo schválenie.** Išlo by o druhý liek z tejto skupiny. Prvý, Baxfendy od AstraZeneky, FDA schválila už v máji 2026. Pre ľudí s tlakom, ktorý sa nedarí zvládnuť, by to bola ďalšia možnosť. Na Slovensku by sa k nemu pacienti dostali najskôr po schválení Európskou agentúrou pre lieky (EMA).
 
 ## 23. decembra: anito-cel (Gilead a Kite, pôvodne Arcellx) pri mnohopočetnom myelóme
+
+**Aktualizácia 22. decembra:** FDA liečbu zrýchlene schválila deň pred termínom pod názvom Zenddmya. Podrobnosti, výsledky a riziká sú v samostatnom článku: [FDA schválila Zenddmya: jednorazovú bunkovú liečbu mnohopočetného myelómu](/clanky/zenddmya-anito-cel-fda-mnohopocetny-myelom/). Text nižšie je pôvodný výhľad z 20. decembra. Novšie údaje o bezpečnosti sú v článku.
 
 **O čo ide.** Anito-cel je CAR-T liečba, teda bunková terapia, pri ktorej sa pacientovi odoberú vlastné imunitné T-bunky, v laboratóriu sa upravia, aby rozpoznávali bielkovinu BCMA na nádorových bunkách mnohopočetného myelómu (rakovina krvi), a vrátia sa späť. Žiadosť sa týka dospelých, ktorí už prešli niekoľkými liečbami a choroba sa vrátila. Podľa firmy ide o liečbu štvrtej línie. Cieľový termín FDA je **23. decembra 2026**.
 
