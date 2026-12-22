@@ -10,6 +10,7 @@ const articles = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     seoTitle: z.string().optional(),
+    skratka: z.array(z.string()).max(4).default([]), // body „V skratke“ v tvare „Popis: text“
     category: z.enum(KATEGORIE),
     draft: z.boolean().default(false),
   }),

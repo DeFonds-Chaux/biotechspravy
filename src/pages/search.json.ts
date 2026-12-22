@@ -19,7 +19,7 @@ export async function GET() {
     category: p.data.category,
     kw: TEMY.find((t) => t.name === p.data.category)?.keywords ?? '',
     date: p.data.date.toISOString(),
-    text: clean(p.body ?? ''),
+    text: clean([...p.data.skratka, p.body ?? ''].join(' ')),
   }));
   return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json' } });
 }

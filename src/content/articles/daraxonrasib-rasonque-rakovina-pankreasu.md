@@ -2,17 +2,15 @@
 title: "Daraxonrasib (RASONQUE): prvý inhibítor RAS pri rakovine pankreasu je schválený aj v Európe"
 description: "Rozbor lieku, ktorý v štúdii takmer zdvojnásobil medián prežívania pri už liečenej rakovine pankreasu. Ako funguje, čo ukázala štúdia, aké má riziká a kedy ho môžu dostať pacienti v Európe."
 date: 2026-12-04
+skratka:
+  - "Čo sa stalo: tableta raz denne na metastatickú rakovinu pankreasu po aspoň jednej liečbe je schválená v USA aj v EÚ."
+  - "Výsledok: medián prežívania bol 13,2 mesiaca, pri chemoterapii 6,7 mesiaca."
+  - "Riziká: časté sú vyrážka, hnačka a zápal ústnej sliznice. Liečbu pre vedľajšie účinky ukončilo 1,2 % pacientov, pri chemoterapii 11,2 %."
+  - "Slovensko a Česko: povolenie EÚ tu platí, dostupnosť však závisí od cenových a úhradových rokovaní."
 category: Rakovina
 draft: false
 ---
 Rakovina pankreasu patrí medzi najhoršie liečiteľné nádory. Po rokoch bez zásadnej zmeny prišiel liek, ktorý cielene blokuje proteín **RAS**, hlavný „vypínač" rastu tohto nádoru. Volá sa **daraxonrasib** (obchodný názov **RASONQUE**) a vyrába ho firma Revolution Medicines. V USA ho FDA schválila 26. augusta 2026, Európska komisia 16. novembra 2026 a 4. decembra sa liek začal predávať v **Nemecku a Rakúsku**.
-
-## Najdôležitejšie v skratke
-
-- Liek je **tableta raz denne**, schválená pre dospelých s **metastatickou rakovinou pankreasu**, ktorí už dostali aspoň jednu liečbu.
-- V hlavnej štúdii bol medián prežívania na lieku **13,2 mesiaca**, na chemoterapii **6,7 mesiaca**.
-- Liečbu muselo pre vedľajšie účinky ukončiť menej pacientov než pri chemoterapii (1,2 % oproti 11,2 %). Vedľajšie účinky však **nie sú malé**: časté sú vyrážka, zápal ústnej sliznice a hnačka.
-- Schválenie v EÚ platí pre všetky členské štáty. Kedy ho dostanú pacienti na Slovensku a v Česku, závisí od **cenových a úhradových rokovaní** v každej krajine.
 
 ## Prečo je rakovina pankreasu taká ťažká
 

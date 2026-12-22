@@ -1,0 +1,17 @@
+---
+const { items = [] } = Astro.props;
+const rows = items.map((t) => { const i = t.indexOf(': '); return i > 0 ? [t.slice(0, i), t.slice(i + 2)] : ['', t]; });
+---
+{rows.length > 0 && (
+  <section class="skratka" aria-labelledby="skratka-h">
+    <h2 id="skratka-h">V skratke</h2>
+    <ul>{rows.map(([l, t]) => <li>{l && <b>{l}: </b>}{t.charAt(0).toUpperCase() + t.slice(1)}</li>)}</ul>
+  </section>
+)}
+<style>
+  .skratka { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1rem 1.25rem; margin:1rem 0 1.5rem; }
+  .skratka h2 { margin:0 0 .5rem; font-size:1.1rem; }
+  .skratka ul { margin:0; padding:0; list-style:none; }
+  .skratka li { padding:.45rem 0; line-height:1.5; } .skratka li + li { border-top:1px solid var(--line); }
+  .skratka b { color:var(--navy); }
+</style>

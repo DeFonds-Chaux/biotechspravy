@@ -3,6 +3,11 @@ title: "FDA schválila Lohypto: tabletu na vysoký tlak, ktorý sa nedarí zvlá
 seoTitle: "Lohypto: FDA schválila nový liek na vysoký tlak"
 description: "Americký úrad FDA schválil Lohypto (lorundrostat) od firmy Mineralys. Ako funguje, o koľko znižuje tlak v štúdiách, aké sú riziká a prečo nejde o prvý liek svojho druhu."
 date: 2026-12-21
+skratka:
+  - "Čo sa stalo: FDA schválila tabletu Lohypto pre dospelých, ktorým iné lieky na tlak nestačia. Užíva sa spolu s nimi."
+  - "Výsledok: horný tlak klesol po 12 týždňoch o 11,6 mmHg viac než pri placebe."
+  - "Riziká: vysoký draslík, nízky sodík, zhoršená funkcia obličiek a nízky tlak."
+  - "Európa: schválenie platí len pre USA."
 category: Srdce a cievy
 draft: false
 ---

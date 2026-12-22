@@ -3,6 +3,11 @@ title: "Kindosys: FDA schválila prvú liečbu vzácnej poruchy energetického m
 seoTitle: "Kindosys: prvá liečba choroby PDCD schválená"
 description: "Americký úrad FDA schválil liek Kindosys pri deficite pyruvátdehydrogenázového komplexu. Pre koho je, čo ukázali údaje a prečo treba čísla čítať opatrne."
 date: 2026-12-14
+skratka:
+  - "Čo sa stalo: FDA schválila Kindosys, podľa firmy prvý liek na vzácnu poruchu PDCD, pri ktorej bunky nevyrábajú dosť energie."
+  - "Výsledok: riziko úmrtia bolo asi o 83 % nižšie než u porovnateľných neliečených pacientov. Presný účinok je však neistý."
+  - "Riziká: infekcie dýchacích ciest, tras, hnačka a poškodenie nervov, ktoré po vysadení ustúpi."
+  - "Dostupnosť: v USA od jari 2027."
 category: Vzácne choroby
 draft: false
 ---

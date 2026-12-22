@@ -1,6 +1,7 @@
 ---
 import { existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
+import Skratka from '../../components/Skratka.astro';
 import Related from '../../components/Related.astro';
 import { getCollection, render } from 'astro:content';
 import { u, fmt } from '../../lib/url';
@@ -37,6 +38,7 @@ const jsonld = {
   <article>
     <span class="meta"><a href={u(temaUrl(d.category))}>{d.category}</a> · {fmt(d.date)}{d.updated && <> · Aktualizované {fmt(d.updated)}</>} · Redakcia Biotech správy</span>
     <h1>{d.title}</h1>
+    <Skratka items={d.skratka} />
     <Content />
     {SHOW_SUBSCRIBE && <div class="subscribe-wrap"><Subscribe /></div>}
     <Related currentId={post.id} category={d.category} />

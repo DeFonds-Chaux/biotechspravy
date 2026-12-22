@@ -3,6 +3,11 @@ title: "Idefirix: EMA začne posudzovať plné povolenie lieku pre ťažko zhodn
 seoTitle: "Idefirix: EMA posudzuje plné povolenie"
 description: "Hansa Biopharma oznámila, že EMA overila žiadosť o zmenu podmieneného povolenia lieku Idefirix na plné. Čo liek robí a čo toto oznámenie znamená."
 date: 2026-12-19
+skratka:
+  - "Čo sa stalo: EMA prijala na posúdenie žiadosť o plné povolenie lieku Idefirix. Je to začiatok procesu, nie rozhodnutie."
+  - "Na čo je: umožňuje transplantáciu obličky ľuďom, ktorí majú veľa protilátok proti tkanivám darcov."
+  - "Výsledok: po roku bolo podľa firmy 90 % pacientov bez zlyhania štepu."
+  - "Európa: liek má v EÚ podmienené povolenie od roku 2020."
 category: Imunita a infekcie
 draft: false
 ---
