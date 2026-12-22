@@ -58,7 +58,7 @@ Výsledok nadväzuje na menšiu štúdiu so 157 pacientmi. V nej bolo riziko ná
 | Ťažké nežiaduce účinky liečby | 14,2 % | 13,4 % |
 | Liečbu pre ne prerušilo natrvalo | 14,0 % | 8,7 % |
 
-Ťažkých účinkov teda výrazne nepribudlo, no viac ľudí lieko vysadilo. V skupine s vakcínou zomreli v súvislosti s liečbou dvaja pacienti. Obe úmrtia výskumníci pripísali Keytrude, nie vakcíne.
+Ťažkých účinkov teda výrazne nepribudlo, no viac ľudí liek vysadilo. V skupine s vakcínou zomreli v súvislosti s liečbou dvaja pacienti. Obe úmrtia výskumníci pripísali Keytrude, nie vakcíne.
 
 ## Čo zatiaľ nevieme
 
