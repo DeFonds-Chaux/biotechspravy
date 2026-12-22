@@ -16,7 +16,7 @@ const d = post.data;
 const iso = (x: Date) => x.toISOString().slice(0, 10);
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 // Náhľadový obrázok: public/og/<názov článku>.png (1200 x 630); ak chýba, použije sa logo
-const image = existsSync(`public/og/${post.id}.png`) ? `/og/${post.id}.png` : null;
+const image = existsSync(`public/og/${post.id}.png`) ? `/og/${post.id}.png?v=2` : null;
 const logo = new URL(u('/logo.png'), Astro.site).href;
 const jsonld = {
   '@context': 'https://schema.org',
