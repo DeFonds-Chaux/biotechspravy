@@ -1,4 +1,5 @@
 ---
+import { existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
 import Related from '../../components/Related.astro';
 import { getCollection, render } from 'astro:content';
@@ -14,6 +15,8 @@ const { Content } = await render(post);
 const d = post.data;
 const iso = (x: Date) => x.toISOString().slice(0, 10);
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+// Náhľadový obrázok: public/og/<názov článku>.png (1200 x 630); ak chýba, použije sa logo
+const image = existsSync(`public/og/${post.id}.png`) ? `/og/${post.id}.png` : null;
 const logo = new URL(u('/logo.png'), Astro.site).href;
 const jsonld = {
   '@context': 'https://schema.org',
@@ -24,12 +27,12 @@ const jsonld = {
   dateModified: iso(d.updated ?? d.date),
   inLanguage: 'sk',
   mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
-  image: [logo],
+  image: [image ? new URL(u(image), Astro.site).href : logo],
   author: { '@type': 'Organization', name: 'Redakcia Biotech správy' },
   publisher: { '@type': 'Organization', name: 'Biotech správy', logo: { '@type': 'ImageObject', url: logo } },
 };
 ---
-<Base title={d.seoTitle ?? d.title} description={d.description} jsonld={jsonld} ogType="article">
+<Base title={d.seoTitle ?? d.title} description={d.description} jsonld={jsonld} image={image} ogType="article">
   <article>
     <span class="meta">{d.category} · {fmt(d.date)}{d.updated && <> · Aktualizované {fmt(d.updated)}</>} · Redakcia Biotech správy</span>
     <h1>{d.title}</h1>

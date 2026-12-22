@@ -1,7 +1,7 @@
 ---
 import { u, launched } from '../lib/url';
 import { SHOW_PDUFA, SHOW_FDA_CALENDAR } from '../lib/features';
-const { title, noindex = false, jsonld = null, ogType = 'website', description = 'Zrozumiteľné správy o nových liekoch a schváleniach FDA a EMA, hlavne v onkológii.' } = Astro.props;
+const { title, noindex = false, jsonld = null, image = null, ogType = 'website', description = 'Zrozumiteľné správy o nových liekoch a schváleniach FDA a EMA, hlavne v onkológii.' } = Astro.props;
 const fullTitle = title === 'Biotech správy' ? title : `${title} | Biotech správy`;
 import analytika from '../data/analytika.json';
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -14,13 +14,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {(!launched || noindex) && <meta name="robots" content="noindex, nofollow" />}
+    {launched && !noindex && <meta name="robots" content="max-image-preview:large" />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/png" href={u('/favicon.png')} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
-    <meta property="og:image" content={new URL(u('/logo.png'), Astro.site)} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:site_name" content="Biotech správy" />
+    <meta property="og:locale" content="sk_SK" />
+    <meta property="og:image" content={new URL(u(image ?? '/logo.png'), Astro.site)} />
+    {image && <><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content={title} /></>}
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
     <script is:inline>
       (function () {

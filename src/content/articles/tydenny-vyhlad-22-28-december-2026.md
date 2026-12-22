@@ -13,7 +13,7 @@ Dátumy nižšie sú takzvané **PDUFA termíny**, teda cieľové dni, dokedy m�
 
 ## 22. decembra: lorundrostat (Mineralys) pri vysokom tlaku
 
-**Aktualizácia 21. decembra:** FDA liek schválila ešte pred termínom pod názvom Lohypto. Podrobnosti, výsledky štúdií a riziká sú v samostatnom článku: [FDA schválila Lohypto: tabletu na vysoký tlak, ktorý sa nedarí zvládnuť inými liekmi](/clanky/lohypto-lorundrostat-fda-vysoky-tlak/). Text pod touto vetou je pôvodný výhľad.
+**Aktualizácia 21. decembra:** FDA liek schválila ešte pred termínom pod názvom Lohypto. Podrobnosti, výsledky štúdií a riziká sú v samostatnom článku: [FDA schválila Lohypto: tabletu na vysoký tlak, ktorý sa nedarí zvládnuť inými liekmi](/clanky/lohypto-lorundrostat-fda-vysoky-tlak/). Text nižšie je pôvodný výhľad z 20. decembra, opravili sme v ňom len informáciu, že ide o druhý liek z tejto skupiny, nie o prvý.
 
 **O čo ide.** Lorundrostat je tableta na dospelých s hypertenziou, ktorú nedokážu pod kontrolu dostať bežné lieky. Firma Mineralys Therapeutics (MLYS) dostala od FDA prijatie žiadosti v marci 2026 a cieľový termín rozhodnutia je **22. decembra 2026**.
 
