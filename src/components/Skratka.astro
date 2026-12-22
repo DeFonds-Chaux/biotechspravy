@@ -1,6 +1,6 @@
 ---
 const { items = [] } = Astro.props;
-const rows = items.map((t) => { const i = t.indexOf(': '); return i > 0 ? [t.slice(0, i), t.slice(i + 2)] : ['', t]; });
+const rows = items.map((t) => t.replace(/(\d) (?=%|mmHg|mesiac)/g, '$1\u00a0')).map((t) => { const i = t.indexOf(': '); return i > 0 ? [t.slice(0, i), t.slice(i + 2)] : ['', t]; });
 ---
 {rows.length > 0 && (
   <section class="skratka" aria-labelledby="skratka-h">
