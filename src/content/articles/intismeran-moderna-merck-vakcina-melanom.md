@@ -41,7 +41,7 @@ Podáva sa injekciou raz za tri týždne, najviac deväťkrát. **Keytruda** (pe
 
 Povedané jednoducho: zo sto pacientov ich po dvoch rokoch zostalo bez návratu choroby **o 12 viac**.
 
-Firmy uvádzajú, že riziko návratu choroby alebo úmrtia kleslo o **42 %**. Je to tá istá informácia vyjadrená ako pomer medzi skupinami. Neznamená to, že vakcína zaberie 42 % ľudí.
+Firmy uvádzajú, že riziko návratu choroby alebo úmrtia kleslo o **42 %**. Je to tá istá informácia vyjadrená ako pomer medzi skupinami.
 
 Prínos sa neukázal hneď. Počas prvých šiestich mesiacov boli obe skupiny na tom rovnako a rozdiel sa objavil až potom.
 
@@ -58,7 +58,7 @@ Výsledok nadväzuje na menšiu štúdiu so 157 pacientmi. V nej bolo riziko ná
 | Ťažké nežiaduce účinky liečby | 14,2 % | 13,4 % |
 | Liečbu pre ne prerušilo natrvalo | 14,0 % | 8,7 % |
 
-Ťažkých účinkov teda výrazne nepribudlo, no viac ľudí niektorý z liekov vysadilo. V skupine s vakcínou zomreli v súvislosti s liečbou dvaja pacienti. Obe úmrtia výskumníci pripísali Keytrude, nie vakcíne.
+Ťažkých účinkov teda výrazne nepribudlo, no viac ľudí lieko vysadilo. V skupine s vakcínou zomreli v súvislosti s liečbou dvaja pacienti. Obe úmrtia výskumníci pripísali Keytrude, nie vakcíne.
 
 ## Čo zatiaľ nevieme
 
