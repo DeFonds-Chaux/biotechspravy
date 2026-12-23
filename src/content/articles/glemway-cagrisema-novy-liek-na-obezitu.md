@@ -5,7 +5,7 @@ description: "Novo Nordisk dostal v USA schválenie pre Glemway (CagriSema), tý
 date: 2026-12-17
 skratka:
   - "Čo sa stalo: FDA schválila týždennú injekciu Glemway, ktorá spája semaglutid s cagrilintidom."
-  - "Výsledok: ľudia schudli za 68 týždňov priemerne o 22,7 %, pri placebe o 2,3 %."
+  - "Výsledok: ľudia schudli za 68 týždňov priemerne o 20,4 %, pri placebe o 3,0 %. Firma uvádza 22,7 %, ale len pre prípad, že by všetci liek užívali podľa plánu."
   - "Pozor: že samotný Glemway znižuje riziko srdcovo-cievnych príhod, zatiaľ preukázané nie je."
   - "Európa: schválenie platí len pre USA."
 category: Obezita a cukrovka
@@ -21,7 +21,7 @@ Schválený je pre **dospelých** spolu s nižším príjmom kalórií a viac po
 
 ## Čo ukázali štúdie
 
-V hlavnej štúdii **REDEFINE 1** dostávalo 3 417 dospelých bez cukrovky 2. typu liek alebo placebo 68 týždňov. Pri najvyššej dávke (2,4 mg semaglutidu a 2,4 mg cagrilintidu):
+V hlavnej štúdii **REDEFINE 1** bolo 3 417 dospelých bez cukrovky 2. typu. Glemway (2,4 mg semaglutidu a 2,4 mg cagrilintidu) dostávalo 2 108 z nich, placebo 705 a zvyšok len jednu z oboch látok. Firma po 68 týždňoch uvádza:
 
 | | CagriSema | placebo |
 |---|---|---|
@@ -29,16 +29,21 @@ V hlavnej štúdii **REDEFINE 1** dostávalo 3 417 dospelých bez cukrovky 2. ty
 | Schudli aspoň 20 % hmotnosti | 60,2 % | 1,7 % |
 | Schudli aspoň 30 % hmotnosti | 23,1 % | 0,4 % |
 
+**V časopise je číslo nižšie.** New England Journal of Medicine uvádza ako hlavný výsledok úbytok **20,4 %** oproti 3,0 % pri placebe. Ráta sa v ňom so všetkými zaradenými ľuďmi vrátane tých, ktorí liečbu prerušili. Číslo 22,7 % platí pre prípad, že by všetci liek užívali podľa plánu.
+
 Firma uvádza aj lepšiu telesnú funkciu: ľudia na lieku si na škále kvality života súvisiacej s fyzickou funkciou polepšili o 26,9 bodu, na placebe o 14,1. Glemway je podľa Novo prvý liek na chudnutie, ktorý má zlepšenie fyzickej funkcie priamo v označení.
 
 V ďalšej štúdii, **REDEFINE 9**, dosiahli nižšie dávky podobný úbytok (20,7 % a 21,0 %) a placebo 2,0 %.
 
+## Riziká
+
+Tráviace ťažkosti, napríklad nevoľnosť, vracanie, hnačku alebo zápchu, malo v štúdii REDEFINE 1 **79,6 %** ľudí na lieku a **39,9 %** na placebe. Väčšinou boli mierne až stredne silné a prechodné.
+
 ## Čo zatiaľ nevieme
 
 - **Účinok na srdce.** Označenie lieku preberá údaje o srdcových prínosoch semaglutidu zo štúdie SELECT, ale firma píše, že účinnosť samotného Glemway na zníženie srdcovo-cievnych príhod nie je preukázaná.
-- **Porovnanie s inými liekmi.** Štúdie ukazujú čísla oproti placebu. Údaje z nich nemožno jednoducho porovnávať s číslami iných liekov z iných štúdií.
+- **Porovnanie s inými liekmi.** Čísla v tomto článku sú oproti placebu a nemožno ich jednoducho porovnávať s číslami iných liekov z iných štúdií.
 - **Cena a úhrada.** Novo cenu v oznámení neuvádza.
-- **Vedľajšie účinky.** Firma uvádza, že bezpečnostný profil zodpovedá triede GLP-1. Podrobnosti sú v odbornej informácii o lieku.
 - **Európa.** Schválenie sa týka USA.
 
 Predaj sa má začať **začiatkom januára 2027** cez lekárne, telemedicínske služby a platformu Novocare.

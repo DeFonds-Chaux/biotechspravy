@@ -5,7 +5,7 @@ description: "Americký úrad FDA schválil Lohypto (lorundrostat) od firmy Mine
 date: 2026-12-21
 skratka:
   - "Čo sa stalo: FDA schválila tabletu Lohypto pre dospelých, ktorým iné lieky na tlak nestačia. Schválená je na použitie spolu s nimi."
-  - "Výsledok: horný tlak klesol po 12 týždňoch o 11,6 mmHg viac než pri placebe."
+  - "Výsledok: horný tlak klesol po 6 týždňoch o 8,9 mmHg a po 12 týždňoch o 11,6 mmHg viac než pri placebe."
   - "Riziká: vysoký draslík, nízky sodík, zhoršená funkcia obličiek a nízky tlak."
   - "Európa: schválenie platí len pre USA."
 category: Srdce a cievy
@@ -32,7 +32,7 @@ Schválenie stojí na troch štúdiách: Launch-HTN, Advance-HTN a Explore-CKD. 
 | Pokles oproti začiatku | 16,8 mmHg | 19,0 mmHg |
 | Pokles po odpočítaní placeba | 8,9 mmHg | 11,6 mmHg |
 
-Férovejšie je číslo po odpočítaní placeba, lebo tlak klesá aj ľuďom, ktorí dostávajú len tabletu bez účinnej látky. Prvé zníženie sa podľa firmy objavilo už po 2 týždňoch a držalo sa až do 48. týždňa v predĺženej štúdii Transform-HTN.
+Hlavným cieľom štúdie bol výsledok po 6 týždňoch. Férovejšie je číslo po odpočítaní placeba, lebo tlak klesá aj ľuďom, ktorí dostávajú len tabletu bez účinnej látky. Prvé zníženie sa podľa firmy objavilo už po 2 týždňoch a držalo sa až do 48. týždňa v predĺženej štúdii Transform-HTN.
 
 **Advance-HTN** sledovala ľudí s neustále vysokým tlakom alebo s takzvanou rezistentnou hypertenziou, teda takou, ktorá odoláva viacerým liekom. Tlak sa podľa firmy znížil počas celých 24 hodín medzi dávkami.
 
@@ -52,13 +52,13 @@ Najčastejšie nežiaduce účinky (u viac než 5 % ľudí a častejšie než pr
 - Lohypto je ďalšia možnosť pre ľudí, ktorým bežná liečba nestačí. Nenahrádza ostatné lieky na tlak.
 - Firma tvrdí, že je to jediný schválený inhibítor aldosterónsyntázy pre ľudí s eGFR až od 30 a jediný, ktorý ukázal konzistentný prínos naprieč rasami. Ide o tvrdenie firmy. Štúdie lorundrostatu a baxdrostatu sa robili osobitne, a preto sa ich čísla nedajú priamo porovnávať.
 - **Cena** v oznámení nie je uvedená.
-- **Európa.** Schválenie sa týka USA. Na Slovensku a v Česku o dostupnosti lieku rozhoduje Európska agentúra pre lieky (EMA).
+- **Európa.** Schválenie sa týka USA. V EÚ nové lieky posudzuje Európska agentúra pre lieky (EMA) a povoľuje Európska komisia.
 
 ## Zdroje
 
 - Štúdia Launch-HTN: [JAMA](https://jamanetwork.com/journals/jama/fullarticle/2835763) (2025), [záznam v registri](https://clinicaltrials.gov/study/NCT06153693)
 - Štúdie Advance-HTN a Explore-CKD: záznamy v registri [NCT05769608](https://clinicaltrials.gov/study/NCT05769608) a [NCT06150924](https://clinicaltrials.gov/study/NCT06150924)
-- Mineralys Therapeutics: tlačová správa „FDA Approves Mineralys Therapeutics' Lohypto (lorundrostat)…", 21. 12. 2026, [GlobeNewswire a stránka pre investorov](https://ir.mineralystx.com/news-events/press-releases)
+- Mineralys Therapeutics: tlačová správa „FDA Approves Mineralys Therapeutics' Lohypto (lorundrostat)…", 21. 12. 2026, [stránka pre investorov](https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto)
 - Mineralys Therapeutics: [oznámenie o prijatí žiadosti a termíne rozhodnutia](https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for) (marec 2026)
 - FDA: [schvaľovací list pre Baxfendy (baxdrostat)](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219878Orig1s000ltr.pdf) (15. 5. 2026)
 - AstraZeneca: [Baxfendy schválený v USA](https://www.astrazeneca.com/media-centre/press-releases/2026/Baxdrostat-MNR-2026.html) (18. 5. 2026)

@@ -5,7 +5,7 @@ description: "Test Galleri od firmy GRAIL je prvý test na viacero druhov rakovi
 date: 2026-12-15
 skratka:
   - "Čo sa stalo: FDA schválila prvý krvný test, ktorý hľadá viac druhov rakoviny naraz. Je pre ľudí od 50 rokov bez podozrenia na rakovinu."
-  - "Výsledok: zdravého človeka označí za chorého málokedy (0,15 až 0,26 %), našiel však len asi tretinu rakovín."
+  - "Výsledok: zdravého človeka označí za chorého málokedy (0,15 až 0,26 %), našiel však len asi tretinu rakovín. Veľká britská štúdia nesplnila hlavný cieľ."
   - "Pozor: negatívny výsledok rakovinu nevylučuje. Test nenahrádza bežné preventívne prehliadky."
   - "Európa: v EÚ schválený nie je."
 category: Rakovina
@@ -32,7 +32,9 @@ FDA uvádza dve veľké štúdie:
 
 V štúdii PATHFINDER 2 sa asi **77 % pozitívnych výsledkov** potvrdilo ako rakovina. V analýze väčšej skupiny, ktorú zverejnil časopis Nature Medicine (32 007 ľudí), to bolo menej, približne **60 %**.
 
-Dá sa to čítať dvoma spôsobmi. Test málokedy označí zdravého človeka za chorého. Ak ale niekoho označí, v tej štúdii sa to väčšinou potvrdilo. Zároveň však **nenašiel väčšinu rakovín**, ktoré sa u účastníkov počas roka objavili: 35 % nájdených znamená, že asi 65 % ostalo bez signálu.
+**Hlavný cieľ britskej štúdie sa nepodarilo splniť.** NHS-Galleri mala ukázať, že vďaka testu bude menej rakovín zistených neskoro, v štádiu III a IV. Pri 12 vybraných druhoch rakoviny ich však bolo v skupine s testom 706 a bez neho 688, teda prakticky rovnako. Firma upozorňuje, že samotných rakovín v štádiu IV bolo o 14 % menej, to však bol len vedľajší cieľ.
+
+Presnosť testu sa dá čítať dvoma spôsobmi. Test málokedy označí zdravého človeka za chorého. Ak ale niekoho označí, v tej štúdii sa to väčšinou potvrdilo. Zároveň však **nenašiel väčšinu rakovín**, ktoré sa u účastníkov počas roka objavili: 35 % nájdených znamená, že asi 65 % ostalo bez signálu.
 
 Úspešnosť sa líšila podľa druhu rakoviny a štádia. Vo všeobecnosti bola vyššia pri pokročilejších štádiách. Podľa FDA sa test lepšie darilo pri rakovinách, na ktoré neexistuje odporúčaný skríning, než pri tých, ktoré sa už skríningom hľadajú. Ako príklady rakovín, ktoré sa často zistia neskoro a nemajú skríning, FDA uvádza rakovinu pankreasu, vaječníkov a pečene. Presné čísla podľa jednotlivých druhov rakoviny v tlačovej správe nie sú.
 
@@ -49,7 +51,7 @@ Test teda podľa FDA **nenahrádza** mamografiu, kolonoskopiu ani ďalšie bežn
 
 ## Čo zatiaľ nevieme
 
-- **Či test znižuje úmrtnosť na rakovinu.** Štúdie, ktoré FDA cituje, merali presnosť testu, nie to, či sa vďaka nemu ľudia dožívajú dlhšie. Toto je hlavná otázka pri každom skríningu.
+- **Či test znižuje úmrtnosť na rakovinu.** Že sa vďaka nemu ľudia dožívajú dlhšie, zatiaľ žiadna z týchto štúdií neukázala. Toto je hlavná otázka pri každom skríningu.
 - **Koľko rakovín bolo nájdených v ktorom štádiu** a koľko z nich by sa zistilo aj inak. Čísla podľa druhov rakoviny tlačová správa neuvádza.
 - **Kedy a či sa test dostane do Európy.** V EÚ zatiaľ schválený nie je, takže na Slovensku ani v Česku nie je dostupný.
 - **Či ho bude uhrádzať poisťovňa.** Cena 799 dolárov je suma, ktorú platí pacient sám.
@@ -58,6 +60,7 @@ Test teda podľa FDA **nenahrádza** mamografiu, kolonoskopiu ani ďalšie bežn
 
 - Štúdia PATHFINDER 2: [Nature Medicine](https://www.nature.com/articles/s41591-026-04618-w) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT05155605)
 - Štúdia NHS-Galleri: [Nature Medicine](https://www.nature.com/articles/s41591-026-04652-8) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT05611632)
+- GRAIL: [hlavný výsledok štúdie NHS-Galleri](https://grail.com/press-releases/grail-reports-full-results-from-nhs-galleri-trial-demonstrating-substantial-reduction-in-stage-iv-cancer-diagnoses-at-2026-asco-annual-meeting/) (30. 5. 2026) a [abstrakt z kongresu ASCO](https://ascopubs.org/doi/10.1200/JCO.2026.44.17_suppl.LBA100)
 - [FDA: First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older) (15. 12. 2026)
 - [MedTech Dive: Grail's multi-cancer blood test lands FDA approval](https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/) (cena 799 dolárov, oznámenie firmy)
 

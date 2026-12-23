@@ -5,13 +5,13 @@ description: "Americký úrad FDA schválil liek Kindosys pri deficite pyruvátd
 date: 2026-12-14
 skratka:
   - "Čo sa stalo: FDA schválila Kindosys, podľa firmy prvý liek na vzácnu poruchu PDCD, pri ktorej bunky nevyrábajú dosť energie."
-  - "Výsledok: riziko úmrtia bolo asi o 83 % nižšie než u porovnateľných neliečených pacientov. Presný účinok je však neistý."
+  - "Výsledok: riziko úmrtia bolo asi o 83 % nižšie než u porovnateľných neliečených pacientov. Štúdia s placebom však hlavný cieľ nesplnila."
   - "Riziká: infekcie dýchacích ciest, tras, hnačka a poškodenie nervov, ktoré po vysadení ustúpi."
   - "Dostupnosť: v USA od jari 2027."
 category: Vzácne choroby
 draft: false
 ---
-Firma Saol Therapeutics oznámila, že FDA schválila liek **Kindosys** (dichloroacetát sodný, perorálny roztok) na **primárny deficit pyruvátdehydrogenázového komplexu (PDCD)**, a to u detí aj dospelých. Podľa firmy je to prvá a jediná schválená liečba tejto choroby.
+Firma Saol Therapeutics oznámila, že FDA schválila liek **Kindosys** (dichlóracetát sodný, perorálny roztok) na **primárny deficit pyruvátdehydrogenázového komplexu (PDCD)**, a to u detí aj dospelých. Podľa firmy je to prvá a jediná schválená liečba tejto choroby.
 
 ## Čo je PDCD
 
@@ -19,7 +19,7 @@ Je to vzácna, život ohrozujúca genetická porucha mitochondrií, teda „elek
 
 ## Ako liek funguje
 
-Dichloroacetát blokuje enzým, ktorý pyruvátdehydrogenázový komplex „vypína". Zvyšková aktivita komplexu sa tak zvýši, bunky vyrobia viac energie a znižuje sa laktát. Liek sa užíva ústami alebo sondou každých 12 hodín. Dávka sa určuje podľa hmotnosti a podľa jednorazového genetického testu génu *GSTZ1*, ktorý ovplyvňuje, ako telo liek odbúrava.
+Dichlóracetát blokuje enzým, ktorý pyruvátdehydrogenázový komplex „vypína". Zvyšková aktivita komplexu sa tak zvýši, bunky vyrobia viac energie a znižuje sa laktát. Liek sa užíva ústami alebo sondou každých 12 hodín. Dávka sa určuje podľa hmotnosti a podľa jednorazového genetického testu génu *GSTZ1*, ktorý ovplyvňuje, ako telo liek odbúrava.
 
 ## Čo ukázali údaje
 
@@ -27,7 +27,7 @@ Schválenie sa opiera predovšetkým o **spoločnú analýzu prežívania** z tr
 
 Dve veci treba mať na pamäti. Interval je veľmi široký, takže skutočný účinok môže byť menší aj väčší. A neliečení pacienti neboli súčasťou jednej randomizovanej štúdie, išlo o zhodnú skupinu z iných údajov. Pri tak vzácnej chorobe to býva bežné, no je to slabší dôkaz než porovnanie v randomizovanej štúdii.
 
-Podporná randomizovaná štúdia s placebom a prekríženým dizajnom zahŕňala 34 detí vo veku od 6 mesiacov do 17 rokov.
+**Štúdia s placebom hlavný cieľ nesplnila.** Zahŕňala 34 detí vo veku od 6 mesiacov do 17 rokov, každé dostávalo štyri mesiace liek a štyri mesiace placebo. V pohybových schopnostiach, ktoré hodnotili rodičia a opatrovatelia, sa liek od placeba významne nelíšil. Znížil však hladinu laktátu v krvi. Schválenie preto stojí najmä na údajoch o prežívaní.
 
 ## Riziká
 

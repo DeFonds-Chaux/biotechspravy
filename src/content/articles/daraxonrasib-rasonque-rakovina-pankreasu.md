@@ -27,7 +27,7 @@ Daraxonrasib na to ide inak. Je to takzvané **molekulárne lepidlo**: spojí RA
 Schválenie sa opiera o fázu 3 **RASolute 302**, ktorú publikoval aj časopis *New England Journal of Medicine* a prezentovali ju na kongrese ASCO 2026.
 
 - **Dizajn:** otvorená (pacienti aj lekári vedeli, kto čo dostáva), náhodné rozdelenie 1:1, 500 pacientov v 6 krajinách.
-- **Pacienti:** metastatická rakovina pankreasu, ktorej sa po jednej predchádzajúcej liečbe darilo zle, v dobrom celkovom stave.
+- **Pacienti:** metastatická rakovina pankreasu, ktorá sa zhoršila po jednej predchádzajúcej liečbe. Pacienti boli v dobrom celkovom stave.
 - **Porovnanie:** 248 pacientov dostávalo daraxonrasib (300 mg denne), 252 chemoterapiu podľa výberu lekára.
 
 | Ukazovateľ (všetci pacienti) | Daraxonrasib | Chemoterapia | Pomer rizík |
@@ -119,7 +119,7 @@ Vznikajú aj ďalšie lieky proti RAS, takže pole sa rýchlo vyvíja.
 
 - Štúdia RASolute 302: [New England Journal of Medicine](https://www.nejm.org/doi/full/10.1056/NEJMoa2605555) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT06625320)
 - [FDA: FDA approves daraxonrasib for metastatic pancreatic adenocarcinoma](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma)
-- Revolution Medicines: Commercial availability of RASONQUE in Germany and Austria (tlačová správa, GlobeNewswire, 4. 12. 2026)
+- [Revolution Medicines: Rasonque dostupný v Nemecku a Rakúsku](https://www.globenewswire.com/news-release/2026/12/04/3415489/0/en/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-.html) (tlačová správa, 4. 12. 2026)
 - [OncLive: CHMP recommends approval of daraxonrasib](https://www.onclive.com/view/chmp-recommends-approval-of-daraxonrasib-for-previously-treated-metastatic-pancreatic-cancer)
 - [Pharmaceutical Technology: Revolution Medicines' Rasonque receives EC approval](https://www.pharmaceutical-technology.com/news/revolution-medicines-rasonque-ec-pancreatic-cancer/)
 - [ASCO Post: Daraxonrasib nearly doubles survival in previously treated metastatic pancreatic cancer](https://ascopost.com/articles/2026/06-june/daraxonrasib-nearly-doubles-survival-in-previously-treated-metastatic-pancreatic-cancer/)

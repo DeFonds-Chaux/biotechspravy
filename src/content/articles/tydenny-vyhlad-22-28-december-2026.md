@@ -37,7 +37,7 @@ Dátumy nižšie sú takzvané **PDUFA termíny**, teda cieľové dni, dokedy m�
 
 **Čo ukázala štúdia iMMagine-1.** Podľa najnovších údajov, ktoré priniesol OncLive z kongresu ASH, bolo liečených 117 pacientov, ktorí mali za sebou medzi 3 a 8 predchádzajúcimi liečbami (medián 3), a 87 % z nich malo ochorenie odolné voči trom hlavným skupinám liekov. Výsledky:
 - **96 %** pacientov odpovedalo na liečbu,
-- **76 %** malo úplnú alebo takmer úplnú odpoveď,
+- **76 %** malo úplnú odpoveď,
 - medián času bez zhoršenia choroby bol **26,5 mesiaca**,
 - **90 %** pacientov bolo po 18 mesiacoch nažive, po 24 mesiacoch 85 %.
 
@@ -49,7 +49,7 @@ Dátumy nižšie sú takzvané **PDUFA termíny**, teda cieľové dni, dokedy m�
 
 **O čo ide.** Meloxikam je bežný liek proti bolesti a zápalu zo skupiny NSAID. Viatris (VTRS) vyvinula novú formu s označením MR-107A-02, ktorá sa podľa firmy rýchlejšie rozpúšťa a vstrebáva, takže nástup účinku má byť rýchlejší než pri doteraz schválených tabletách. Žiadosť sa týka **stredne silnej až silnej akútnej bolesti**, najmä po operácii. Cieľový termín FDA je **27. decembra 2026**. Tento deň pripadá na nedeľu, rozhodnutie sa teda môže objaviť aj o niečo skôr.
 
-**Čo ukázali štúdie.** Fáza 3 mala dve štúdie. Jedna bola po operácii prietrže (579 pacientov), druhá po operácii vbočeného palca (410 pacientov). Liek sa porovnával s placebom a s opioidom tramadolom v dávke 50 mg. Hlavným cieľom bolo zníženie bolesti počas 48 hodín. Podľa firmy liek splnil v oboch štúdiách hlavné aj vedľajšie ciele a pacienti potrebovali menej opioidov. Konkrétne čísla firma v tlačovej správe neuviedla, preto sa ich dá posúdiť až z kompletných výsledkov.
+**Čo ukázali štúdie.** Fáza 3 mala dve štúdie. Jedna bola po operácii prietrže (579 pacientov), druhá po operácii vbočeného palca (410 pacientov). Liek sa porovnával s placebom a s opioidom tramadolom v dávke 50 mg. Hlavným cieľom bolo zníženie bolesti počas 48 hodín. Podľa firmy liek splnil v oboch štúdiách hlavné aj vedľajšie ciele a pacienti potrebovali menej opioidov. Po operácii palca sa bez opioidov zaobišlo 56,9 % pacientov, s placebom 33,1 %. Po operácii prietrže to bolo 72,6 % oproti 58,6 %.
 
 **Bezpečnosť.** Firma uvádza, že profil bezpečnosti zodpovedá dobre známemu profilu tejto skupiny liekov. NSAID majú známe riziká, najmä pre žalúdok a srdce a cievy, takže ide o liek na krátke obdobie.
 
@@ -74,4 +74,5 @@ Vo všetkých troch prípadoch ide o rozhodnutie FDA, teda amerického úradu. V
 - Mineralys Therapeutics: [prezentácia údajov Launch-HTN](https://ir.mineralystx.com/news-events/press-releases/detail/72/mineralys-therapeutics-announces-late-breaking-presentation)
 - Gilead: [oznámenie kúpy Arcellx a stav žiadosti o anito-cel](https://www.businesswire.com/news/home/20260223744889/en/Gilead-Sciences-to-Acquire-Arcellx-to-Maximize-Long-term-) (február 2026)
 - OncLive: [aktualizované údaje zo štúdie iMMagine-1](https://www.onclive.com/view/longer-immagine-1-follow-up-shows-deep-durable-responses-with-anito-cel-in-relapsed-refractory)
+- Viatris: [výsledky dvoch štúdií meloxikamu](https://newsroom.viatris.com/2025-05-08-Viatris-Announces-Positive-Top-Line-Results-from-Two-Pivotal-Phase-3-Studies-of-Novel-Fast-Acting-Meloxicam-MR-107A-02-for-the-Treatment-of-Moderate-to-Severe-Acute-Pain) (máj 2025)
 - Viatris: [prijatie žiadosti o rýchlo pôsobiaci meloxikam](https://newsroom.viatris.com/2026-05-18-U-S-FDA-Accepts-Viatris-New-Drug-Application-for-Fast-Acting-Meloxicam-for-the-Treatment-of-Moderate-to-Severe-Acute-Pain) (máj 2026)
