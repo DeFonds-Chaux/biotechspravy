@@ -1,12 +1,12 @@
 ---
 title: "Psilocybín na depresiu: firma Compass sľubuje dať liek veteránom zadarmo, ak ho FDA schváli"
 seoTitle: "Compass: psilocybín zadarmo pre veteránov"
-description: "Compass Pathways podala v USA žiadosť o schválenie psilocybínu COMP360 pri depresii, ktorá neodpovedá na liečbu. Čo sa stalo, čo je sľub pre veteránov a čo nevieme."
+description: "Compass Pathways podala v USA žiadosť o schválenie psilocybínu COMP360 pri depresii, ktorá neodpovedá na liečbu. Čo ukázali štúdie, čo je sľub pre veteránov a čo nevieme."
 date: 2026-12-17
 skratka:
   - "Čo sa stalo: Compass sľúbil americkým veteránom psilocybín COMP360 zadarmo, ak ho FDA schváli."
   - "Stav: žiadosť je podaná, liek zatiaľ schválený nie je a dátum rozhodnutia nie je známy."
-  - "Výsledok: podľa firmy splnili hlavný cieľ všetky tri štúdie s viac než 1 000 pacientmi. Podrobné čísla ani vedľajšie účinky v použitých zdrojoch nie sú."
+  - "Výsledok: v dvoch štúdiách fázy 3 zmiernil depresiu viac než porovnávacia skupina, rozdiel bol skôr mierny (3,6 a 3,8 bodu)."
   - "Európa: o schválení zatiaľ nie je nič oznámené."
 category: Mozog a psychika
 draft: false
@@ -17,9 +17,27 @@ Firma **Compass Pathways** oznámila, že ak FDA schváli jej liek **COMP360** n
 
 COMP360 je syntetický psilocybín, účinná látka „kúzelných húb". Compass dokončil **9. novembra 2026** podanie žiadosti o registráciu (NDA) na FDA pre depresiu rezistentnú na liečbu. Ak ju FDA schváli, bude to prvý liek z triedy klasických psychedelík, ktorý FDA povolila.
 
-Firma uvádza, že žiadosť sa opiera o dve fázy 3 a jednu štúdiu fázy 2b s viac než 1 000 pacientmi, ktoré podľa nej všetky splnili hlavný cieľ „vysoko štatisticky významne". Podrobné čísla (rozdiely v škále depresie, trvanie účinku, bezpečnosť) v použitých zdrojoch nie sú, takže ich tu neuvádzame.
+Firma uvádza, že žiadosť sa opiera o dve fázy 3 a jednu štúdiu fázy 2b s viac než 1 000 pacientmi, ktoré podľa nej všetky splnili hlavný cieľ „vysoko štatisticky významne".
 
 Liek má od FDA status prelomovej terapie a získal aj národný prioritný poukaz, ktorý stanovuje cieľ na posúdenie za 1 až 2 mesiace. Dátum rozhodnutia FDA nebol oznámený a cieľ nie je záruka. Compass počíta so začiatkom predaja v **prvej polovici roka 2027**, ak bude schválený.
+
+## Čo ukázali štúdie
+
+Obe štúdie fázy 3 merali príznaky depresie na stupnici **MADRS** od 0 do 60 bodov. Čím vyššie číslo, tým ťažšia depresia. Rozhodujúci bol stav po šiestich týždňoch.
+
+| | COMP005 | COMP006 |
+|---|---|---|
+| Počet pacientov | 258 | 581 |
+| Čo pacienti v štúdii dostali | jednu dávku 25 mg | dve dávky 25 mg s odstupom troch týždňov |
+| S čím sa porovnávalo | placebo | veľmi nízka dávka 1 mg |
+| Rozdiel po 6 týždňoch | o 3,6 bodu lepšie | o 3,8 bodu lepšie |
+| Zlepšenie aspoň o štvrtinu | 25 % pacientov | 39 % pacientov |
+
+V štúdii COMP006 mali pacienti na začiatku okolo 32 bodov. Po šiestich týždňoch im skóre kleslo v priemere o 7,6 bodu, pri dávke 1 mg o 3,7 bodu. Rozdiel je štatisticky významný, ale skôr mierny a **väčšine ľudí sa stav o štvrtinu nezlepšil**. Tým, ktorým liek pomohol, účinok podľa firmy v priemere vydržal aspoň 26 týždňov. Časť z nich medzitým dostala ďalšiu dávku.
+
+**Bezpečnosť.** Najčastejšie sa objavila bolesť hlavy, nevoľnosť, úzkosť a zrakové halucinácie. Väčšina ťažkostí prišla v deň podania a do dňa ustúpila. Vážne udalosti malo v COMP006 za 26 týždňov 5,7 % pacientov pri dávke 25 mg a 6,3 % pri 1 mg. V skupine s 25 mg firma uviedla jedno podozrenie na samovraždu, ktoré podľa skúšajúceho lekára s liečbou nesúviselo. Rozdiel v samovražedných myšlienkach medzi skupinami firma nezistila.
+
+**Na čo myslieť pri čítaní.** Výsledky zatiaľ zverejnila firma, v odbornom časopise nevyšli. Pacienti navyše po psilocybíne často spoznajú, či dostali účinnú dávku, a to môže ovplyvniť, ako svoj stav hodnotia. S inými liekmi na depresiu sa COMP360 v týchto štúdiách neporovnával.
 
 ## Čo je sľub pre veteránov
 
@@ -30,7 +48,7 @@ VA reagovalo opatrne: využitie psilocybínu mimo výskumu bude zvažovať **až
 ## Čo zatiaľ nevieme
 
 - **Či FDA liek schváli a kedy.**
-- **Aké presne sú výsledky štúdií** a aké vedľajšie účinky sa objavovali. Tieto údaje treba hľadať v publikovaných výsledkoch firmy a FDA.
+- **Ako výsledky posúdia nezávislí odborníci a FDA.** Zatiaľ sú známe len údaje od firmy.
 - **Právny stav látky.** COMP360 obsahuje látky zaradené v USA do prísnej kategórie (Schedule I), takže pred predajom ju musí preradiť americký úrad DEA aj jednotlivé štáty.
 - **Dostupnosť mimo USA.** O schválení v Európe zatiaľ nie je nič oznámené.
 
@@ -39,8 +57,10 @@ Firma uvádza, že v USA žije okolo 4 miliónov ľudí s depresiou rezistentnou
 ## Zdroje
 
 - Štúdie fázy 3 COMP005 a COMP006: záznamy v registri [NCT05624268](https://clinicaltrials.gov/study/NCT05624268) a [NCT05711940](https://clinicaltrials.gov/study/NCT05711940)
+- Compass Pathways: [výsledky štúdií COMP005 a COMP006](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx) (17. 2. 2026) a [výsledky COMP006 po 26 týždňoch](https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000047/a8-kdated7july2026ex991.htm) (7. 7. 2026)
+- [Yahoo Finance: rozbor bezpečnosti COMP006](https://finance.yahoo.com/healthcare/articles/compass-pathways-eyes-2027-launch-070209860.html) (júl 2026)
 - [Compass Pathways: COMP360 NDA completed (tlačová správa, 9. 11. 2026)](https://biospace.com/press-releases/compass-pathways-completes-comp360-psilocybin-new-drug-application-to-u-s-fda-for-treatment-resistant-depression)
 - [Psychiatric Times: Compass plans to donate COMP360 to VA](https://www.psychiatrictimes.com/view/compass-plans-to-donate-comp360-psilocybin-to-va-for-veterans-with-trd-pending-fda-approval)
 - [Military Times: Company pledges to donate psilocybin depression drug to VA](https://www.militarytimes.com/veterans/2026/12/18/company-pledges-to-donate-psilocybin-depression-drug-to-va-pending-fda-approval/)
 
-*Článok nie je lekárskym poradenstvom. S depresiou sa obráťte na svojho lekára.*
+*Článok nie je lekárskym poradenstvom. S depresiou sa obráťte na svojho lekára. Ak máte myšlienky na samovraždu alebo ste v ohrození, volajte 112.*
