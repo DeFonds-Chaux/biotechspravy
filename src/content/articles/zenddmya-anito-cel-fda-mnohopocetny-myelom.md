@@ -72,8 +72,8 @@ Liek má v USA najprísnejší typ upozornenia, takzvané upozornenie v rámček
 
 - Zápalová reakcia je teda bežná, ale väčšinou zvládnuteľná. Zvyčajne trvala dva dni. V zriedkavých prípadoch môže byť **smrteľná**.
 - Dvaja pacienti s prehnanou reakciou imunity zomreli, jeden na krvácanie a druhý na hubovú infekciu.
-- Po tomto type liečby sa môže objaviť aj **iný nádor krvi**. Pacientov preto treba sledovať celý život.
-- Po infúzii je najmenej 7 dní potrebná denná kontrola a aspoň 2 týždne sa neodporúča šoférovať.
+- Po tomto type liečby sa môže objaviť aj **iný nádor krvi**. Výrobca preto počíta s celoživotným sledovaním pacientov.
+- Výrobca pri lieku uvádza dennú kontrolu najmenej 7 dní po infúzii a obmedzenie šoférovania aspoň na 2 týždne.
 
 **Čo tvrdí firma a čo je v upozorneniach.** Gilead vyzdvihuje, že medzi viac než 400 liečenými pacientmi sa neobjavil parkinsonizmus, obrna hlavových nervov ani Guillainov-Barrého syndróm. Riaditeľ firmy hovorí o žiadnej oneskorenej neurotoxicite. V bezpečnostných informáciách sa však uvádza, že **5 % pacientov (6 zo 124)** malo neskôr miernejšie ťažkosti s pamäťou, pozornosťou alebo myslením. Začali sa v mediáne po 70 dňoch.
 

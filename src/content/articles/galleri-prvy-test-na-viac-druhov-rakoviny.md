@@ -40,12 +40,12 @@ Dá sa to čítať dvoma spôsobmi. Test málokedy označí zdravého človeka z
 
 Riaditeľka centra FDA pre zdravotnícke pomôcky Michelle Tarver označila schválenie za "prelomový moment pre skríning rakoviny". FDA zároveň upozorňuje na obmedzenia:
 
-- **Negatívny výsledok rakovinu nevylučuje.** Ľudia majú aj naďalej chodiť na odporúčané preventívne vyšetrenia.
+- **Negatívny výsledok rakovinu nevylučuje.** Podľa FDA test nenahrádza odporúčané preventívne vyšetrenia.
 - **Falošne pozitívny výsledok** môže viesť k stresu a nepríjemným vyšetreniam, ktoré nakoniec rakovinu nenájdu.
 - **Falošne negatívny výsledok** môže človeka uspokojiť a oddialiť diagnózu.
-- Výsledok má vždy posúdiť lekár v súvislosti s celkovým stavom pacienta.
+- **Pozitívny výsledok nie je diagnóza.** Podľa FDA ju musia potvrdiť ďalšie vyšetrenia.
 
-Test teda **nenahrádza** mamografiu, kolonoskopiu ani ďalšie bežné skríningy. Je to doplnok, ktorý môže niekedy zachytiť to, čo bežné vyšetrenia nehľadajú.
+Test teda podľa FDA **nenahrádza** mamografiu, kolonoskopiu ani ďalšie bežné skríningy. Je to doplnok, ktorý môže niekedy zachytiť to, čo bežné vyšetrenia nehľadajú.
 
 ## Čo zatiaľ nevieme
 

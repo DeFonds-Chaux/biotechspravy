@@ -82,8 +82,6 @@ Liek má iný profil vedľajších účinkov než chemoterapia. Celkovo bolo men
 
 Najčastejšie účinky pri daraxonrasibe: **vyrážka** (85 %, u 14 % závažná), **hnačka** (58 %), **zápal ústnej sliznice** (53 %, u 12 % závažný), nevoľnosť (46 %) a vracanie (37 %). Spomedzi vzácnejších, ale vážnych rizík označenie lieku varuje pred **zápalom pľúc (pneumonitída)**: v štúdii nastalo jedno úmrtie súvisiace s liečbou, ďalej pred perforáciou tráviaceho traktu, a liek môže poškodiť plod.
 
-Lekári odporúčajú **preventívne opatrenia ešte pred prvou dávkou**: steroidný krém na tvár a hrudník, hydratačné krémy, ochranu pred slnkom a v niektorých prípadoch antibiotiká. Zápal v ústach sa lieči výplachmi. Úlohou lekára je tieto problémy včas zachytiť a upraviť dávku.
-
 ## Od schválenia v USA po Nemecko a Rakúsko
 
 | Dátum | Udalosť |

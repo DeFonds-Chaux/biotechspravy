@@ -4,14 +4,14 @@ seoTitle: "Lohypto: FDA schválila nový liek na vysoký tlak"
 description: "Americký úrad FDA schválil Lohypto (lorundrostat) od firmy Mineralys. Ako funguje, o koľko znižuje tlak v štúdiách, aké sú riziká a prečo nejde o prvý liek svojho druhu."
 date: 2026-12-21
 skratka:
-  - "Čo sa stalo: FDA schválila tabletu Lohypto pre dospelých, ktorým iné lieky na tlak nestačia. Užíva sa spolu s nimi."
+  - "Čo sa stalo: FDA schválila tabletu Lohypto pre dospelých, ktorým iné lieky na tlak nestačia. Schválená je na použitie spolu s nimi."
   - "Výsledok: horný tlak klesol po 12 týždňoch o 11,6 mmHg viac než pri placebe."
   - "Riziká: vysoký draslík, nízky sodík, zhoršená funkcia obličiek a nízky tlak."
   - "Európa: schválenie platí len pre USA."
 category: Srdce a cievy
 draft: false
 ---
-Americký úrad FDA schválil **Lohypto (lorundrostat)** od firmy Mineralys Therapeutics. Je to tableta pre dospelých, ktorých vysoký tlak sa nedarí dostatočne znížiť inými liekmi. Berie sa spolu s nimi, nie namiesto nich. Firma schválenie oznámila **21. decembra 2026**, teda o deň skôr, než bol cieľový termín FDA (22. decembra). Predaj v USA sa má začať **začiatkom januára 2027**.
+Americký úrad FDA schválil **Lohypto (lorundrostat)** od firmy Mineralys Therapeutics. Je to tableta pre dospelých, ktorých vysoký tlak sa nedarí dostatočne znížiť inými liekmi. Schválená je na použitie spolu s nimi, nie namiesto nich. Firma schválenie oznámila **21. decembra 2026**, teda o deň skôr, než bol cieľový termín FDA (22. decembra). Predaj v USA sa má začať **začiatkom januára 2027**.
 
 Termín sme spomínali v [týždennom výhľade na 22. až 28. decembra](/clanky/tydenny-vyhlad-22-28-december-2026/). Rozhodnutie prišlo ešte pred ním.
 
@@ -25,7 +25,7 @@ Nie je to prvý liek tejto skupiny. FDA už v máji 2026 schválila **Baxfendy (
 
 Schválenie stojí na troch štúdiách: Launch-HTN, Advance-HTN a Explore-CKD. Firma uvádza, že v piatich štúdiách s liekom bolo približne 1 500 ľudí.
 
-**Launch-HTN** je hlavná štúdia pre dávku 50 mg. Systolický (horný) tlak klesol:
+**Launch-HTN** je hlavná štúdia. Čísla v tabuľke sú od pacientov, ktorí v nej dostávali 50 mg. Systolický (horný) tlak klesol:
 
 | | po 6 týždňoch | po 12 týždňoch |
 |---|---|---|
@@ -40,17 +40,9 @@ Férovejšie je číslo po odpočítaní placeba, lebo tlak klesá aj ľuďom, k
 
 V týždennom výhľade sme uvádzali predbežné výsledky Launch-HTN (9,1 a 11,7 mmHg po odpočítaní placeba). Čísla v oznámení o schválení sú mierne iné (8,9 a 11,6 mmHg), preto v tomto článku používame tie.
 
-## Dávkovanie
-
-- Obvyklá dávka je **50 mg jedenkrát denne**, s jedlom aj bez neho.
-- Ľuďom s vyšším rizikom vysokého draslíka alebo nízkeho sodíka sa má začínať dávkou **25 mg**, ktorú možno po 4 týždňoch zvýšiť na 50 mg.
-- Pri chronickom ochorení obličiek s eGFR od 30 do 60 je odporúčaná dávka 25 mg. Ak je eGFR od 45 do 60, dá sa po 4 týždňoch zvýšiť na 50 mg.
-- Pri ťažkej poruche pečene je najvyššia dávka 25 mg. Pri ťažkej poruche pečene spolu s eGFR pod 60 sa liek neodporúča.
-- U ľudí s eGFR pod 30 nie je bezpečnosť a účinnosť preukázaná.
-
 ## Riziká
 
-Označenie lieku obsahuje dve hlavné upozornenia: **vysoký draslík v krvi (hyperkaliémia)** a **nízky sodík v krvi (hyponatriémia)**. Pred začiatkom liečby aj počas nej sa majú kontrolovať hladiny oboch látok v krvi, častejšie u ľudí nad 65 rokov, s cukrovkou, s oslabenými obličkami alebo pri liekoch, ktoré draslík zvyšujú.
+Označenie lieku obsahuje dve hlavné upozornenia: **vysoký draslík v krvi (hyperkaliémia)** a **nízky sodík v krvi (hyponatriémia)**. Za rizikovejších výrobca označuje ľudí nad 65 rokov, s cukrovkou, s oslabenými obličkami alebo s liekmi, ktoré draslík zvyšujú.
 
 Najčastejšie nežiaduce účinky (u viac než 5 % ľudí a častejšie než pri placebe) boli zhoršená funkcia obličiek, nízky sodík, vysoký draslík a nízky tlak. Liek môže zvyšovať aj hladinu niektorých iných liekov, napríklad digoxínu. Firma inak uvádza, že bol vo všetkých piatich štúdiách vo všeobecnosti dobre znášaný.
 
