@@ -40,7 +40,7 @@ FDA rozhodla podľa štúdie **iMMagine-1** vo fáze 2. Výsledky 117 pacientov,
 | Bez zhoršenia choroby po 18 mesiacoch | 69 % |
 | Nažive po 18 mesiacoch | 90 % |
 
-FDA vo svojom hodnotení uvádza 113 pacientov a mierne nižšie čísla: na liečbu odpovedalo **95 %** a úplnú odpoveď malo **61 %**.
+FDA pri tej istej štúdii uvádza 113 pacientov. Na liečbu odpovedalo **95 %**, úplnú odpoveď však malo len **61 %**. Rozdiel zrejme súvisí s kratším sledovaním pacientov v údajoch, ktoré FDA hodnotila.
 
 Prvá odpoveď sa zvyčajne objavila približne po mesiaci. Percentá po 18 mesiacoch sú odhady zo štúdie.
 
