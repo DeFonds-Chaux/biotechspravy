@@ -2,12 +2,49 @@
 import Base from '../layouts/Base.astro';
 import { u } from '../lib/url';
 ---
-<Base title="O projekte" description="Prečo vznikli Biotech správy a čo na nich nájdete.">
+<Base title="O projekte" description="Čo sú Biotech správy, na čom staviame a z akých zdrojov o nových liekoch a klinických štúdiách vychádzame.">
   <h1>O projekte</h1>
   <img src={u('/logo.png')} alt="Biotech správy" width="110" />
-  <p>Táto stránka vznikla z jednoduchého dôvodu: chceme všeobecne ľuďom prinášať novinky o medicínskych pokrokoch. Nové lieky, schválenia a výsledky štúdií sa dejú každý týždeň, no v slovenčine a češtine sa k nim bežný človek dostáva ťažko, a ak, tak často cez titulky, ktoré viac strašia než vysvetľujú.</p>
-  <p>Chceme to robiť inak. Píšeme zrozumiteľne a bez konšpirácií. Pri každom článku uvádzame, čo sa stalo, ako liek alebo metóda funguje, čo zatiaľ nevieme a odkiaľ informácie pochádzajú. Najviac sa venujeme onkológii, ale píšeme o všetkom, čo je v medicíne nové a zaujímavé.</p>
-  <p>Pre tých, ktorých zaujímajú aj termíny a firmy, pridáme aj stránky s kalendárom rozhodnutí FDA. Je to bonus pre čitateľov, ktorých to zaujme viac. Hlavným cieľom ostáva informovať všetkých.</p>
+  <p>Biotech správy sú slovenský web o biotechnológiách, modernej medicíne a vývoji nových liekov.</p>
+  <p>Naším cieľom je prinášať overené informácie zo sveta medicíny spôsobom, ktorý je zrozumiteľný aj pre čitateľov bez odborného vzdelania. Sledujeme medicínske inovácie, výsledky klinických štúdií, vývoj nových liečiv a rozhodnutia regulačných úradov.</p>
+
+  <h2>Na čom staviame</h2>
+  <p>Naše články vychádzajú z klinických štúdií, dostupných vedeckých poznatkov a oficiálnych zdrojov. Pri každom článku uvádzame odkazy na zdroje, aby si čitatelia mohli informácie sami overiť.</p>
+
+  <h2>Čoho sa držíme</h2>
+  <ul>
+    <li><strong>Čísla namiesto dojmov.</strong> Píšeme, koľkým ľuďom liek v štúdii pomohol a s čím sa porovnával.</li>
+    <li><strong>Aj to, čo nevyšlo.</strong> Uvádzame riziká, slabé miesta štúdie a to, čo sa zatiaľ nevie.</li>
+    <li><strong>Skúmaný neznamená schválený.</strong> Vždy napíšeme, v akom štádiu liek je a kde schválenie platí.</li>
+    <li><strong>Nič neodporúčame.</strong> Dávky a postupy spomíname len ako údaj zo štúdie, nie ako radu.</li>
+    <li><strong>Chyby opravujeme.</strong> Ak nejakú nájdete, napíšte nám na <a href="mailto:redakcia@biotechspravy.sk">redakcia@biotechspravy.sk</a>.</li>
+  </ul>
+
+  <h2>Hlavné témy</h2>
+  <ul>
+    <li>Nové lieky a medicínske inovácie</li>
+    <li>Klinické štúdie a ich výsledky</li>
+    <li>Onkológia a imunoterapia</li>
+    <li>Rozhodnutia FDA a EMA</li>
+    <li>Biotechnologické spoločnosti</li>
+    <li><a href={u('/kalendar-pdufa/')}>Kalendár PDUFA</a> a očakávané rozhodnutia</li>
+  </ul>
+
+  <h2>Zdroje informácií</h2>
+  <p>Pri tvorbe obsahu vychádzame najmä z:</p>
+  <ul>
+    <li>vedeckých publikácií a odborných časopisov</li>
+    <li>registrov klinických štúdií</li>
+    <li>amerického úradu FDA</li>
+    <li>Európskej agentúry pre lieky (EMA)</li>
+    <li>oficiálnych oznámení farmaceutických a biotechnologických spoločností</li>
+    <li>odborných médií</li>
+  </ul>
+  <p>Tvrdenia firiem označujeme ako tvrdenia firiem a odlišujeme ich od výsledkov štúdií a rozhodnutí úradov.</p>
+
+  <h2>Naše poslanie</h2>
+  <p>Chceme vytvoriť miesto, kde sú odborné medicínske poznatky vysvetlené zrozumiteľne. Nestačí nám napísať, že vznikol nový liek. Vysvetľujeme aj to, ako funguje, čo ukázali klinické štúdie a aký význam môže mať pre pacientov. Odborné pojmy nájdete v <a href={u('/slovnik/')}>slovníku</a>.</p>
+
   <h2>Upozornenie</h2>
-  <p>Obsah slúži len na informačné účely. Nie je to lekárske ani investičné poradenstvo. O liečbe rozhoduje lekár a investičné rozhodnutia robíte na vlastnú zodpovednosť.</p>
+  <p>Obsah má výhradne informačný a vzdelávací charakter a nepredstavuje lekárske ani investičné poradenstvo. Zdravotné otázky konzultujte so svojím lekárom.</p>
 </Base>
