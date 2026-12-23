@@ -29,7 +29,7 @@ Dátumy nižšie sú takzvané **PDUFA termíny**, teda cieľové dni, dokedy m�
 
 ## 23. decembra: anito-cel (Gilead a Kite, pôvodne Arcellx) pri mnohopočetnom myelóme
 
-**Aktualizácia 22. decembra:** FDA liečbu zrýchlene schválila deň pred termínom pod názvom Zenddmya. Podrobnosti, výsledky a riziká sú v samostatnom článku: [FDA schválila Zenddmya: jednorazovú bunkovú liečbu mnohopočetného myelómu](/clanky/zenddmya-anito-cel-fda-mnohopocetny-myelom/). Text nižšie je pôvodný výhľad z 20. decembra. Novšie údaje o bezpečnosti sú v článku.
+**Aktualizácia 22. decembra:** FDA liečbu zrýchlene schválila ešte pred termínom pod názvom Zenddmya. Podrobnosti, výsledky a riziká sú v samostatnom článku: [FDA schválila Zenddmya: jednorazovú bunkovú liečbu mnohopočetného myelómu](/clanky/zenddmya-anito-cel-fda-mnohopocetny-myelom/). Text nižšie je pôvodný výhľad z 20. decembra. Novšie údaje o bezpečnosti sú v článku.
 
 **O čo ide.** Anito-cel je CAR-T liečba, teda bunková terapia, pri ktorej sa pacientovi odoberú vlastné imunitné T-bunky, v laboratóriu sa upravia, aby rozpoznávali bielkovinu BCMA na nádorových bunkách mnohopočetného myelómu (rakovina krvi), a vrátia sa späť. Žiadosť sa týka dospelých, ktorí už prešli niekoľkými liečbami a choroba sa vrátila. Podľa firmy ide o liečbu štvrtej línie. Cieľový termín FDA je **23. decembra 2026**.
 
@@ -67,6 +67,9 @@ Vo všetkých troch prípadoch ide o rozhodnutie FDA, teda amerického úradu. V
 
 ## Zdroje
 
+- Štúdia Launch-HTN: [JAMA](https://jamanetwork.com/journals/jama/fullarticle/2835763) (2025)
+- Štúdia iMMagine-1: [New England Journal of Medicine](https://www.nejm.org/doi/full/10.1056/NEJMoa2610130) (2026)
+- Štúdie meloxikamu: záznamy v registri [NCT06215820](https://clinicaltrials.gov/study/NCT06215820) a [NCT06215859](https://clinicaltrials.gov/study/NCT06215859)
 - Mineralys Therapeutics: [oznámenie o prijatí žiadosti a výsledky Explore-OSA](https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for) (marec 2026)
 - Mineralys Therapeutics: [prezentácia údajov Launch-HTN](https://ir.mineralystx.com/news-events/press-releases/detail/72/mineralys-therapeutics-announces-late-breaking-presentation)
 - Gilead: [oznámenie kúpy Arcellx a stav žiadosti o anito-cel](https://www.businesswire.com/news/home/20260223744889/en/Gilead-Sciences-to-Acquire-Arcellx-to-Maximize-Long-term-) (február 2026)

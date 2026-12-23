@@ -40,6 +40,8 @@ FDA rozhodla podľa štúdie **iMMagine-1** vo fáze 2. Výsledky 117 pacientov,
 | Bez zhoršenia choroby po 18 mesiacoch | 69 % |
 | Nažive po 18 mesiacoch | 90 % |
 
+FDA vo svojom hodnotení uvádza 113 pacientov a mierne nižšie čísla: na liečbu odpovedalo **95 %** a úplnú odpoveď malo **61 %**.
+
 Prvá odpoveď sa zvyčajne objavila približne po mesiaci. Percentá po 18 mesiacoch sú odhady zo štúdie.
 
 **Štúdia nemala porovnávaciu skupinu.** Všetci pacienti dostali Zenddmya, takže z nej nevidno, o koľko lepšie sa im darilo než pri inej liečbe. Úplná odpoveď navyše neznamená vyliečenie, choroba sa môže vrátiť.
@@ -86,6 +88,9 @@ Liek má v USA najprísnejší typ upozornenia, takzvané upozornenie v rámček
 
 ## Zdroje
 
+- Štúdia iMMagine-1: [New England Journal of Medicine](https://www.nejm.org/doi/full/10.1056/NEJMoa2610130) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT05396885)
+- Štúdia iMMagine-3: [záznam v registri](https://clinicaltrials.gov/study/NCT06413498)
+- FDA: [zrýchlené schválenie anito-celu](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma) (december 2026)
 - Gilead a Kite: tlačová správa „FDA Approves ZENDDMYA…“ vrátane bezpečnostných informácií, 22. 12. 2026, [Business Wire](https://www.businesswire.com/news/home/20261221184212/en/)
 - Gilead: [výsledky štúdie iMMagine-1](https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures) (12. 12. 2026)
 - Arcellx a Kite: [opis štúdie iMMagine-3](https://www.biospace.com/arcellx-and-kite-continue-momentum-with-advances-in-anito-cel-multiple-myeloma-program)

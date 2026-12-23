@@ -30,7 +30,7 @@ FDA uvádza dve veľké štúdie:
 | Negatívny výsledok u ľudí bez rakoviny | 99,85 % | 99,74 % |
 | Falošne pozitívne výsledky | 0,15 % | 0,26 % |
 
-V štúdii PATHFINDER 2 sa asi **77 % pozitívnych výsledkov** potvrdilo ako rakovina.
+V štúdii PATHFINDER 2 sa asi **77 % pozitívnych výsledkov** potvrdilo ako rakovina. V analýze väčšej skupiny, ktorú zverejnil časopis Nature Medicine (32 007 ľudí), to bolo menej, približne **60 %**.
 
 Dá sa to čítať dvoma spôsobmi. Test málokedy označí zdravého človeka za chorého. Ak ale niekoho označí, v tej štúdii sa to väčšinou potvrdilo. Zároveň však **nenašiel väčšinu rakovín**, ktoré sa u účastníkov počas roka objavili: 35 % nájdených znamená, že asi 65 % ostalo bez signálu.
 
@@ -56,6 +56,8 @@ Test teda podľa FDA **nenahrádza** mamografiu, kolonoskopiu ani ďalšie bežn
 
 ## Zdroje
 
+- Štúdia PATHFINDER 2: [Nature Medicine](https://www.nature.com/articles/s41591-026-04618-w) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT05155605)
+- Štúdia NHS-Galleri: [Nature Medicine](https://www.nature.com/articles/s41591-026-04652-8) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT05611632)
 - [FDA: First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older) (15. 12. 2026)
 - [MedTech Dive: Grail's multi-cancer blood test lands FDA approval](https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/) (cena 799 dolárov, oznámenie firmy)
 

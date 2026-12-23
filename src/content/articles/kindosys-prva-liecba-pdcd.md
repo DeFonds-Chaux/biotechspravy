@@ -47,6 +47,7 @@ Liek má štatút lieku na vzácne choroby, urýchleného posudzovania a priorit
 
 ## Zdroje
 
+- Štúdia fázy 3: [JCI Insight](https://insight.jci.org/articles/view/200149) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT02616484)
 - [Saol Therapeutics: FDA approval of Kindosys (tlačová správa, 14. 12. 2026)](https://www.prnewswire.com/news-releases/saol-therapeutics-announces-fda-approval-of-kindosys-sodium-dichloroacetate-oral-solution-the-first-and-only-fda-approved-treatment-for-primary-pyruvate-dehydrogenase-complex-deficiency-pdcd-302966603.html)
 
 *Článok nie je lekárskym poradenstvom.*

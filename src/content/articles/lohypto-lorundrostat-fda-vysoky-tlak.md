@@ -56,6 +56,8 @@ Najčastejšie nežiaduce účinky (u viac než 5 % ľudí a častejšie než pr
 
 ## Zdroje
 
+- Štúdia Launch-HTN: [JAMA](https://jamanetwork.com/journals/jama/fullarticle/2835763) (2025), [záznam v registri](https://clinicaltrials.gov/study/NCT06153693)
+- Štúdie Advance-HTN a Explore-CKD: záznamy v registri [NCT05769608](https://clinicaltrials.gov/study/NCT05769608) a [NCT06150924](https://clinicaltrials.gov/study/NCT06150924)
 - Mineralys Therapeutics: tlačová správa „FDA Approves Mineralys Therapeutics' Lohypto (lorundrostat)…", 21. 12. 2026, [GlobeNewswire a stránka pre investorov](https://ir.mineralystx.com/news-events/press-releases)
 - Mineralys Therapeutics: [oznámenie o prijatí žiadosti a termíne rozhodnutia](https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for) (marec 2026)
 - FDA: [schvaľovací list pre Baxfendy (baxdrostat)](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219878Orig1s000ltr.pdf) (15. 5. 2026)

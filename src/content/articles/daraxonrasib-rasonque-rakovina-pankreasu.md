@@ -117,6 +117,7 @@ Vznikajú aj ďalšie lieky proti RAS, takže pole sa rýchlo vyvíja.
 
 ## Zdroje
 
+- Štúdia RASolute 302: [New England Journal of Medicine](https://www.nejm.org/doi/full/10.1056/NEJMoa2605555) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT06625320)
 - [FDA: FDA approves daraxonrasib for metastatic pancreatic adenocarcinoma](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma)
 - Revolution Medicines: Commercial availability of RASONQUE in Germany and Austria (tlačová správa, GlobeNewswire, 4. 12. 2026)
 - [OncLive: CHMP recommends approval of daraxonrasib](https://www.onclive.com/view/chmp-recommends-approval-of-daraxonrasib-for-previously-treated-metastatic-pancreatic-cancer)

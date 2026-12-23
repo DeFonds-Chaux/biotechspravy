@@ -38,6 +38,7 @@ Firma uvádza, že v USA žije okolo 4 miliónov ľudí s depresiou rezistentnou
 
 ## Zdroje
 
+- Štúdie fázy 3 COMP005 a COMP006: záznamy v registri [NCT05624268](https://clinicaltrials.gov/study/NCT05624268) a [NCT05711940](https://clinicaltrials.gov/study/NCT05711940)
 - [Compass Pathways: COMP360 NDA completed (tlačová správa, 9. 11. 2026)](https://biospace.com/press-releases/compass-pathways-completes-comp360-psilocybin-new-drug-application-to-u-s-fda-for-treatment-resistant-depression)
 - [Psychiatric Times: Compass plans to donate COMP360 to VA](https://www.psychiatrictimes.com/view/compass-plans-to-donate-comp360-psilocybin-to-va-for-veterans-with-trd-pending-fda-approval)
 - [Military Times: Company pledges to donate psilocybin depression drug to VA](https://www.militarytimes.com/veterans/2026/12/18/company-pledges-to-donate-psilocybin-depression-drug-to-va-pending-fda-approval/)

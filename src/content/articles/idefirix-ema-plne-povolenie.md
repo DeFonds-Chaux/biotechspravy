@@ -51,6 +51,8 @@ Práva na liek v transplantačnej oblasti pre Európu, Veľkú Britániu, Švaj�
 
 ## Zdroje
 
+- Európska štúdia PAES: [záznam v registri](https://clinicaltrials.gov/study/NCT05369975)
+- Americká štúdia ConfIdeS: [záznam v registri](https://clinicaltrials.gov/study/NCT04935177)
 - [Hansa Biopharma: Successful EMA validation of application for full marketing authorization of Idefirix in Europe (tlačová správa)](https://www.prnewswire.com/news-releases/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe-302972106.html)
 - [Hansa Biopharma: zamietavý list FDA pre imlifidázu (tlačová správa)](https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/) (18. 12. 2026)
 - [Fierce Pharma: podrobnosti o rozhodnutí FDA](https://www.fiercepharma.com/pharma/hansas-us-kidney-transplant-drug-approval-knocked-back-fda-over-cdmo-issues) (21. 12. 2026)

@@ -45,6 +45,7 @@ Predaj sa má začať **začiatkom januára 2027** cez lekárne, telemedicínske
 
 ## Zdroje
 
+- Štúdia REDEFINE 1: [New England Journal of Medicine](https://www.nejm.org/doi/full/10.1056/NEJMoa2502081) (2025), [záznam v registri](https://clinicaltrials.gov/study/NCT05567796)
 - [Novo Nordisk: FDA approves Novo's Glemway (CagriSema)](https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html)
 
 *Článok nie je lekárskym poradenstvom. O liečbe obezity sa poraďte so svojím lekárom.*
