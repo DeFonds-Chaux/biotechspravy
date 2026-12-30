@@ -78,7 +78,7 @@ Liek má v USA najprísnejší typ upozornenia, takzvané upozornenie v rámček
 
 ## Kde je liek dnes
 
-Americký úrad FDA schválil **Zenddmya (anitocabtagene autoleucel, skrátene anito-cel)** od firiem Gilead a Kite. Je to bunková liečba mnohopočetného myelómu, teda rakoviny krvi, ktorá vzniká v kostnej dreni. Podáva sa jednou infúziou. Firma schválenie oznámila **22. decembra 2026**, deň pred cieľovým termínom FDA.
+Americký úrad FDA schválil **Zenddmya (anitocabtagene autoleucel, skrátene anito-cel)** od firiem Gilead a Kite. Je to bunková liečba mnohopočetného myelómu, teda rakoviny krvi, ktorá vzniká v kostnej dreni. Podáva sa jednou infúziou. FDA rozhodla **21. decembra 2026**, dva dni pred cieľovým termínom, a firma to oznámila o deň neskôr.
 
 Určená je dospelým, ktorým sa choroba vrátila alebo na liečbu nereaguje a ktorí už majú za sebou **aspoň tri liečby** vrátane troch hlavných skupín liekov na myelóm. Ide o **zrýchlené schválenie**, takže prínos treba ešte potvrdiť v ďalšej štúdii.
 

@@ -12,6 +12,7 @@ const articles = defineCollection({
     seoTitle: z.string().optional(),
     skratka: z.array(z.string()).max(4).default([]), // body „V skratke“ v tvare „Popis: text“
     category: z.enum(KATEGORIE),
+    suvisiace: z.array(z.string()).default([]), // id článkov, ktoré majú ísť v „Ďalšie čítanie“ ako prvé
     draft: z.boolean().default(false),
   }),
 });

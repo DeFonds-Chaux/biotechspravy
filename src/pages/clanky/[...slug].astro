@@ -46,7 +46,7 @@ const jsonld = {
     <Skratka items={d.skratka} />
     <Content />
     {SHOW_SUBSCRIBE && <div class="subscribe-wrap"><Subscribe /></div>}
-    <Related currentId={post.id} category={d.category} />
+    <Related currentId={post.id} category={d.category} prve={d.suvisiace} />
   </article>
   <Pojmy />
   <Threads />

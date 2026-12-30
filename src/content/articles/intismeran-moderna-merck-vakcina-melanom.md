@@ -38,7 +38,7 @@ Podáva sa injekciou raz za tri týždne, najviac deväťkrát. **Keytruda** (pe
 
 Povedané jednoducho: zo sto pacientov ich po dvoch rokoch zostalo bez návratu choroby **o 12 viac**.
 
-Firmy uvádzajú, že riziko návratu choroby alebo úmrtia kleslo o **42 %**. Je to tá istá informácia vyjadrená ako pomer medzi skupinami.
+Firmy uvádzajú aj číslo **42 %**. To je iný údaj a z tabuľky sa nedá vypočítať. Hovorí, že počas celého sledovania (medián 24,6 mesiaca) bolo riziko návratu choroby alebo úmrtia s vakcínou v priemere o 42 % nižšie než bez nej. Odborne sa to volá pomer rizík, tu mal hodnotu 0,58.
 
 Prínos sa neukázal hneď. Počas prvých šiestich mesiacov boli obe skupiny na tom rovnako a rozdiel sa objavil až potom.
 

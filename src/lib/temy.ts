@@ -7,6 +7,7 @@ export const TEMY = [
   { name: 'Mozog a psychika', slug: 'mozog-a-psychika', keywords: 'psychiatria neurológia', intro: 'Ako sa skúma a lieči depresia, epilepsia, Alzheimerova choroba, bolesť a ďalšie ochorenia mozgu a nervov.' },
   { name: 'Imunita a infekcie', slug: 'imunita-a-infekcie', keywords: 'transplantácie vakcíny', intro: 'Lieky a vakcíny proti infekciám, liečba porúch imunity a transplantácie.' },
   { name: 'Vzácne choroby', slug: 'vzacne-choroby', keywords: 'zriedkavé genetické', intro: 'Prvé a nové liečby zriedkavých a dedičných ochorení.' },
+  { name: 'Špeciály', slug: 'specialy', keywords: 'rekapitulácia prehľad rok', intro: 'Rekapitulácie, prehľady a dlhšie články o tom, ako funguje medicínsky výskum.' },
   { name: 'Ostatné', slug: 'ostatne', keywords: '', intro: 'Ďalšie témy z medicíny a biotechnológií.' },
 ];
 export const KATEGORIE = [...TEMY.map((t) => t.name), VYHLAD] as [string, ...string[]];

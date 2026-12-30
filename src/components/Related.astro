@@ -1,16 +1,15 @@
 ---
 import { getCollection } from 'astro:content';
 import { u, fmt } from '../lib/url';
-const { currentId, category } = Astro.props;
+const { currentId, category, prve = [] } = Astro.props;
 const all = (await getCollection('articles', (p) => !p.data.draft && p.id !== currentId))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const same = all.filter((p) => p.data.category === category);
-const rest = all.filter((p) => p.data.category !== category);
-const items = [...same, ...rest].slice(0, 3);
+const items = [...new Set([...all.filter((p) => prve.includes(p.id)), ...same, ...all])].slice(0, 3);
 ---
 {items.length > 0 && (
   <section class="related" aria-labelledby="related-h">
-    <h2 id="related-h">Súvisiace články</h2>
+    <h2 id="related-h">Ďalšie čítanie</h2>
     <ul>
       {items.map((p) => (
         <li>

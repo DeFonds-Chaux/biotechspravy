@@ -31,7 +31,7 @@ content:
         label: Téma
         type: select
         options:
-          values: ["Rakovina", "Srdce a cievy", "Obezita a cukrovka", "Mozog a psychika", "Imunita a infekcie", "Vzácne choroby", "Ostatné", "Týždenný výhľad"]
+          values: ["Rakovina", "Srdce a cievy", "Obezita a cukrovka", "Mozog a psychika", "Imunita a infekcie", "Vzácne choroby", "Špeciály", "Ostatné", "Týždenný výhľad"]
       - name: skratka
         label: V skratke (najviac 4 body, tvar „Výsledok: text“)
         type: string

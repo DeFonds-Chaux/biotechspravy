@@ -47,7 +47,7 @@ Najčastejšie nežiaduce účinky (u viac než 5 % ľudí a častejšie než pr
 
 ## Kde je liek dnes
 
-Americký úrad FDA schválil **Lohypto (lorundrostat)** od firmy Mineralys Therapeutics. Je to tableta pre dospelých, ktorých vysoký tlak sa nedarí dostatočne znížiť inými liekmi. Schválená je na použitie spolu s nimi, nie namiesto nich. Firma schválenie oznámila **21. decembra 2026**, teda o deň skôr, než bol cieľový termín FDA (22. decembra). Predaj v USA sa má začať **začiatkom januára 2027**.
+Americký úrad FDA schválil **Lohypto (lorundrostat)** od firmy Mineralys Therapeutics. Je to tableta pre dospelých, ktorých vysoký tlak sa nedarí dostatočne znížiť inými liekmi. Schválená je na použitie spolu s nimi, nie namiesto nich. FDA rozhodla **18. decembra 2026**, štyri dni pred cieľovým termínom, a firma to oznámila 21. decembra. Predaj v USA sa má začať **začiatkom januára 2027**.
 
 ## Čo si z toho odniesť
 
@@ -61,6 +61,7 @@ Americký úrad FDA schválil **Lohypto (lorundrostat)** od firmy Mineralys Ther
 
 - Štúdia Launch-HTN: [JAMA](https://jamanetwork.com/journals/jama/fullarticle/2835763) (2025), [záznam v registri](https://clinicaltrials.gov/study/NCT06153693)
 - Štúdie Advance-HTN a Explore-CKD: záznamy v registri [NCT05769608](https://clinicaltrials.gov/study/NCT05769608) a [NCT06150924](https://clinicaltrials.gov/study/NCT06150924)
+- FDA: [zoznam nových liekov schválených v roku 2026](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026)
 - Mineralys Therapeutics: tlačová správa „FDA Approves Mineralys Therapeutics' Lohypto (lorundrostat)…", 21. 12. 2026, [stránka pre investorov](https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto)
 - Mineralys Therapeutics: [oznámenie o prijatí žiadosti a termíne rozhodnutia](https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for) (marec 2026)
 - FDA: [schvaľovací list pre Baxfendy (baxdrostat)](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219878Orig1s000ltr.pdf) (15. 5. 2026)

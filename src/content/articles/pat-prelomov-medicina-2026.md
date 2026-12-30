@@ -8,7 +8,8 @@ skratka:
   - "Schválené v USA: liek na rakovinu pankreasu (aj v EÚ), liek na hepatitídu B a génová terapia sluchu."
   - "Na rozhodnutie čakajú: úprava DNA pri dedičných opuchoch (10. marca 2027) a vakcína proti melanómu (28. júna 2027)."
   - "Pozor: každý z nich je len pre presne určenú skupinu ľudí a pri všetkých ešte chýbajú dlhodobé údaje."
-category: Ostatné
+category: Špeciály
+suvisiace: [daraxonrasib-rasonque-rakovina-pankreasu, intismeran-moderna-merck-vakcina-melanom]
 draft: false
 ---
 Rok 2026 priniesol medicíne niekoľko výsledkov, ktoré by ešte pred desiatimi rokmi zneli nepravdepodobne. Tabletka pri rakovine pankreasu takmer zdvojnásobila prežívanie oproti chemoterapii. Vakcína vyrobená pre jediného pacienta obstála vo veľkej štúdii. A deti, ktoré sa narodili hluché, začali počuť.
@@ -91,7 +92,9 @@ V štúdii **INTerpath-001** bolo 1 137 pacientov. Všetci dostávali Keytrudu, 
 | Bez návratu choroby | 82,2 % | 70,0 % |
 | Bez vzdialených metastáz | 88,5 % | 80,2 % |
 
-Zo sto pacientov tak po dvoch rokoch ostalo bez návratu choroby o dvanásť viac. Firmy uvádzajú aj číslo **42 %**, o toľko kleslo riziko návratu choroby alebo úmrtia. Obe čísla opisujú to isté, len inak: prvé hovorí o ľuďoch, druhé o pomere medzi skupinami.
+Zo sto pacientov tak po dvoch rokoch ostalo bez návratu choroby o dvanásť viac.
+
+Firmy uvádzajú aj číslo **42 %**. To je iný údaj a z tabuľky sa nedá vypočítať. Hovorí, že počas celého sledovania (medián 24,6 mesiaca) bolo riziko návratu choroby alebo úmrtia s vakcínou v priemere o 42 % nižšie než bez nej.
 
 ### Riziká
 
@@ -144,7 +147,7 @@ Osemdesiat ľudí je málo na to, aby sa ukázali zriedkavé riziká. Nevie sa a
 
 FDA má rozhodnúť do **10. marca 2027**. Ak liek schváli, bude podľa firmy prvou liečbou na svete, ktorá pomocou CRISPR upravuje DNA priamo v tele.
 
-## 4. Hepatitída B: každý piaty mohol liečbu ukončiť
+## 4. Hepatitída B: približne každý piaty dosiahol funkčné vyliečenie
 
 **Liek:** bepirovirsen (Hibsago)
 
@@ -164,7 +167,7 @@ Neznamená, že vírus z tela úplne zmizol. Znamená, že najmenej **24 týžd�
 
 ### Čo ukázali štúdie
 
-Pacienti v štúdiách dostávali bepirovirsen 24 týždňov popri svojich bežných liekoch. Komu to výsledky dovolili, ten neskôr vysadil všetko.
+Pacienti v štúdiách dostávali bepirovirsen 24 týždňov popri svojich bežných liekoch. Potom ešte najmenej 24 týždňov pokračovali v bežných liekoch. Podmienky na ich vysadenie splnilo podľa FDA **24 %** pacientov s bepirovirsenom a nikto s placebom. Funkčné vyliečenie, teda stav 24 týždňov po vysadení všetkého, dosiahlo o niečo menej ľudí:
 
 | Funkčné vyliečenie | Bepirovirsen | Placebo |
 |---|---|---|
