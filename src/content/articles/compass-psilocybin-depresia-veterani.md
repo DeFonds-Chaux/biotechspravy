@@ -59,6 +59,7 @@ Firma uvádza, že v USA žije okolo 4 miliónov ľudí s depresiou rezistentnou
 
 ## Zdroje
 
+- Compass Pathways: [FDA prijala žiadosť o COMP360](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx) (23. 12. 2026)
 - Psychedelic Alpha: [FDA prijala žiadosť o COMP360](https://psychedelicalpha.com/news/breaking-fda-accepts-compass-psilocybin-nda-says-it-plans-to-act-early/) (23. 12. 2026)
 - Štúdie fázy 3 COMP005 a COMP006: záznamy v registri [NCT05624268](https://clinicaltrials.gov/study/NCT05624268) a [NCT05711940](https://clinicaltrials.gov/study/NCT05711940)
 - Compass Pathways: [výsledky štúdií COMP005 a COMP006](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx) (17. 2. 2026) a [výsledky COMP006 po 26 týždňoch](https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000047/a8-kdated7july2026ex991.htm) (7. 7. 2026)

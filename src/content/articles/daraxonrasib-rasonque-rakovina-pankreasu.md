@@ -58,7 +58,7 @@ Pomer rizík 0,40 znamená, že riziko úmrtia bolo na lieku asi o 60 % nižšie
 <rect x="10" y="214" width="108" height="26" rx="4" style="fill:var(--muted)"/>
 <text x="126" y="233" style="fill:var(--text);font-weight:700">3,6 mes.</text>
 </svg>
-<figcaption class="note">Medián v mesiacoch, všetci pacienti v štúdii RASolute 302. Zdroj údajov: FDA.</figcaption>
+<figcaption class="note">Medián v mesiacoch, všetci pacienti v štúdii RASolute 302, údaje do februára 2026. V novšej analýze bolo celkové prežívanie 12,4 oproti 6,7 mesiaca. Zdroj údajov: FDA, novšia analýza EMA.</figcaption>
 </figure>
 
 ## Ako výsledky čítať opatrne

@@ -37,7 +37,7 @@ V štúdii PATHFINDER 2 sa asi **77 % pozitívnych výsledkov** potvrdilo ako ra
 
 Presnosť testu sa dá čítať dvoma spôsobmi. Test málokedy označí zdravého človeka za chorého. Ak ale niekoho označí, v tej štúdii sa to väčšinou potvrdilo. Zároveň však **nenašiel väčšinu rakovín**, ktoré sa u účastníkov počas roka objavili: 35 % nájdených znamená, že asi 65 % ostalo bez signálu.
 
-Úspešnosť sa líšila podľa druhu rakoviny a štádia. Vo všeobecnosti bola vyššia pri pokročilejších štádiách. Podľa FDA sa test lepšie darilo pri rakovinách, na ktoré neexistuje odporúčaný skríning, než pri tých, ktoré sa už skríningom hľadajú. Ako príklady rakovín, ktoré sa často zistia neskoro a nemajú skríning, FDA uvádza rakovinu pankreasu, vaječníkov a pečene. Presné čísla podľa jednotlivých druhov rakoviny v tlačovej správe nie sú.
+Úspešnosť sa líšila podľa druhu rakoviny a štádia. Vo všeobecnosti bola vyššia pri pokročilejších štádiách. Podľa FDA sa testu lepšie darilo pri rakovinách, na ktoré neexistuje odporúčaný skríning, než pri tých, ktoré sa už skríningom hľadajú. Ako príklady rakovín, ktoré sa často zistia neskoro a nemajú skríning, FDA uvádza rakovinu pankreasu, vaječníkov a pečene. Presné čísla podľa jednotlivých druhov rakoviny v tlačovej správe nie sú.
 
 ## Čo to znamená pre pacienta
 

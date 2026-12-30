@@ -31,7 +31,7 @@ Liek bol podľa firmy dobre znášaný a bezpečnostný profil zodpovedá skorš
 
 ## Čo sa deje teraz v EÚ
 
-Švédska firma Hansa Biopharma oznámila, že Európska agentúra pre lieky (EMA) **overila žiadosť** o zmenu podmieneného povolenia lieku **Idefirix** (imlifidáza) na plné povolenie. Posudzovanie výborom CHMP sa má začať **28. decembra 2026**.
+Švédska firma Hansa Biopharma oznámila, že Európska agentúra pre lieky (EMA) **overila žiadosť** o zmenu podmieneného povolenia lieku **Idefirix** (imlifidáza) na plné povolenie. Začiatok posudzovania vo výbore CHMP bol podľa firmy naplánovaný na **28. decembra 2026**.
 
 Dôležité je, čo to neznamená: validácia žiadosti je len formálne potvrdenie, že dokumentácia je úplná a môže sa začať posudzovanie. Ide o začiatok procesu, nie o rozhodnutie.
 

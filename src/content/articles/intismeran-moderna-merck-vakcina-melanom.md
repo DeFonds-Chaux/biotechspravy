@@ -75,7 +75,7 @@ FDA žiadosť posúdi prednostne a rozhodnúť má **do 28. júna 2027**. Ak ju 
 
 ## Zdroje
 
-- Štúdia INTerpath-001: [záznam v registri](https://clinicaltrials.gov/study/NCT05933577)
+- Štúdia INTerpath-001: [New England Journal of Medicine](https://www.nejm.org/doi/full/10.1056/NEJMoa2609762) (2026), [záznam v registri](https://clinicaltrials.gov/study/NCT05933577)
 - Štúdia KEYNOTE-942: [The Lancet, abstrakt](https://pubmed.ncbi.nlm.nih.gov/38246194/) (2024), [trojročné výsledky](https://ascopubs.org/doi/10.1200/OA-25-00008) (2026)
 - Merck a Moderna: [FDA prijala žiadosť na prednostné posúdenie](https://www.biospace.com/press-releases/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma) (22. 12. 2026)
 - Merck: [výsledky štúdie INTerpath-001 z kongresu ESMO](https://www.merck.com/news/merck-and-moderna-will-present-results-from-landmark-phase-3-interpath-001-trial-for-intismeran-autogene-plus-keytruda-pembrolizumab-at-esmo-2026-presidential-symposium/) (október 2026)

@@ -47,7 +47,7 @@ Zenddmya s bežnou liečbou porovnáva väčšia štúdia fázy 3 **iMMagine-3**
 
 ## Ako je na tom oproti Carvykti
 
-Carvykti od firiem Johnson & Johnson a Legend Biotech je v USA od roku 2022 a pôjde o hlavného konkurenta.
+Carvykti od firiem Johnson & Johnson a Legend Biotech je v USA od roku 2022 a pôjde o hlavného konkurenta. **Čísla v tabuľke sú z rôznych štúdií s inými pacientmi, preto sa nedajú priamo porovnávať.**
 
 | | Zenddmya | Carvykti |
 |---|---|---|
@@ -55,7 +55,7 @@ Carvykti od firiem Johnson & Johnson a Legend Biotech je v USA od roku 2022 a p�
 | Parkinsonizmus a Guillainov-Barrého syndróm | v štúdiách nehlásené | vyskytli sa, je na ne upozornenie |
 | Cenníková cena v USA | 618 000 dolárov | 571 970 dolárov |
 
-Zenddmya teda môže byť v niečom bezpečnejšia, Carvykti mala zatiaľ dlhší účinok. Je to však len orientačné porovnanie. Čísla sú z dvoch rôznych štúdií s inými pacientmi a pri Zenddmya sa ešte môžu zmeniť, keď budú pacienti sledovaní dlhšie. Priamo proti sebe sa tieto liečby v uvedených štúdiách neskúšali.
+Z týchto čísel sa nedá spoľahlivo povedať, ktorá liečba je bezpečnejšia ani ktorá účinkuje dlhšie. Priamo proti sebe sa v uvedených štúdiách neskúšali a údaje o Zenddmya sa ešte môžu zmeniť, keď budú pacienti sledovaní dlhšie.
 
 ## Riziká
 

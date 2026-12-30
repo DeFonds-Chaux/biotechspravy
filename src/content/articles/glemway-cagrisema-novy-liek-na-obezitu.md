@@ -16,21 +16,22 @@ Hlad a sýtosť neriadi jeden hormón, ale viacero. Injekcia **Glemway** preto s
 
 ## Ako funguje
 
-Obe látky pôsobia na rôzne dráhy, ktoré riadia chuť do jedla a pocit sýtosti. Semaglutid napodobňuje hormón GLP-1. Cagrilintid napodobňuje amylín, hormón, ktorý sa uvoľňuje po jedle a tiež spomaľuje chuť do jedla. Liek sa podáva raz týždenne injekciou pod kožu.
+Obe látky pôsobia na rôzne dráhy, ktoré riadia chuť do jedla a pocit sýtosti. Semaglutid napodobňuje hormón GLP-1. Cagrilintid napodobňuje amylín, hormón, ktorý sa uvoľňuje po jedle a tiež tlmí chuť do jedla. Liek sa podáva raz týždenne injekciou pod kožu.
 
-Schválený je pre **dospelých** spolu s nižším príjmom kalórií a viac pohybom, a to v dvoch skupinách: u ľudí s obezitou a u ľudí s nadváhou, ktorí majú aspoň jedno ochorenie súvisiace s hmotnosťou.
+Schválený je pre **dospelých** spolu s nižším príjmom kalórií a väčším množstvom pohybu, a to v dvoch skupinách: u ľudí s obezitou a u ľudí s nadváhou, ktorí majú aspoň jedno ochorenie súvisiace s hmotnosťou.
 
 ## Čo ukázali štúdie
 
-V hlavnej štúdii **REDEFINE 1** bolo 3 417 dospelých bez cukrovky 2. typu. Glemway (2,4 mg semaglutidu a 2,4 mg cagrilintidu) dostávalo 2 108 z nich, placebo 705 a zvyšok len jednu z oboch látok. Firma po 68 týždňoch uvádza:
+V hlavnej štúdii **REDEFINE 1** bolo 3 417 dospelých bez cukrovky 2. typu. Glemway (2,4 mg semaglutidu a 2,4 mg cagrilintidu) dostávalo 2 108 z nich, placebo 705 a zvyšok len jednu z oboch látok. Výsledky po 68 týždňoch:
 
-| | CagriSema | placebo |
+| | Glemway | Placebo |
 |---|---|---|
-| Priemerný úbytok hmotnosti | 22,7 % | 2,3 % |
-| Schudli aspoň 20 % hmotnosti | 60,2 % | 1,7 % |
-| Schudli aspoň 30 % hmotnosti | 23,1 % | 0,4 % |
+| **Hlavný výsledok: priemerný úbytok hmotnosti** | **20,4 %** | **3,0 %** |
+| Úbytok, ak by všetci liek užívali podľa plánu | 22,7 % | 2,3 % |
+| Schudli aspoň 20 % hmotnosti, ak by všetci liek užívali podľa plánu | 60,2 % | 1,7 % |
+| Schudli aspoň 30 % hmotnosti, ak by všetci liek užívali podľa plánu | 23,1 % | 0,4 % |
 
-**V časopise je číslo nižšie.** New England Journal of Medicine uvádza ako hlavný výsledok úbytok **20,4 %** oproti 3,0 % pri placebe. Ráta sa v ňom so všetkými zaradenými ľuďmi vrátane tých, ktorí liečbu prerušili. Číslo 22,7 % platí pre prípad, že by všetci liek užívali podľa plánu.
+**Prečo sú tam dve čísla?** Hlavný výsledok 20,4 % uvádza New England Journal of Medicine. Ráta sa v ňom so všetkými zaradenými ľuďmi vrátane tých, ktorí liečbu prerušili. Firma vo svojich správach vyzdvihuje 22,7 %. To je odhad pre prípad, že by všetci liek užívali podľa plánu.
 
 Firma uvádza aj lepšiu telesnú funkciu: ľudia na lieku si na škále kvality života súvisiacej s fyzickou funkciou polepšili o 26,9 bodu, na placebe o 14,1. Glemway je podľa Novo prvý liek na chudnutie, ktorý má zlepšenie fyzickej funkcie priamo v označení.
 

@@ -219,7 +219,7 @@ V štúdii **CHORD** sa výsledky hodnotili u 20 detí a dospievajúcich vo veku
 | Po 24 týždňoch to potvrdilo aj meranie reakcie sluchového nervu | 70 % (14 z 20) |
 | Po 48 týždňoch mali normálny sluch, počuli aj šepot | 5 z 12, ktorých sledovali tak dlho |
 
-Hranica 70 decibelov ešte neznamená normálny sluch. Je to úroveň, pri ktorej už zvyčajne netreba kochleárny implantát. U všetkých, ktorým liečba pomohla, účinok po 48 týždňoch trval.
+Hranica 70 decibelov ešte neznamená normálny sluch. Je to úroveň, pri ktorej už zvyčajne netreba kochleárny implantát. Po 48 týždňoch vyšetrili 12 detí. Deväť z nich počulo lepšie už po 24 týždňoch a všetkým deviatim účinok vydržal. Pri ostatných sa to zatiaľ nevie.
 
 ### Riziká
 
@@ -229,7 +229,7 @@ Najčastejšie sa objavil zápal stredného ucha, vracanie, nevoľnosť, závrat
 
 Dvadsať detí je veľmi málo a štúdia nemala porovnávaciu skupinu. Schválenie je preto **zrýchlené** a firma musí prínos ďalej potvrdzovať. Nevie sa, či sluch vydrží desaťročia.
 
-Liečba tiež nie je pre každú hluchotu. Týka sa iba poruchy génu OTOF, s ktorou sa v USA narodí asi 50 detí ročne. FDA ju schválila **23. apríla 2026** a firma ju tam poskytuje zadarmo. V Európe má zatiaľ len štatút lieku na vzácnu chorobu, nie povolenie. Podobný postup by sa však mohol dať použiť aj pri iných génoch, ktoré spôsobujú hluchotu.
+Liečba tiež nie je pre každú hluchotu. Týka sa iba poruchy génu OTOF, s ktorou sa v USA narodí asi 50 detí ročne. FDA ju schválila **23. apríla 2026** a firma ju tam poskytuje zadarmo. V Európe o povolenie žiada, EMA prijala žiadosť na zrýchlené posúdenie v máji 2026. Prijatie žiadosti ešte neznamená schválenie. Podobný postup by sa však mohol dať použiť aj pri iných génoch, ktoré spôsobujú hluchotu.
 
 ## Čo má týchto päť vecí spoločné
 
@@ -271,7 +271,7 @@ Termíny FDA nájdete aj v našom [kalendári PDUFA](/kalendar-pdufa/).
 
 **Otarmeni**
 - Štúdia CHORD: [záznam v registri](https://clinicaltrials.gov/study/NCT05788536)
-- Regeneron: [schválenie a výsledky štúdie](https://investor.regeneron.com/news-releases/news-release-details/otarmenitm-lunsotogene-parvec-cwha-approved-fda-first-and-only) (apríl 2026)
-- FDA: [prvá génová terapia dedičnej straty sluchu](https://www.fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher)
+- Regeneron: [schválenie a výsledky štúdie](https://investor.regeneron.com/news-releases/news-release-details/otarmenitm-lunsotogene-parvec-cwha-approved-fda-first-and-only) (apríl 2026), [prijatie žiadosti v EMA](https://investor.regeneron.com/news-releases/news-release-details/otarmenitm-lunsotogene-parvec-receives-ema-filing-acceptance) (máj 2026)
+- FDA: [informácie o lieku s výsledkami po 48 týždňoch](https://www.fda.gov/media/192098/download), [prvá génová terapia dedičnej straty sluchu](https://www.fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher)
 
 *Článok nie je lekárskym ani investičným poradenstvom. O liečbe sa poraďte so svojím lekárom.*
