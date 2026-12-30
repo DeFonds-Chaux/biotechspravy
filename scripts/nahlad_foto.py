@@ -9,7 +9,7 @@ data = json.load(open('src/data/fotky.json'))
 for slug in (sys.argv[1:] or data):
     d = data[slug]
     im = ImageOps.fit(Image.open(f"public/foto/{d['src']}.jpg").convert('RGB'), (1200, 630), Image.LANCZOS, centering=(.5, d.get('stred', .5)))
-    font = ImageFont.truetype(F, 21)
+    font = ImageFont.truetype(F, 18)
     t = 'Foto: ' + d['kredit']
     w = font.getlength(t)
     vrstva = Image.new('RGBA', im.size, (0, 0, 0, 0))
