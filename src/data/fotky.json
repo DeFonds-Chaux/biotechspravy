@@ -2,7 +2,8 @@
  "pat-prelomov-medicina-2026": {
   "src": "hepatitida",
   "alt": "Častice vírusu hepatitídy B (oranžové) pod elektrónovým mikroskopom",
-  "popis": "Častice vírusu hepatitídy B (oranžové) pod elektrónovým mikroskopom. Farby sú doplnené. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:Hepatitis_B_Virus_(52444068124).jpg\">NIAID a CDC</a>, voľné dielo"
+  "popis": "Častice vírusu hepatitídy B (oranžové) pod elektrónovým mikroskopom. Farby sú doplnené. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:Hepatitis_B_Virus_(52444068124).jpg\">NIAID a CDC</a>, voľné dielo",
+  "lenKarta": true
  },
  "intismeran-moderna-merck-vakcina-melanom": {
   "src": "tbunky",

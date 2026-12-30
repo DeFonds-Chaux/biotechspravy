@@ -9,6 +9,10 @@ skratka:
   - "Na rozhodnutie čakajú: úprava DNA pri dedičných opuchoch (10. marca 2027) a vakcína proti melanómu (28. júna 2027)."
   - "Pozor: každý z nich je len pre presne určenú skupinu ľudí a pri všetkých ešte chýbajú dlhodobé údaje."
 category: Špeciály
+karta:
+  stitok: "Prehľad roka"
+  titulok: "Päť medicínskych prelomov roka 2026"
+  text: "Ako môže odstránený nádor pomôcť pri výrobe vakcíny? A čo sa musí zmeniť vo vnútornom uchu, aby dieťa začulo šepot?"
 suvisiace: [daraxonrasib-rasonque-rakovina-pankreasu, intismeran-moderna-merck-vakcina-melanom]
 draft: false
 ---
@@ -148,6 +152,8 @@ Osemdesiat ľudí je málo na to, aby sa ukázali zriedkavé riziká. Nevie sa a
 FDA má rozhodnúť do **10. marca 2027**. Ak liek schváli, bude podľa firmy prvou liečbou na svete, ktorá pomocou CRISPR upravuje DNA priamo v tele.
 
 ## 4. Hepatitída B: približne každý piaty dosiahol funkčné vyliečenie
+
+<figure><img src="/foto/hepatitida.jpg" alt="Častice vírusu hepatitídy B (oranžové) pod elektrónovým mikroskopom" loading="lazy" /><figcaption>Častice vírusu hepatitídy B (oranžové) pod elektrónovým mikroskopom. Farby sú doplnené. Zdroj: <a href="https://commons.wikimedia.org/wiki/File:Hepatitis_B_Virus_(52444068124).jpg">NIAID a CDC</a>, voľné dielo</figcaption></figure>
 
 **Liek:** bepirovirsen (Hibsago)
 

@@ -42,7 +42,7 @@ const jsonld = {
   <article>
     <span class="meta"><a href={u(temaUrl(d.category))}>{d.category}</a> · {fmt(d.date)}{d.updated && <> · Aktualizované {fmt(d.updated)}</>} · Redakcia Biotech správy</span>
     <h1>{d.title}</h1>
-    {f && <figure><img src={u(`/foto/${f.src}.jpg`)} alt={f.alt} /><figcaption set:html={f.popis} /></figure>}
+    {f && !f.lenKarta && <figure><img src={u(`/foto/${f.src}.jpg`)} alt={f.alt} /><figcaption set:html={f.popis} /></figure>}
     <Skratka items={d.skratka} />
     <Content />
     {SHOW_SUBSCRIBE && <div class="subscribe-wrap"><Subscribe /></div>}

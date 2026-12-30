@@ -3,10 +3,12 @@ import fotky from '../data/fotky.json';
 import { u, fmt } from '../lib/url';
 const { p, hlavna = false } = Astro.props;
 const f = fotky[p.id];
+const k = hlavna ? p.data.karta : undefined; // hlavná karta: titulok a text sú nad fotkou
 ---
 <a class:list={['fcard', { lead: hlavna }]} href={u(`/clanky/${p.id}/`)}>
-  {f && <img src={u(`/foto/${f.src}.jpg`)} alt="" loading={hlavna ? 'eager' : 'lazy'} />}
-  <span class="fbody"><span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
-  <h3>{p.data.title}</h3>
-  {(hlavna || !f) && <p>{p.data.description}</p>}</span>
+  {f && !hlavna && <img src={u(`/foto/${f.src}.jpg`)} alt="" loading="lazy" />}
+  <span class="fbody"><span class="meta">{k?.stitok ?? p.data.category} · {fmt(p.data.date)}</span>
+  <h3>{k?.titulok ?? p.data.title}</h3>
+  {(hlavna || !f) && <p>{k?.text ?? p.data.description}</p>}</span>
+  {f && hlavna && <img src={u(`/foto/${f.src}.jpg`)} alt="" loading="eager" />}
 </a>
