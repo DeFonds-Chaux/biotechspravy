@@ -11,7 +11,7 @@ skratka:
 category: Ostatné
 draft: false
 ---
-Rok 2026 priniesol medicíne niekoľko výsledkov, ktoré by ešte pred desiatimi rokmi zneli nepravdepodobne. Tabletka zasiahla cieľ, ktorý sa dlho nedaril. Vakcína vyrobená pre jediného pacienta obstála vo veľkej štúdii. A deti, ktoré sa narodili hluché, začali počuť.
+Rok 2026 priniesol medicíne niekoľko výsledkov, ktoré by ešte pred desiatimi rokmi zneli nepravdepodobne. Tabletka pri rakovine pankreasu takmer zdvojnásobila prežívanie oproti chemoterapii. Vakcína vyrobená pre jediného pacienta obstála vo veľkej štúdii. A deti, ktoré sa narodili hluché, začali počuť.
 
 Vybrali sme päť z nich. Pozerali sme sa na tri veci: či ide o niečo naozaj nové, aký veľký je prínos pre pacientov a či môže rovnaký princíp pomôcť aj pri iných chorobách. Poradie je naše, presné meradlo na to neexistuje.
 
@@ -23,9 +23,9 @@ Vybrali sme päť z nich. Pozerali sme sa na tri veci: či ide o niečo naozaj n
 | 4. | Funkčné vyliečenie hepatitídy B | GSK (GSK) | schválené v USA, posudzuje EMA |
 | 5. | Vrátiť sluch génovou terapiou | Regeneron (REGN) | zrýchlene schválené v USA |
 
-## 1. Rakovina pankreasu: tabletka na cieľ, ktorý sa nedaril
+## 1. Rakovina pankreasu: tabletka, ktorá blokuje motor nádoru
 
-<figure><img src="/foto/pankreas.jpg" alt="Bunky rakoviny pankreasu pod mikroskopom" loading="lazy" /><figcaption>Bunky rakoviny pankreasu pod mikroskopom. Jadrá sú modré. Zdroj: <a href="https://unsplash.com/photos/F9KfSSYFGLU">National Cancer Institute</a>, <a href="https://unsplash.com/license">licencia Unsplash</a></figcaption></figure>
+<figure><img src="/foto/pankreas.jpg" alt="Bunky rakoviny pankreasu pod mikroskopom" loading="lazy" /><figcaption>Takto vyzerajú bunky rakoviny pankreasu pod mikroskopom. Modré sú bunkové jadrá, v ktorých je uložená DNA. Zdroj: <a href="https://unsplash.com/photos/F9KfSSYFGLU">National Cancer Institute</a>, <a href="https://unsplash.com/license">licencia Unsplash</a></figcaption></figure>
 
 **Liek:** daraxonrasib (Rasonque)
 

@@ -13,8 +13,7 @@ const ma = kontakt.prevadzkovatel && kontakt.email;
       : <p>Web biotechspravy.sk nezbiera osobné údaje návštevníkov. Neponúka registráciu, komentáre ani odber správ.</p>}
     <h2>Prevádzkovateľ</h2>
     {ma
-      ? <><p>{kontakt.prevadzkovatel}, kontakt: <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a></p>
-         <p>Úplné identifikačné údaje prevádzkovateľa poskytneme na požiadanie na e-mailovej adrese <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a>.</p></>
+      ? <><p>{kontakt.prevadzkovatel}, kontakt: <a href={`mailto:${kontakt.email}`}>{kontakt.email}</a></p></>
       : <p><strong>Doplniť pred spustením:</strong> meno prevádzkovateľa a kontaktný e-mail (súbor <code>src/data/kontakt.json</code>).</p>}
     {SHOW_SUBSCRIBE ? <>
     <h2>Aké údaje a prečo</h2>
