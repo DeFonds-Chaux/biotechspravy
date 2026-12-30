@@ -219,7 +219,7 @@ V štúdii **CHORD** sa výsledky hodnotili u 20 detí a dospievajúcich vo veku
 | Po 24 týždňoch to potvrdilo aj meranie reakcie sluchového nervu | 70 % (14 z 20) |
 | Po 48 týždňoch mali normálny sluch, počuli aj šepot | 5 z 12, ktorých sledovali tak dlho |
 
-Hranica 70 decibelov ešte neznamená normálny sluch. Je to úroveň, pri ktorej už zvyčajne netreba kochleárny implantát. Po 48 týždňoch vyšetrili 12 detí. Deväť z nich počulo lepšie už po 24 týždňoch a všetkým deviatim účinok vydržal. Pri ostatných sa to zatiaľ nevie.
+Hranica 70 decibelov ešte neznamená normálny sluch. Je to úroveň, pri ktorej už zvyčajne netreba kochleárny implantát. Po 48 týždňoch vyšetrili 12 detí. Deväť z nich počulo lepšie už po 24 týždňoch a všetkým deviatim účinok vydržal. Zvyšných osem detí zo štúdie po 48 týždňoch ešte vyhodnotených nebolo.
 
 ### Riziká
 
