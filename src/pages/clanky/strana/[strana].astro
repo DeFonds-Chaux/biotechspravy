@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Search from '../../../components/Search.astro';
 import Strany from '../../../components/Strany.astro';
 import { NA_STRANU, clanky, pocetStran } from '../../../lib/strany';
-import { u, fmt } from '../../../lib/url';
+import Karta from '../../../components/Karta.astro';
 export async function getStaticPaths() {
   const spolu = pocetStran((await clanky()).length);
   return Array.from({ length: spolu - 1 }, (_, i) => ({ params: { strana: String(i + 2) }, props: { strana: i + 2, spolu } }));
@@ -15,13 +15,7 @@ const posts = (await clanky()).slice((strana - 1) * NA_STRANU, strana * NA_STRAN
   <h1>Články</h1>
   <Search />
   <div id="article-list">
-  {posts.map((p) => (
-    <a class="card" href={u(`/clanky/${p.id}/`)}>
-      <span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
-      <h3>{p.data.title}</h3>
-      <p>{p.data.description}</p>
-    </a>
-  ))}
+  <div class="fgrid siroka">{posts.map((p) => <Karta p={p} />)}</div>
   <Strany strana={strana} spolu={spolu} />
   </div>
 </Base>

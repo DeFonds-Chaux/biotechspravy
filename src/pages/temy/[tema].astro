@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { u, fmt } from '../../lib/url';
+import Karta from '../../components/Karta.astro';
 import { TEMY } from '../../lib/temy';
 export async function getStaticPaths() {
   const all = (await getCollection('articles', (p) => !p.data.draft)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
@@ -13,11 +13,5 @@ const { t, posts } = Astro.props;
 <Base tema={t.name} title={`${t.name}: nové lieky a štúdie`} description={t.intro}>
   <h1>{t.name}</h1>
   <p>{t.intro}</p>
-  {posts.map((p) => (
-    <a class="card" href={u(`/clanky/${p.id}/`)}>
-      <span class="meta">{fmt(p.data.date)}</span>
-      <h3>{p.data.title}</h3>
-      <p>{p.data.description}</p>
-    </a>
-  ))}
+  <div class="fgrid siroka">{posts.map((p) => <Karta p={p} />)}</div>
 </Base>

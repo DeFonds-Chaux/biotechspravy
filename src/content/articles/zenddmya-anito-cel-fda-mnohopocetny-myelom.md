@@ -1,21 +1,18 @@
 ---
-title: "FDA schválila Zenddmya: jednorazovú bunkovú liečbu mnohopočetného myelómu"
-seoTitle: "Zenddmya (anito-cel): FDA schválila liečbu myelómu"
-description: "Americký úrad FDA zrýchlene schválil CAR-T liečbu Zenddmya (anito-cel) od firiem Gilead a Kite. Ako funguje, čo ukázala štúdia, aké má riziká, koľko stojí a ako je na tom oproti Carvykti."
+title: "Ako funguje CAR-T liečba myelómu: príklad Zenddmya (anito-cel)"
+seoTitle: "CAR-T liečba myelómu: ako funguje Zenddmya"
+description: "CAR-T liečba premení vlastné imunitné bunky pacienta na lovcov rakoviny. Ako funguje pri myelóme, čo ukázala štúdia lieku Zenddmya a aké má riziká."
 date: 2026-12-22
+updated: 2026-12-30
 skratka:
-  - "Čo sa stalo: FDA zrýchlene schválila Zenddmya pre dospelých s myelómom, ktorí už majú za sebou aspoň tri liečby."
+  - "O čo ide: vlastné imunitné bunky pacienta sa v laboratóriu upravia tak, aby hľadali a ničili myelóm."
   - "Výsledok: na liečbu odpovedalo 96 % pacientov. Štúdia však nemala porovnávaciu skupinu."
   - "Riziká: silná zápalová reakcia, neurologické ťažkosti, dlhodobo nízke krvné bunky a infekcie, niekedy smrteľné."
-  - "Európa: schválenie platí len pre USA. V EÚ sú povolené dve podobné liečby."
+  - "Stav: v USA má zrýchlené schválenie. V EÚ sú povolené dve podobné liečby."
 category: Rakovina
 draft: false
 ---
-Americký úrad FDA schválil **Zenddmya (anitocabtagene autoleucel, skrátene anito-cel)** od firiem Gilead a Kite. Je to bunková liečba mnohopočetného myelómu, teda rakoviny krvi, ktorá vzniká v kostnej dreni. Podáva sa jednou infúziou. Firma schválenie oznámila **22. decembra 2026**, deň pred cieľovým termínom FDA.
-
-Určená je dospelým, ktorým sa choroba vrátila alebo na liečbu nereaguje a ktorí už majú za sebou **aspoň tri liečby** vrátane troch hlavných skupín liekov na myelóm. Ide o **zrýchlené schválenie**, takže prínos treba ešte potvrdiť v ďalšej štúdii.
-
-Termín sme spomínali v [týždennom výhľade na 22. až 28. decembra](/clanky/tydenny-vyhlad-22-28-december-2026/).
+Pri liečbe **CAR-T** nie je liekom chemická látka, ale vlastné bunky pacienta. V laboratóriu sa upravia, aby spoznali rakovinu, a vrátia sa do tela. Ako to prebieha, ukážeme na lieku **Zenddmya** proti mnohopočetnému myelómu, rakovine krvi, ktorá vzniká v kostnej dreni.
 
 ## Ako Zenddmya funguje
 
@@ -78,6 +75,12 @@ Liek má v USA najprísnejší typ upozornenia, takzvané upozornenie v rámček
 - Výrobca pri lieku uvádza dennú kontrolu najmenej 7 dní po infúzii a obmedzenie šoférovania aspoň na 2 týždne.
 
 **Čo tvrdí firma a čo je v upozorneniach.** Gilead vyzdvihuje, že medzi viac než 400 liečenými pacientmi sa neobjavil parkinsonizmus, obrna hlavových nervov ani Guillainov-Barrého syndróm. Riaditeľ firmy hovorí o žiadnej oneskorenej neurotoxicite. V bezpečnostných informáciách sa však uvádza, že **5 % pacientov (6 zo 124)** malo neskôr miernejšie ťažkosti s pamäťou, pozornosťou alebo myslením. Začali sa v mediáne po 70 dňoch.
+
+## Kde je liek dnes
+
+Americký úrad FDA schválil **Zenddmya (anitocabtagene autoleucel, skrátene anito-cel)** od firiem Gilead a Kite. Je to bunková liečba mnohopočetného myelómu, teda rakoviny krvi, ktorá vzniká v kostnej dreni. Podáva sa jednou infúziou. Firma schválenie oznámila **22. decembra 2026**, deň pred cieľovým termínom FDA.
+
+Určená je dospelým, ktorým sa choroba vrátila alebo na liečbu nereaguje a ktorí už majú za sebou **aspoň tri liečby** vrátane troch hlavných skupín liekov na myelóm. Ide o **zrýchlené schválenie**, takže prínos treba ešte potvrdiť v ďalšej štúdii.
 
 ## Čo zatiaľ nevieme
 

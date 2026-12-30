@@ -1,20 +1,18 @@
 ---
-title: "Idefirix: EMA začne posudzovať plné povolenie lieku pre ťažko zhodných pacientov na obličku"
-seoTitle: "Idefirix: EMA posudzuje plné povolenie"
-description: "Hansa Biopharma oznámila, že EMA overila žiadosť o zmenu podmieneného povolenia lieku Idefirix na plné. Čo liek robí, čo oznámenie znamená a prečo ho v USA odmietli."
+title: "Prečo niektorí ľudia čakajú na obličku tak dlho a ako im má pomôcť Idefirix"
+seoTitle: "Idefirix: pomoc pri čakaní na obličku"
+description: "Niektorí ľudia majú toľko protilátok, že sa im ťažko hľadá zhodná oblička. Ako im má pomôcť enzým Idefirix (imlifidáza), čo ukázala štúdia a kde je liek povolený."
 date: 2026-12-19
-updated: 2026-12-22
+updated: 2026-12-30
 skratka:
-  - "Čo sa stalo: EMA prijala na posúdenie žiadosť o plné povolenie lieku Idefirix. Je to začiatok procesu, nie rozhodnutie. Podmienené povolenie má liek v EÚ od roku 2020."
+  - "O čo ide: enzým dočasne rozštiepi protilátky, pre ktoré by telo darovanú obličku odmietlo."
   - "Na čo je: umožňuje transplantáciu obličky ľuďom, ktorí majú veľa protilátok proti tkanivám darcov."
   - "Výsledok: po roku bolo podľa firmy 90 % pacientov bez zlyhania štepu."
-  - "USA: úrad FDA liek 18. decembra odmietol pre nedostatky u výrobcu."
+  - "Stav: v EÚ má podmienené povolenie od roku 2020, o plnom sa rozhoduje. V USA ho FDA 18. decembra odmietla pre nedostatky u výrobcu."
 category: Imunita a infekcie
 draft: false
 ---
-Švédska firma Hansa Biopharma oznámila, že Európska agentúra pre lieky (EMA) **overila žiadosť** o zmenu podmieneného povolenia lieku **Idefirix** (imlifidáza) na plné povolenie. Posudzovanie výborom CHMP sa má začať **28. decembra 2026**.
-
-Dôležité je, čo to neznamená: validácia žiadosti je len formálne potvrdenie, že dokumentácia je úplná a môže sa začať posudzovanie. Ide o začiatok procesu, nie o rozhodnutie.
+Niektorí ľudia čakajú na obličku veľmi dlho nie preto, že by nebolo darcov, ale preto, že ich imunita je pripravená odmietnuť takmer každého z nich. Enzým **Idefirix** (imlifidáza) má protilátky na krátky čas vyradiť, a tým otvoriť okno na transplantáciu.
 
 ## Čo liek robí
 
@@ -30,6 +28,12 @@ Podmienené povolenie sa vydáva na základe menšieho množstva údajov a firma
 - **92 %** prežívanie štepu.
 
 Liek bol podľa firmy dobre znášaný a bezpečnostný profil zodpovedá skorším štúdiám.
+
+## Čo sa deje teraz v EÚ
+
+Švédska firma Hansa Biopharma oznámila, že Európska agentúra pre lieky (EMA) **overila žiadosť** o zmenu podmieneného povolenia lieku **Idefirix** (imlifidáza) na plné povolenie. Posudzovanie výborom CHMP sa má začať **28. decembra 2026**.
+
+Dôležité je, čo to neznamená: validácia žiadosti je len formálne potvrdenie, že dokumentácia je úplná a môže sa začať posudzovanie. Ide o začiatok procesu, nie o rozhodnutie.
 
 ## V USA liek zatiaľ neschválili
 

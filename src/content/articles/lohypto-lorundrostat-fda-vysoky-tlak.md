@@ -1,19 +1,18 @@
 ---
-title: "FDA schválila Lohypto: tabletu na vysoký tlak, ktorý sa nedarí zvládnuť inými liekmi"
-seoTitle: "Lohypto: FDA schválila nový liek na vysoký tlak"
-description: "Americký úrad FDA schválil Lohypto (lorundrostat) od firmy Mineralys. Ako funguje, o koľko znižuje tlak v štúdiách, aké sú riziká a prečo nejde o prvý liek svojho druhu."
+title: "Vysoký tlak, ktorý lieky nezvládajú: ako funguje lorundrostat (Lohypto)"
+seoTitle: "Lorundrostat (Lohypto): ako znižuje tlak"
+description: "Lorundrostat (Lohypto) znižuje tvorbu hormónu, ktorý v tele zadržiava soľ a vodu. Ako funguje, o koľko znížil tlak v štúdiách a aké má riziká."
 date: 2026-12-21
+updated: 2026-12-30
 skratka:
-  - "Čo sa stalo: FDA schválila tabletu Lohypto pre dospelých, ktorým iné lieky na tlak nestačia. Schválená je na použitie spolu s nimi."
+  - "O čo ide: tableta znižuje tvorbu hormónu aldosterón, ktorý zvyšuje tlak. Je pre ľudí, ktorým iné lieky nestačia."
   - "Výsledok: horný tlak klesol po 6 týždňoch o 8,9 mmHg a po 12 týždňoch o 11,6 mmHg viac než pri placebe."
   - "Riziká: vysoký draslík, nízky sodík, zhoršená funkcia obličiek a nízky tlak."
-  - "Európa: schválenie platí len pre USA."
+  - "Stav: schválený v USA od decembra 2026."
 category: Srdce a cievy
 draft: false
 ---
-Americký úrad FDA schválil **Lohypto (lorundrostat)** od firmy Mineralys Therapeutics. Je to tableta pre dospelých, ktorých vysoký tlak sa nedarí dostatočne znížiť inými liekmi. Schválená je na použitie spolu s nimi, nie namiesto nich. Firma schválenie oznámila **21. decembra 2026**, teda o deň skôr, než bol cieľový termín FDA (22. decembra). Predaj v USA sa má začať **začiatkom januára 2027**.
-
-Termín sme spomínali v [týždennom výhľade na 22. až 28. decembra](/clanky/tydenny-vyhlad-22-28-december-2026/). Rozhodnutie prišlo ešte pred ním.
+Niektorým ľuďom tlak neklesne ani po viacerých liekoch. Jednou z príčin môže byť hormón **aldosterón**, ktorý v tele zadržiava sodík a vodu. **Lorundrostat** (obchodný názov Lohypto) ide priamo na to, aby ho telo tvorilo menej.
 
 ## Ako Lohypto funguje
 
@@ -38,13 +37,17 @@ Hlavným cieľom štúdie bol výsledok po 6 týždňoch. Férovejšie je čísl
 
 **Explore-CKD** bola štúdia u ľudí s vysokým tlakom a chronickým ochorením obličiek. Tlak sa tam významne znížil po 4 týždňoch.
 
-V týždennom výhľade sme uvádzali predbežné výsledky Launch-HTN (9,1 a 11,7 mmHg po odpočítaní placeba). Čísla v oznámení o schválení sú mierne iné (8,9 a 11,6 mmHg), preto v tomto článku používame tie.
+Predbežné výsledky Launch-HTN boli mierne iné (9,1 a 11,7 mmHg po odpočítaní placeba). Používame čísla z oznámenia o schválení.
 
 ## Riziká
 
 Označenie lieku obsahuje dve hlavné upozornenia: **vysoký draslík v krvi (hyperkaliémia)** a **nízky sodík v krvi (hyponatriémia)**. Za rizikovejších výrobca označuje ľudí nad 65 rokov, s cukrovkou, s oslabenými obličkami alebo s liekmi, ktoré draslík zvyšujú.
 
 Najčastejšie nežiaduce účinky (u viac než 5 % ľudí a častejšie než pri placebe) boli zhoršená funkcia obličiek, nízky sodík, vysoký draslík a nízky tlak. Liek môže zvyšovať aj hladinu niektorých iných liekov, napríklad digoxínu. Firma inak uvádza, že bol vo všetkých piatich štúdiách vo všeobecnosti dobre znášaný.
+
+## Kde je liek dnes
+
+Americký úrad FDA schválil **Lohypto (lorundrostat)** od firmy Mineralys Therapeutics. Je to tableta pre dospelých, ktorých vysoký tlak sa nedarí dostatočne znížiť inými liekmi. Schválená je na použitie spolu s nimi, nie namiesto nich. Firma schválenie oznámila **21. decembra 2026**, teda o deň skôr, než bol cieľový termín FDA (22. decembra). Predaj v USA sa má začať **začiatkom januára 2027**.
 
 ## Čo si z toho odniesť
 

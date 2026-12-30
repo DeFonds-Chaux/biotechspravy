@@ -1,0 +1,52 @@
+{
+ "pat-prelomov-medicina-2026": {
+  "src": "hepatitida",
+  "alt": "Častice vírusu hepatitídy B (oranžové) pod elektrónovým mikroskopom",
+  "popis": "Častice vírusu hepatitídy B (oranžové) pod elektrónovým mikroskopom. Farby sú doplnené. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:Hepatitis_B_Virus_(52444068124).jpg\">NIAID a CDC</a>, voľné dielo"
+ },
+ "intismeran-moderna-merck-vakcina-melanom": {
+  "src": "tbunky",
+  "alt": "Dendritické bunky (zelené) ukazujú T-bunkám (ružové), čo majú v tele hľadať",
+  "popis": "Dendritické bunky (zelené) ukazujú T-bunkám (ružové), čo majú v tele hľadať. Farby sú doplnené. Zdroj: <a href=\"https://unsplash.com/photos/LnvCEXQwC-o\">National Cancer Institute</a>, <a href=\"https://unsplash.com/license\">licencia Unsplash</a>"
+ },
+ "daraxonrasib-rasonque-rakovina-pankreasu": {
+  "src": "pankreas",
+  "alt": "Bunky rakoviny pankreasu pod mikroskopom",
+  "popis": "Bunky rakoviny pankreasu pod mikroskopom. Jadrá sú modré. Zdroj: <a href=\"https://unsplash.com/photos/F9KfSSYFGLU\">National Cancer Institute</a>, <a href=\"https://unsplash.com/license\">licencia Unsplash</a>"
+ },
+ "compass-psilocybin-depresia-veterani": {
+  "src": "psilocybe",
+  "alt": "Lysohlávka, huba, ktorá obsahuje psilocybín",
+  "popis": "Lysohlávka, huba, ktorá obsahuje psilocybín. Orezané. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:Psilocybe_semilanceata_6514.jpg\">Arp</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/deed.sk\">CC BY-SA 3.0</a>"
+ },
+ "galleri-prvy-test-na-viac-druhov-rakoviny": {
+  "src": "krv",
+  "alt": "Krvinky pod elektrónovým mikroskopom",
+  "popis": "Krvinky pod elektrónovým mikroskopom. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:SEM_blood_cells.jpg\">Bruce Wetzel a Harry Schaefer, NCI</a>, voľné dielo"
+ },
+ "zenddmya-anito-cel-fda-mnohopocetny-myelom": {
+  "src": "myelom",
+  "alt": "Nádorové plazmatické bunky pod mikroskopom",
+  "popis": "Nádorové plazmatické bunky pod mikroskopom. Orezané. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:Plasmacytoma_ultramini1.jpg\">Nephron</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/deed.sk\">CC BY-SA 3.0</a>"
+ },
+ "lohypto-lorundrostat-fda-vysoky-tlak": {
+  "src": "nadoblicka",
+  "alt": "Rez nadobličkou pod mikroskopom",
+  "popis": "Rez nadobličkou pod mikroskopom. V jej vonkajšej vrstve vzniká aldosterón. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:Adrenal_gland_(cortex).JPG\">Jpogi</a>, voľné dielo"
+ },
+ "idefirix-ema-plne-povolenie": {
+  "src": "oblicka",
+  "alt": "Klbko, ktoré v obličke filtruje krv",
+  "popis": "Klbko, ktoré v obličke filtruje krv. Oblička myši, elektrónový mikroskop, orezané. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:Glomerulum_of_mouse_kidney_in_Scanning_Electron_Microscope,_magnification_1,000x.GIF\">SecretDisc</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/deed.sk\">CC BY-SA 3.0</a>"
+ },
+ "kindosys-prva-liecba-pdcd": {
+  "src": "mitochondrie-mys",
+  "alt": "Mitochondrie v bunke myši",
+  "popis": "Bunka myši. Mitochondrie, v ktorých vyrába energiu, sú červené, jadro modré. Orezané. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:MEF_cell_mitochondria.jpg\">Institute of Molecular Medicine I, University of Düsseldorf</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.sk\">CC BY 4.0</a>"
+ },
+ "glemway-cagrisema-novy-liek-na-obezitu": {
+  "src": "tukove-bunky",
+  "alt": "Tukové tkanivo králika pod mikroskopom",
+  "popis": "Tukové tkanivo králika pod mikroskopom. Orezané. Zdroj: <a href=\"https://commons.wikimedia.org/wiki/File:A_microscopy_image_of_rabbit%27s_adipose_tissue.JPG\">Amangeldyurazov</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.sk\">CC BY-SA 4.0</a>"
+ }
+}

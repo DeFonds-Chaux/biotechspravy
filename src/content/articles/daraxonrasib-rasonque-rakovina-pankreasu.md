@@ -2,9 +2,10 @@
 title: "Daraxonrasib (RASONQUE): prvý inhibítor RAS pri rakovine pankreasu je schválený aj v Európe"
 description: "Rozbor lieku, ktorý v štúdii takmer zdvojnásobil medián prežívania pri už liečenej rakovine pankreasu. Ako funguje, čo ukázala štúdia, aké má riziká a kedy ho môžu dostať pacienti v Európe."
 date: 2026-12-04
+updated: 2026-12-30
 skratka:
-  - "Čo sa stalo: tableta raz denne na metastatickú rakovinu pankreasu po aspoň jednej liečbe je schválená v USA aj v EÚ."
-  - "Výsledok: medián prežívania bol 13,2 mesiaca, pri chemoterapii 6,7 mesiaca."
+  - "O čo ide: tableta raz denne na metastatickú rakovinu pankreasu po aspoň jednej liečbe je schválená v USA aj v EÚ."
+  - "Výsledok: medián prežívania bol 13,2 mesiaca, v novšej analýze 12,4 mesiaca. Pri chemoterapii to bolo 6,7 mesiaca."
   - "Riziká: časté sú vyrážka, hnačka a zápal ústnej sliznice. Liečbu pre vedľajšie účinky ukončilo 1,2 % pacientov, pri chemoterapii 11,2 %."
   - "Slovensko a Česko: povolenie EÚ tu platí, dostupnosť však závisí od cenových a úhradových rokovaní."
 category: Rakovina
@@ -35,6 +36,8 @@ Schválenie sa opiera o fázu 3 **RASolute 302**, ktorú publikoval aj časopis 
 | Medián celkového prežívania | 13,2 mesiaca | 6,7 mesiaca | 0,40 (0,30 až 0,53) |
 | Medián prežívania bez zhoršenia choroby | 7,2 mesiaca | 3,6 mesiaca | 0,49 (0,38 až 0,64) |
 | Odpoveď nádoru (zmenšenie) | 30 % | 11 % | |
+
+**Novšia analýza.** Európska agentúra pre lieky (EMA) použila údaje do 15. júna 2026, teda s dlhším sledovaním. Medián prežívania na lieku v nej vyšiel **12,4 mesiaca**, pri chemoterapii ostal 6,7 mesiaca.
 
 Pomer rizík 0,40 znamená, že riziko úmrtia bolo na lieku asi o 60 % nižšie. Rozdiel bol štatisticky veľmi významný a rovnako vyšlo aj u pacientov s mutáciou RAS G12 (medián prežívania 13,2 oproti 6,6 mesiaca).
 

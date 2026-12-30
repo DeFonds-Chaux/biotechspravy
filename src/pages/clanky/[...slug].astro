@@ -9,6 +9,7 @@ import { getCollection, render } from 'astro:content';
 import { u, fmt } from '../../lib/url';
 import Subscribe from '../../components/Subscribe.astro';
 import { temaUrl } from '../../lib/temy';
+import fotky from '../../data/fotky.json';
 import { SHOW_SUBSCRIBE } from '../../lib/features';
 export async function getStaticPaths() {
   const posts = await getCollection('articles', (p) => !p.data.draft);
@@ -17,10 +18,11 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const d = post.data;
+const f = fotky[post.id];
 const iso = (x: Date) => x.toISOString().slice(0, 10);
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 // Náhľadový obrázok: public/og/<názov článku>.png (1200 x 630); ak chýba, použije sa logo
-const image = existsSync(`public/og/${post.id}.png`) ? `/og/${post.id}.png?v=4` : null;
+const image = existsSync(`public/og/${post.id}.png`) ? `/og/${post.id}.png?v=5` : null;
 const logo = new URL(u('/logo.png'), Astro.site).href;
 const jsonld = {
   '@context': 'https://schema.org',
@@ -40,6 +42,7 @@ const jsonld = {
   <article>
     <span class="meta"><a href={u(temaUrl(d.category))}>{d.category}</a> · {fmt(d.date)}{d.updated && <> · Aktualizované {fmt(d.updated)}</>} · Redakcia Biotech správy</span>
     <h1>{d.title}</h1>
+    {f && <figure><img src={u(`/foto/${f.src}.jpg`)} alt={f.alt} /><figcaption set:html={f.popis} /></figure>}
     <Skratka items={d.skratka} />
     <Content />
     {SHOW_SUBSCRIBE && <div class="subscribe-wrap"><Subscribe /></div>}

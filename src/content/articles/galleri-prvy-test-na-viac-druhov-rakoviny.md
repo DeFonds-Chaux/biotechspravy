@@ -1,17 +1,18 @@
 ---
-title: "FDA schválila prvý krvný test, ktorý hľadá viac druhov rakoviny naraz"
-seoTitle: "Galleri: prvý krvný test na viac druhov rakoviny"
-description: "Test Galleri od firmy GRAIL je prvý test na viacero druhov rakoviny, ktorý v USA získal schválenie FDA. Čo vie, čo nevie a prečo nenahrádza bežný skríning."
+title: "Dá sa rakovina nájsť z krvi? Ako funguje test Galleri a čo mu uniká"
+seoTitle: "Test Galleri: ako hľadá rakovinu z krvi"
+description: "Test Galleri hľadá v krvi stopy viacerých druhov rakoviny naraz. Ako funguje, čo ukázali dve veľké štúdie a prečo nenahrádza bežný skríning."
 date: 2026-12-15
+updated: 2026-12-30
 skratka:
-  - "Čo sa stalo: FDA schválila prvý krvný test, ktorý hľadá viac druhov rakoviny naraz. Je pre ľudí od 50 rokov bez podozrenia na rakovinu."
+  - "O čo ide: krvný test hľadá stopy DNA z viacerých druhov rakoviny naraz. Je pre ľudí od 50 rokov bez podozrenia na rakovinu."
   - "Výsledok: zdravého človeka označí za chorého málokedy (0,15 až 0,26 %), našiel však len asi tretinu rakovín. Veľká britská štúdia nesplnila hlavný cieľ."
   - "Pozor: negatívny výsledok rakovinu nevylučuje. Test nenahrádza bežné preventívne prehliadky."
-  - "Európa: v EÚ schválený nie je."
+  - "Stav: FDA test schválila v decembri 2026 pre USA. V EÚ schválený nie je."
 category: Rakovina
 draft: false
 ---
-Americký úrad FDA 15. decembra 2026 schválil krvný test **Galleri** od firmy GRAIL. Je to prvý test svojho druhu, ktorý z jedného odberu krvi hľadá stopy viacerých druhov rakoviny naraz a ktorý FDA schválila. Schválenie platí pre USA, v Európskej únii zatiaľ schválený nie je.
+Nádory uvoľňujú do krvi kúsky svojej DNA. Test **Galleri** sa ich snaží zachytiť skôr, než sa rakovina prejaví, a to pri viacerých druhoch naraz. Myšlienka je lákavá, štúdie však ukázali aj jej hranice: test našiel len asi tretinu rakovín.
 
 ## Čo test robí
 
@@ -48,6 +49,10 @@ Riaditeľka centra FDA pre zdravotnícke pomôcky Michelle Tarver označila schv
 - **Pozitívny výsledok nie je diagnóza.** Podľa FDA ju musia potvrdiť ďalšie vyšetrenia.
 
 Test teda podľa FDA **nenahrádza** mamografiu, kolonoskopiu ani ďalšie bežné skríningy. Je to doplnok, ktorý môže niekedy zachytiť to, čo bežné vyšetrenia nehľadajú.
+
+## Kde je test dnes
+
+Americký úrad FDA 15. decembra 2026 schválil krvný test **Galleri** od firmy GRAIL. Je to prvý test svojho druhu, ktorý z jedného odberu krvi hľadá stopy viacerých druhov rakoviny naraz a ktorý FDA schválila. Schválenie platí pre USA, v Európskej únii zatiaľ schválený nie je.
 
 ## Čo zatiaľ nevieme
 

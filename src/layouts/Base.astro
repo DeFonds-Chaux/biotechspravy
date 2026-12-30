@@ -2,7 +2,7 @@
 import Temy from '../components/Temy.astro';
 import { u, launched } from '../lib/url';
 import { SHOW_PDUFA, SHOW_FDA_CALENDAR } from '../lib/features';
-const { title, noindex = false, jsonld = null, image = null, ogType = 'website', tema = '', description = 'Zrozumiteľné správy o nových liekoch a schváleniach FDA a EMA, hlavne v onkológii.' } = Astro.props;
+const { title, noindex = false, jsonld = null, image = null, ogType = 'website', tema = '', description = 'Vysvetľujeme, ako fungujú nové lieky a čo ukázali klinické štúdie. Zrozumiteľne a so zdrojmi.' } = Astro.props;
 const fullTitle = title === 'Biotech správy' ? title : `${title} | Biotech správy`;
 import analytika from '../data/analytika.json';
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -44,7 +44,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <nav id="menu" aria-label="Hlavné menu">
         {SHOW_PDUFA && <a href={u('/kalendar-pdufa/')}>Kalendár PDUFA</a>}
         {SHOW_FDA_CALENDAR && <a href={u('/fda-kalendar/')}>FDA kalendár</a>}
-        <a href={u('/tyzdenny-vyhlad/')}>Týždenný výhľad</a>
         <a href={u('/slovnik/')}>Slovník</a>
         <a href={u('/o-projekte/')}>O projekte</a>
       </nav>
@@ -120,6 +119,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   .card { display:block; background:var(--card-tint); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:1rem 1.25rem; margin:1rem 0; text-decoration:none; color:var(--text); }
   .card:hover { border-color:var(--accent); } .card:hover h3 { color:var(--accent); }
   .card h3 { margin:.2rem 0; color:var(--text); } .card p { margin:.3rem 0 0; color:var(--muted); font-size:.95rem; }
+  .fgrid { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; margin:1rem 0; }
+  .fgrid.siroka { grid-template-columns:repeat(3,1fr); } @media (max-width:800px) { .fgrid.siroka { grid-template-columns:1fr 1fr; } }
+  .fcard { display:flex; flex-direction:column; background:var(--card-tint); border:1px solid var(--line); border-radius:12px; overflow:hidden; text-decoration:none; color:var(--text); }
+  .fcard:hover { border-color:var(--accent); } .fcard:hover h3 { color:var(--accent); }
+  .fcard img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
+  .fbody { padding:.85rem 1rem 1rem; } .fcard h3 { margin:.25rem 0 0; font-size:1.08rem; line-height:1.35; color:var(--text); } .fcard p { margin:.4rem 0 0; color:var(--muted); font-size:.95rem; line-height:1.5; }
+  .fcard.lead { grid-column:1/-1; } .fcard.lead h3 { font-size:1.5rem; line-height:1.25; }
+  figure { margin:1.25rem 0 1.5rem; max-width:460px; } h1 + figure { max-width:620px; } figure img { width:100%; border-radius:12px; display:block; } figcaption a { color:inherit; } figcaption { color:var(--muted); font-size:.85rem; line-height:1.45; margin-top:.45rem; }
+  @media (max-width:600px) { .fgrid, .fgrid.siroka { grid-template-columns:1fr; } .fcard.lead h3 { font-size:1.25rem; } }
   .meta { color:var(--muted); font-size:.85rem; }
   .hero { padding:1rem 0 .25rem; } .hero p { color:var(--muted); }
   .side { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--gold); border-radius:12px; padding:1rem 1.25rem; }

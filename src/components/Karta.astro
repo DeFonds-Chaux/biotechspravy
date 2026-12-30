@@ -1,0 +1,12 @@
+---
+import fotky from '../data/fotky.json';
+import { u, fmt } from '../lib/url';
+const { p, hlavna = false } = Astro.props;
+const f = fotky[p.id];
+---
+<a class:list={['fcard', { lead: hlavna }]} href={u(`/clanky/${p.id}/`)}>
+  {f && <img src={u(`/foto/${f.src}.jpg`)} alt="" loading={hlavna ? 'eager' : 'lazy'} />}
+  <span class="fbody"><span class="meta">{p.data.category} · {fmt(p.data.date)}</span>
+  <h3>{p.data.title}</h3>
+  {(hlavna || !f) && <p>{p.data.description}</p>}</span>
+</a>

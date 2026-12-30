@@ -1,21 +1,18 @@
 ---
-title: "mRNA vakcína proti melanómu šitá na mieru: FDA o nej rozhodne do 28. júna 2027"
-seoTitle: "Vakcína proti melanómu od Moderny: rozhodne FDA"
-description: "FDA prednostne posúdi liečebnú mRNA vakcínu intismeran od firiem Moderna a Merck. Ako sa vyrába pre každého pacienta zvlášť, čo ukázala štúdia fázy 3 a čo ešte nevieme."
+title: "Ako funguje mRNA vakcína proti melanómu šitá na mieru"
+seoTitle: "mRNA vakcína proti melanómu: ako funguje"
+description: "Vakcína intismeran sa vyrába každému pacientovi zvlášť podľa jeho nádoru. Ako funguje, čo ukázala štúdia fázy 3, aké má riziká a čo ešte nevieme."
 date: 2026-12-22
+updated: 2026-12-30
 skratka:
-  - "Čo sa stalo: FDA prijala žiadosť o schválenie vakcíny intismeran pri melanóme. Rozhodnúť má do 28. júna 2027."
+  - "O čo ide: vakcína sa vyrába každému zvlášť podľa jeho nádoru a má znížiť riziko, že sa melanóm po operácii vráti."
   - "Výsledok: po dvoch rokoch žilo bez návratu choroby 82 % pacientov, so samotnou Keytrudou 70 %."
   - "Riziká: najčastejšie horúčka, bolesť v mieste vpichu a únava."
-  - "Pozor: liek ešte nie je schválený a nie je isté, či predlžuje život."
+  - "Stav: liek ešte nie je schválený, FDA má rozhodnúť do 28. júna 2027. Nie je isté, či predlžuje život."
 category: Rakovina
 draft: false
 ---
-Americký úrad FDA prijal žiadosť o schválenie **intismeranu**, mRNA vakcíny proti rakovine od firiem **Moderna** a **Merck** (v Európe známa ako MSD). Vyrába sa každému pacientovi zvlášť podľa jeho nádoru. Firmy to oznámili **22. decembra 2026**.
-
-FDA žiadosť posúdi prednostne a rozhodnúť má **do 28. júna 2027**. Ak ju schváli, pôjde podľa firiem o prvú mRNA liečbu rakoviny s povolením FDA.
-
-Žiadosť sa týka ľudí s **melanómom** v štádiu IIB až IV, teda s nebezpečným nádorom kože, ktorým ho chirurgovia celý odstránili. Vakcína sa podáva spolu s liekom Keytruda a má znížiť riziko, že sa choroba vráti.
+Každý nádor je trochu iný. Vakcína **intismeran** z toho robí výhodu: vyrába sa každému pacientovi zvlášť podľa toho, čím sa jeho nádor líši od zdravých buniek. Podáva sa po operácii melanómu, nebezpečného nádoru kože, spolu s liekom Keytruda.
 
 ## Nie je to vakcína, ktorá chráni zdravých
 
@@ -59,6 +56,14 @@ Výsledok nadväzuje na menšiu štúdiu so 157 pacientmi. V nej bolo riziko ná
 | Liečbu pre ne prerušilo natrvalo | 14,0 % | 8,7 % |
 
 Ťažkých účinkov teda výrazne nepribudlo, no viac ľudí liek vysadilo. V skupine s vakcínou zomreli v súvislosti s liečbou dvaja pacienti. Obe úmrtia výskumníci pripísali Keytrude, nie vakcíne.
+
+## Kde je vakcína dnes
+
+Americký úrad FDA prijal žiadosť o schválenie **intismeranu**, mRNA vakcíny proti rakovine od firiem **Moderna** a **Merck** (v Európe známa ako MSD). Vyrába sa každému pacientovi zvlášť podľa jeho nádoru. Firmy to oznámili **22. decembra 2026**.
+
+FDA žiadosť posúdi prednostne a rozhodnúť má **do 28. júna 2027**. Ak ju schváli, pôjde podľa firiem o prvú mRNA liečbu rakoviny s povolením FDA.
+
+Žiadosť sa týka ľudí s **melanómom** v štádiu IIB až IV, teda s nebezpečným nádorom kože, ktorým ho chirurgovia celý odstránili. Vakcína sa podáva spolu s liekom Keytruda a má znížiť riziko, že sa choroba vráti.
 
 ## Čo zatiaľ nevieme
 

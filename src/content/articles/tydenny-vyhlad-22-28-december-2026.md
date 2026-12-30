@@ -5,7 +5,7 @@ description: "Týždenný výhľad: lorundrostat na tvrdohlavý vysoký tlak, CA
 date: 2026-12-20
 updated: 2026-12-22
 category: Týždenný výhľad
-draft: false
+draft: true
 ---
 Pred Vianocami čakajú americký úrad FDA tri rozhodnutia o nových liekoch. Ide o liek na vysoký tlak, ktorý sa nedá zvládnuť bežnými tabletami, o bunkovú liečbu rakoviny krvi a o nový typ tablety proti akútnej bolesti.
 

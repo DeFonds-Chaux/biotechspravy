@@ -6,6 +6,6 @@ const LAUNCH = true;
 
 export default defineConfig(
   LAUNCH
-    ? { site: 'https://biotechspravy.sk', markdown: { rehypePlugins: [[slovnik, { base: '' }]] } }
+    ? { site: 'https://biotechspravy.sk', redirects: { '/tyzdenny-vyhlad': '/kalendar-pdufa/', '/clanky/tydenny-vyhlad-22-28-december-2026': '/kalendar-pdufa/' }, markdown: { rehypePlugins: [[slovnik, { base: '' }]] } }
     : { site: 'https://defonds-chaux.github.io', base: '/biotechspravy', markdown: { rehypePlugins: [[slovnik, { base: '/biotechspravy' }]] } }
 );

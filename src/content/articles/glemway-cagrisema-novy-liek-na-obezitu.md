@@ -1,17 +1,18 @@
 ---
-title: "FDA schválila Glemway: prvý liek na chudnutie, ktorý spája GLP-1 s amylínom"
-seoTitle: "Glemway: nový liek na obezitu schválený FDA"
-description: "Novo Nordisk dostal v USA schválenie pre Glemway (CagriSema), týždennú injekciu na obezitu. Koľko ľudia v štúdiách schudli a čo zatiaľ nevieme."
+title: "Prečo spojiť GLP-1 s amylínom: čo ukázali štúdie o chudnutí s Glemway"
+seoTitle: "Glemway (CagriSema): ako funguje pri obezite"
+description: "Glemway (CagriSema) spája dve látky, ktoré napodobňujú hormóny sýtosti. Ako fungujú, koľko ľudia v štúdiách schudli a prečo sa uvádzajú dve rôzne čísla."
 date: 2026-12-17
+updated: 2026-12-30
 skratka:
-  - "Čo sa stalo: FDA schválila týždennú injekciu Glemway, ktorá spája semaglutid s cagrilintidom."
+  - "O čo ide: týždenná injekcia spája semaglutid s cagrilintidom, teda dve látky, ktoré napodobňujú hormóny sýtosti."
   - "Výsledok: ľudia schudli za 68 týždňov priemerne o 20,4 %, pri placebe o 3,0 %. Firma uvádza 22,7 %, ale len pre prípad, že by všetci liek užívali podľa plánu."
   - "Pozor: že samotný Glemway znižuje riziko srdcovo-cievnych príhod, zatiaľ preukázané nie je."
-  - "Európa: schválenie platí len pre USA."
+  - "Stav: schválený v USA od decembra 2026."
 category: Obezita a cukrovka
 draft: false
 ---
-Americký úrad FDA schválil liek **Glemway** od firmy Novo Nordisk. Je to týždenná injekcia, ktorá spája dve látky: **semaglutid** (účinná látka z liekov Ozempic a Wegovy) a **cagrilintid**. Ide o prvý schválený liek na chudnutie, ktorý kombinuje látku typu GLP-1 s látkou podobnou hormónu amylín. Vo vývoji sa liek volal CagriSema.
+Hlad a sýtosť neriadi jeden hormón, ale viacero. Injekcia **Glemway** preto spája dve látky: **semaglutid** napodobňuje hormón GLP-1 a **cagrilintid** hormón amylín. Pozreli sme sa, čo táto kombinácia ukázala v štúdiách a prečo sa pri nej uvádzajú dve rôzne čísla o chudnutí.
 
 ## Ako funguje
 
@@ -38,6 +39,10 @@ V ďalšej štúdii, **REDEFINE 9**, dosiahli nižšie dávky podobný úbytok (
 ## Riziká
 
 Tráviace ťažkosti, napríklad nevoľnosť, vracanie, hnačku alebo zápchu, malo v štúdii REDEFINE 1 **79,6 %** ľudí na lieku a **39,9 %** na placebe. Väčšinou boli mierne až stredne silné a prechodné.
+
+## Kde je liek dnes
+
+Americký úrad FDA schválil liek **Glemway** od firmy Novo Nordisk. Je to týždenná injekcia, ktorá spája dve látky: **semaglutid** (účinná látka z liekov Ozempic a Wegovy) a **cagrilintid**. Ide o prvý schválený liek na chudnutie, ktorý kombinuje látku typu GLP-1 s látkou podobnou hormónu amylín. Vo vývoji sa liek volal CagriSema.
 
 ## Čo zatiaľ nevieme
 
